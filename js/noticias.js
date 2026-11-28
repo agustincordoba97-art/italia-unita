@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-11-28T03:56+00:00",
+  "actualizado": "2026-11-28T18:15+00:00",
   "items": [
     {
       "titulo": "Elecciones COMITES 2026: USCIL propone renovar la representación de la colectividad italiana en la región L...",
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Mar del Plata celebró la Semana de la Cocina Italiana en el Mundo",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDg0T05ocU1TNF91Zy1tY29hSGJhbXJHdDBQMEl5VnM4SkVZcFlfS21WRzJwbVVraG5GWnl0d2xJWHA1VjV0SGtOYjRJaDJHZmViaUxSQnIybVhhc1BjYkpQR3cwd3d4WFp0TDdCLUh1RERRbjU0ZkI2VkszOUU3TEZiZFZQWUxXOFFLWjl1Z0I2c29zdmFlUktFQW5iNWVWMkhObl9LS0JIM01iY3lVcElVb25pbWpHMDNZ0gHAAUFVX3lxTE55a0tTTVQ0MmZZMEYzY0o5U2EzREktOE1RYUJIc0x6UFhKVktRZ21hRGY2eUhlNFdITkNRLWlESmotbHk4UDlodlpWZzd5aGFqUmJiVFRldFB2NkRvUzdBYjRqeHJpYkFXT0VGWnhESl9iOWxkZXFfcVJoV29RSGd0V005VEdsNnptV1lIVDhKbE1Ecm1oaGFhWTNhM3FXZmJjTG5LQ3RKOC1vcGlibTRWUngwNkFEd3BrRDZuTEE3OQ?oc=5",
-      "medio": "Infobrisas",
-      "fecha": "2026-11-27T21:50+00:00",
+      "titulo": "Cierra Semana de la Cultura Italiana en Cuba",
+      "enlace": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14dEtJRktZZmxnTGhvQmZNN3Q3bnZCdjhQdXJsWlFZRUMwZ1JLLUpEODVkTVB5cVhpaVpSMEVDWUdIYm10Rnc?oc=5",
+      "medio": "Radio Habana Cuba",
+      "fecha": "2026-11-28T15:25+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Música, teatro y danza en la agenda de junio del Teatro 3 de Febrero",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWU3ZXFiMmNxWTBtVmN6aHRnVF9NM1prUHBlRnNoWnNsRGpRSXA2dFZvbUxMMVFuc3JORjhuRVRDbE5xZU0xM0JRTUgtZW1VZy0wMlhuVHRETTBqaFFpcE1pN0NuemdHRG9WUUc5bVlVQUM0SU0xT2ZHZnk5aERMdHBzLVVtclhRNG9Ed0pKbW1Tbk5fSWlUZ3NMLXpOSXZDLWVTUg?oc=5",
-      "medio": "Municipalidad de Paraná",
-      "fecha": "2026-11-25T17:06+00:00",
+      "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha se proyectará en el cine de Salliqueló este fin de semana",
+      "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MYjdMQk1haHc3VHVzMFFzRVlWbnhRUTJ5cHN1OXpXVUNyXzR3M2Q0MTNqOVNFb2FNVTZJdUZBVEJNSXdlaF9OQzgteUoyRER6SF9V?oc=5",
+      "medio": "Veradia.com",
+      "fecha": "2026-11-28T10:32+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Embajada de Italia solicitó reiteradamente a Costa Rica permitir el ingreso de Francesca Albanese",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXM3YUFxNE5MZUdkc0JaY0VBNnl6cWtBV2lfdXNqQ3VjVFVJY2EyN3NoQ056Z2QxS21Da0NfREc2NGZiWE5oSW1kX3czRVZrQTcxOGJ5LWJ6RDFlQVYxZXd3S3FVYXY0QzBTOHRtSmdBR2pTekw1N1I4UTlCM0lyS3JjNEx6OWVBZ2pOcU1CdnFRc2dveVM0bC1pVmdqNWxhbXo5RHlsSW0yR3EwT05lOU9vd3VfSXF1NGZqN1hQX2tGN3lGNi1r?oc=5",
-      "medio": "El Mundo CR",
-      "fecha": "2026-11-28T01:34+00:00",
+      "titulo": "Costa Rica: Se está brindando asistencia consular a Francesca Albanese.",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm1WUVdrVWZZajlVTk5TWFhpRzVQRXc1bjhoZTMtU2M2WVBMWnZ1WUJoZmNIcVJ1N3M0UkVTRTZpV1VaTVZnemg0RFdCMUxvb1VtTGxqZHVNRklJSHFYZndyY1ZiV1FmclN5SWNxdHhlLWY1VDc4WklrcC1tQnlUaWZqN1hCZFJyMHZXVWFUV2s1RXEzQXh3OXB5b1hpcW5QTkVZVGRKUHhmMzduNkE?oc=5",
+      "medio": "Agenzia Nova",
+      "fecha": "2026-11-28T09:16+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Daniel Angelici se reunió con el presidente del Senado italiano en la previa de las elecciones del COMITES",
-      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUlIzLTJnY2o3Qnd6TFFtNmY4ckQwaFp4RTdxamp1dDNpdG1ZRk1PaDA3c3BOUm9WZGJ2OXg1ZGNXNU9tMHNwQzc0MG9kWF9uTU9RNVgxXy1TTmtDd2JlSG1iOEUwcEJDWDJ0NnlwOTZTZFJXU0J1ZnBvXzdPOVBwbjBDY1pBYmZYcVJDN21HTk5mUV9JWHBmemtUM2ctU21HRjZuNTBpVDkwWWhQQnhvYTU3OHVXZG5reGdwcks1MmhNWEl6aU40UEFROHdZUklSQmZKeC1SYmNKMzZlOWh1Q1gwZ0V4OXFDRUNYZlctLThZT203NWlmMUFYNXl1RUV3OUHSAZACQVVfeXFMUEdPOVFQVUluQm4wcjBWUE9RSGlwVkxjLTdvTVVYdU92ekRmaXMtMGxuUEZtVWlzQkhvM0c4SDg3aU1Cb052Yl9tVXhVWjhjdzktdlJYY1E2NEt5WUlpbkNJN0dPdW1kNW5wTVA0dlNrbUV4NGRPNk1DZlpaNksxOFpFaDZkMXV4eGZGOW9lbFdvQlpHM0E4SGNfQlN1aEotaU9XYllRY0MwTDRXUUNJT0pvMWswWlpJZWJzUmk3SHhuTXFaRmdsdUg1NjE3WWVXdkpoWVdkN21laDQ1eVlnUmFmQm12ZzlmSVpRNjdSS2duaEVfSXZCaGNRTl9jUTRNWVdERHNTZHFGTXNGNFZ4bFg?oc=5",
-      "medio": "Agencia Noticias Argentinas",
-      "fecha": "2026-11-26T21:59+00:00",
+      "titulo": "Daniel Angelici fue recibido por el presidente del Senado de Italia",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1M3c0o4SlpYVHNFOC0zVlhDZUQ1QW90UkJieXlwbnNfbE10SDh3QThOdjhTaHNqbXQxQjYwUlRSRTFNQ3ZORl9JQUFodDlCcGpZWms3c0dwUy1PQmxVenVDd3pzQUZmRllRa19kVnJYcldTN1E5SjZFSlptSElGR2NuX041NnNMbDJhQm5lcUVsRmJWaDlLSWRmUGpEZ1VvUjVyZ0tpSmpyd255ZktB?oc=5",
+      "medio": "Diario Popular",
+      "fecha": "2026-11-26T15:43+00:00",
       "tema": "Comunidad"
     }
   ]
