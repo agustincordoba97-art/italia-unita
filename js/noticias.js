@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-11-28T18:15+00:00",
+  "actualizado": "2026-11-29T03:04+00:00",
   "items": [
     {
       "titulo": "Elecciones COMITES 2026: USCIL propone renovar la representación de la colectividad italiana en la región L...",
@@ -10,10 +10,10 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Ciudadanía italiana: «Cambiaremos su pésima ley», dice Porta a Tajani",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUVFsZkIzODEyVWo4SDI1NUNvckZHRldLclExSjdDMEJsSU9hdVQzdU5KQWxLeXZIYVpMTGhNT05SRXVPZU5xbE9ERmRySDh0ZThCclRiUERtWVlMTjBueG9mdFdFc0J5?oc=5",
-      "medio": "Insieme",
-      "fecha": "2026-11-27T12:44+00:00",
+      "titulo": "Escándalo en Italia: Aprueban prohibir la burka en las escuelas",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJEN0ZER2RBbklrVGd0NlNWVFFrT2t5SXp2NEM2czVDTUFxTDFVNlE3MUs4YWVVeEJBYWVUSFVUQmN0NjhuY2c5NTFjb180dGkzYVMwVG01SG1jVGtSRnlpVi1MNTBuYTVEcjVGa2VUcWZWc1FHd1l6Y3F1bVhiRVdDSDkwVFUyX0N6d3YyamQ1S2s?oc=5",
+      "medio": "La Conexión USA",
+      "fecha": "2026-11-27T22:13+00:00",
       "tema": "Consulado"
     },
     {
@@ -31,10 +31,10 @@ window.NOTICIAS = {
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Costa Rica: Se está brindando asistencia consular a Francesca Albanese.",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm1WUVdrVWZZajlVTk5TWFhpRzVQRXc1bjhoZTMtU2M2WVBMWnZ1WUJoZmNIcVJ1N3M0UkVTRTZpV1VaTVZnemg0RFdCMUxvb1VtTGxqZHVNRklJSHFYZndyY1ZiV1FmclN5SWNxdHhlLWY1VDc4WklrcC1tQnlUaWZqN1hCZFJyMHZXVWFUV2s1RXEzQXh3OXB5b1hpcW5QTkVZVGRKUHhmMzduNkE?oc=5",
-      "medio": "Agenzia Nova",
-      "fecha": "2026-11-28T09:16+00:00",
+      "titulo": "Zona Vino, motivo para compartir",
+      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01TXJPZHBVczMyYV9ZRnVkY2pNR2xKTDRRdGgwZVdNeTU5X3c4OGV0dmpKUkI5QkZZRlQ2WUJOMHY2V3FwRkc0OXVYNmZzT0dYdHpWT05NdUY3LTltOF9SWFZmUnhVZlpsUjJOekFiTnI2MlE?oc=5",
+      "medio": "Reforma",
+      "fecha": "2026-11-29T02:05+00:00",
       "tema": "Italia y Argentina"
     },
     {
