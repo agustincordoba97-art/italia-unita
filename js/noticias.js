@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-11-29T18:43+00:00",
+  "actualizado": "2026-11-30T03:28+00:00",
   "items": [
     {
       "titulo": "Ñoquis del 29: ¿de dónde viene la tradición que también se mantiene en Paraguay?",
@@ -10,17 +10,17 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Ciudadanía italiana: «Cambiaremos su pésima ley», dice Porta a Tajani",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUVFsZkIzODEyVWo4SDI1NUNvckZHRldLclExSjdDMEJsSU9hdVQzdU5KQWxLeXZIYVpMTGhNT05SRXVPZU5xbE9ERmRySDh0ZThCclRiUERtWVlMTjBueG9mdFdFc0J5?oc=5",
-      "medio": "Insieme",
-      "fecha": "2026-11-27T12:44+00:00",
+      "titulo": "Escándalo en Italia: Aprueban prohibir la burka en las escuelas",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJEN0ZER2RBbklrVGd0NlNWVFFrT2t5SXp2NEM2czVDTUFxTDFVNlE3MUs4YWVVeEJBYWVUSFVUQmN0NjhuY2c5NTFjb180dGkzYVMwVG01SG1jVGtSRnlpVi1MNTBuYTVEcjVGa2VUcWZWc1FHd1l6Y3F1bVhiRVdDSDkwVFUyX0N6d3YyamQ1S2s?oc=5",
+      "medio": "La Conexión USA",
+      "fecha": "2026-11-27T22:13+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "22 locales celebran la cocina italiana en Mendoza",
-      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGExWm5kMlprTHJsdHpjTEpBVnIzWl9IQzF1MkV1WlZhMk9sSGlWcFdPakxTS1hRY2ZvUnREeDN4bGk4UVZoRFZrRzFuM0dBQUFWQ0FGYTlWLWJLSUtrb2JWYnFXNGMtYU96OTNYaXphSkhTSEVJb1pfVVd4Q0xaOTJtWkowbjU2M2xXRQ?oc=5",
-      "medio": "CuyoNoticias",
-      "fecha": "2026-11-29T13:51+00:00",
+      "titulo": "En Tarija la cocina italiana celebra su riqueza cultural con una semana de actividades en Bolivia",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2dCR2JvN0dxWUUzek9fVFZmcDVmOEFzbV8xTEY4SFY0aVhfQmxva1pPZDRyY2VnbjBDOUJDb1JlbGdrWkZLak9kSmVQdkpVandfSWVQNjBQSVN5Y0Z4YWgtaTEwVVZ1cGZVdVpaZ1BhYndXLVFnS3A5NEtnUC13SXgzNkRGUjlDS1BmRTluT192S2I1eWx2d2pxZTliX1B2QjRjdHhlVExQSVNtbHdlVUxaYWtrNDRqN0E5ei1heWpFLTI3dF9hN3NNSzA4blRG?oc=5",
+      "medio": "La Voz de Tarija",
+      "fecha": "2026-11-29T20:52+00:00",
       "tema": "Cultura"
     },
     {
