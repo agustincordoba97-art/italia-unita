@@ -1,26 +1,26 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-11-30T03:28+00:00",
+  "actualizado": "2026-11-30T23:26+00:00",
   "items": [
     {
-      "titulo": "Ñoquis del 29: ¿de dónde viene la tradición que también se mantiene en Paraguay?",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGZ4ZkVMTmFkS19uZWMwR0htZ1ZKQjFLV1NpaWhBdXpZU1VhUkFMRzR5aURFcHl0dER2eTFlSnFheFRjWmRjMjB0OWg3ZnAwOTZjSDVDQndyekdxU2wwWmZ2OUJSSjk0MGF6RGJ4YmVFamNOMHBHLTBMNVVLZmh4R2ViRzNYSFJaelZhOGtZVWdVVTFtREhvZmNIcXNZMjdIRFR3ZXZGd9IBrAFBVV95cUxPemhYSktSZkZrVGJheEVveEZPNXBkbE5hY0VxeWdEZ2QwN2dOSnVfMk9kUXR0dXFaQTF0OW85WXFyT2pfSGJOOWRWRTM3OTgxSkVHQ0U0YWk5S1RXdlZKSEhURWdYZThGUjBTTTdRRkg2OEJLSkV4cjlrdVhlOVN0UUZZcFVNSEN2SDhGb1lkOFdRdllUU2R0SjlVN1RrRnV3TUhpZENpZU9EWlI5?oc=5",
-      "medio": "El Nacional - El diario de los lectores influyentes",
-      "fecha": "2026-11-29T10:00+00:00",
+      "titulo": "La colectividad italiana elegirá representantes el 4 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTAxbDc1NjM2SVFqY3dBOGJESnhPN0xaYTlXRHZBUjhfN2RBcUxaRm1ScUtfY3hDTDFhMVl5RmNrUEY0dXE5aVhPQmNkRl9JUE9KTExLNFBNbkJ2NmpUc2c3X1ZZdXpsTF9iMF9kNTFEYlB2U1ZFcnJMTjRvMUZjRThweGVtaXc3WHFoUnJyT1hnZFBpeWFXTE84NGZoQkNsbVNpeURQV0RyTERyQkpBZF8ydHNEMUZB0gG-AUFVX3lxTFBtNWxsU0RqLUFBVlVCX3JqeWxVYmJheDVveEF6QXdjV0VGLTRIQTYxNWw1UHl6RDJ0eDlncVBsdzAxc1BmTG5fQW9aNzQ0S0ZpemRhdjRKLUhQRW4zUFR4Ql9xbnlaNHpIT0Fpb0hOVEZ5cE00aXFuN2VtQURneHAtNFRTeWpKMl95aW90TTlkZGhyQlFOUHNuNE40eHB6czBLZG01akY4M3h0Y1hCUFNWMVYyMktyRUhmRlhrX1E?oc=5",
+      "medio": "Clarin.com",
+      "fecha": "2026-11-30T20:42+00:00",
       "tema": "Comunidad"
     },
     {
-      "titulo": "Escándalo en Italia: Aprueban prohibir la burka en las escuelas",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJEN0ZER2RBbklrVGd0NlNWVFFrT2t5SXp2NEM2czVDTUFxTDFVNlE3MUs4YWVVeEJBYWVUSFVUQmN0NjhuY2c5NTFjb180dGkzYVMwVG01SG1jVGtSRnlpVi1MNTBuYTVEcjVGa2VUcWZWc1FHd1l6Y3F1bVhiRVdDSDkwVFUyX0N6d3YyamQ1S2s?oc=5",
-      "medio": "La Conexión USA",
-      "fecha": "2026-11-27T22:13+00:00",
+      "titulo": "Es oficial según el Consulado de Italia: la ciudadanía italiana por beneficio de ley para hijos menores pasa a ser gratuita hasta mayo de 2029",
+      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOeHU5X2lUZUdqR2pqalNkWXV0NDB2dEFFUlJaY0NlVnhfa0ZxMXQ1UHNaNjVMRm4za1ZtZUZRNGxmT0k1ZGxDRTlZem5fYUVrTnVhNTZtMWZKT29qb2dzMnlfcWprNXU4NldDTDRCY1RCYk5veDhrZnk1X0FXRDNjN1hSZzFyZk9aeUp4RkRvdVVFb3ZtSkpFYUtOYzNhWWdhaXdSQzZHbU9RU0xHQ05vd3RzTXBuZmNaUjBjcGtwXzNmQ2JZS2I2WnF6OTRYQ1dzVlBpVXE3MFdiMXQyMzA3VG0xb0hMcmVwck9kdFVSaWRWOUhfVG90dUpQODZabS16Z2FkMmlqNEpVWklJeU8xWkJjdXZrbFXSAbICQVVfeXFMTXBnQWdYeG4tVXg2bkpRa3Mwbkd3Ykx3UjExZERNUll5eU9XUk1XLW5TVVlVN0RCZzg3R1RMTDRsaFR4b3hzcjdaY1lENF9iRGI4LVBndmd6VVdpQmwtNXVPeVN4NWZNWkRqVXl5NnVvN0QzdXZsLTBiQ21GQ3BJNUswQzdUWDBQNXhaMmlXaHJ6MGxaUVFNcFlfdko4QXBiLXB2YU1oMU1RVUx5ZHZIbGpPVU9PQ2pXOGdKcy1XSWJORnE1dWVvTG5FdzdOR2xZZlQ4MUx6bElDVGtKM0t6anhOQlNiYXdfU2hBam04X0djZm5lQjJvWTN5aGpGV01ITVBJTEVhWHE3bmZTRURNejAtcTl3bFVMQ2xBdENob01oSFR5cVM5Vlh3NjJNSExKRml3?oc=5",
+      "medio": "El Cronista",
+      "fecha": "2026-11-26T12:47+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "En Tarija la cocina italiana celebra su riqueza cultural con una semana de actividades en Bolivia",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2dCR2JvN0dxWUUzek9fVFZmcDVmOEFzbV8xTEY4SFY0aVhfQmxva1pPZDRyY2VnbjBDOUJDb1JlbGdrWkZLak9kSmVQdkpVandfSWVQNjBQSVN5Y0Z4YWgtaTEwVVZ1cGZVdVpaZ1BhYndXLVFnS3A5NEtnUC13SXgzNkRGUjlDS1BmRTluT192S2I1eWx2d2pxZTliX1B2QjRjdHhlVExQSVNtbHdlVUxaYWtrNDRqN0E5ei1heWpFLTI3dF9hN3NNSzA4blRG?oc=5",
-      "medio": "La Voz de Tarija",
-      "fecha": "2026-11-29T20:52+00:00",
+      "titulo": "El Centro Cultural de la UNC propone dos miradas del cine italiano contemporáneo",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHVmVy1FQllrZkN6aHA4X2hKYnp4bzlFNDZoeUhKbXZvTEMtREFFUDU2RDJsbTlTbzJfaGFqRXZ6cHlCb3U0Tk4wQThfb2QwTWxjRG43XzZQa0NvTThRVGNraHVtTEpBdjJVcmJqZ1VCdy11SzNsbjBLSkF1TWpyQ3F2WVBKZnRlLTJSbmk5aWludXdZLU4tNFJCY1RMOFlCVDYxNjJvLXo1RzNkZER0T3FGbW9VVWhGcVRHQ2FzWHFaU1J6TmNDT1R4VjUwd25CWUw4SldtWQ?oc=5",
+      "medio": "Cba24n",
+      "fecha": "2026-11-30T20:39+00:00",
       "tema": "Cultura"
     },
     {
@@ -31,17 +31,17 @@ window.NOTICIAS = {
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Embajada de Italia solicitó reiteradamente a Costa Rica permitir el ingreso de Francesca Albanese",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXM3YUFxNE5MZUdkc0JaY0VBNnl6cWtBV2lfdXNqQ3VjVFVJY2EyN3NoQ056Z2QxS21Da0NfREc2NGZiWE5oSW1kX3czRVZrQTcxOGJ5LWJ6RDFlQVYxZXd3S3FVYXY0QzBTOHRtSmdBR2pTekw1N1I4UTlCM0lyS3JjNEx6OWVBZ2pOcU1CdnFRc2dveVM0bC1pVmdqNWxhbXo5RHlsSW0yR3EwT05lOU9vd3VfSXF1NGZqN1hQX2tGN3lGNi1r?oc=5",
-      "medio": "El Mundo CR",
-      "fecha": "2026-11-28T01:34+00:00",
+      "titulo": "Cancillería se desmarca de impedimento de ingreso a relatora de la ONU sobre Palestina: “Es exclusivamente de resorte migratorio”",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVXg0TFNGQUhMTndIc0xfV0RFbmY5di1iOVVsdkw2RzE1cFh6T09RUDBrN3I0QjV0LVdDbVRxWTJ4eTU3SUtuYVNoVWlJa052RmROSTNLYkZha2RCMldmQU1oWUp6d3FEUjdRbjhpZk5xVVZQQk9DaFlsXzJ0MlYxR0UzUDdSU3l2bk9Kek1rVWQ1di1CcTdIZ1lYd1d3ZW14SEtWR2RwQ3Vwc0ZiODJsOVVUVDk0blF3MllBVWlyeTdZVHdJTVl6bnRBMHNrLWJUc2FFdWRGeUVlX3dzNjY0TWxzRXp6eG1RQXVJTnNMSzJWY1k?oc=5",
+      "medio": "AmeliaRueda.com",
+      "fecha": "2026-11-30T23:11+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Plaza Italia: Los Portones de Palermo, Garibaldi y la plaza donde Buenos Aires discutió su memoria",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVpURVY4b1BIeUdIajk4WUZQdmVTMWg5SDQzZnpPTVkxYkkyVXRLQzgySlZobS1jRENuZmo0UkFINS1GTHpKaFJDR3ppM3pSSGltdjB3N0JtSUxOdHdfSlMzSDFWalpJMGVKT3VDYWhGQV9ZaFFGQnFCSU5waFE3bDgtb0U5SW5EdUdYRnlXUHBQUWlRczBtU2dWZ0tmQjVZNVFkLTZSYTVKb2t2M2Rtdk5IYVZ1TTJ4WnVMc0ppajRrYjVWbWw5cjZjai1GYUxi?oc=5",
-      "medio": "Palermo Online Noticias",
-      "fecha": "2026-11-28T13:44+00:00",
+      "titulo": "El Círculo Siciliano de Santa Fe cerró el año y presentó a su nueva comisión directiva",
+      "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdkhZa25oRlFkbDEtQ0VLLXBYa0JUaU5pckw4SE5yTlE2SG1aOUFERnpLUWFzczUzLTR0dHd2U3JlOGFxSTNrNk52TmkwYmNERUdXRngwS3B4Y1pIeGFEbWtTU01pTnd1dGZWSXl3RVA0UDFfNUxGbHdmek5QTV9pYWJfN2RiRHR5U0VtTERUY3ppLWhYMEFDRTN0TDV0Qm5vZGJVdWppbmdUXzZ1T2c0T1ZoU3ZVOHdFOE1yRFNPX0x0eUI2eVYtaGxsRThla1NHYWlrTC1zWXRmMW82N1c4VlI2WUczODFKNUlLQjYyUWNzbzlPWW8zMTM4cDNZT1d0SVFfR1ZDUGJaeV9RWmlTNFlyNFZYTGJac2RaMw?oc=5",
+      "medio": "El Litoral",
+      "fecha": "2026-11-30T12:22+00:00",
       "tema": "Comunidad"
     }
   ]
