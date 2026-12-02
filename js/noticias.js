@@ -1,26 +1,26 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-11-30T23:26+00:00",
+  "actualizado": "2026-12-02T08:02+00:00",
   "items": [
     {
-      "titulo": "La colectividad italiana elegirá representantes el 4 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTAxbDc1NjM2SVFqY3dBOGJESnhPN0xaYTlXRHZBUjhfN2RBcUxaRm1ScUtfY3hDTDFhMVl5RmNrUEY0dXE5aVhPQmNkRl9JUE9KTExLNFBNbkJ2NmpUc2c3X1ZZdXpsTF9iMF9kNTFEYlB2U1ZFcnJMTjRvMUZjRThweGVtaXc3WHFoUnJyT1hnZFBpeWFXTE84NGZoQkNsbVNpeURQV0RyTERyQkpBZF8ydHNEMUZB0gG-AUFVX3lxTFBtNWxsU0RqLUFBVlVCX3JqeWxVYmJheDVveEF6QXdjV0VGLTRIQTYxNWw1UHl6RDJ0eDlncVBsdzAxc1BmTG5fQW9aNzQ0S0ZpemRhdjRKLUhQRW4zUFR4Ql9xbnlaNHpIT0Fpb0hOVEZ5cE00aXFuN2VtQURneHAtNFRTeWpKMl95aW90TTlkZGhyQlFOUHNuNE40eHB6czBLZG01akY4M3h0Y1hCUFNWMVYyMktyRUhmRlhrX1E?oc=5",
-      "medio": "Clarin.com",
-      "fecha": "2026-11-30T20:42+00:00",
+      "titulo": "La Sociedad Italiana Dante Alighieri celebra 114 años de historia",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSkx4WEVhR3BSNmx3RXdWYkplNmxTM192cEI0RFFlQWZ1VkoteWtJTFFXNmNMTUJTZVozdFZCS2lSWGhhX1IwcVdVbFc2MGM3eDUtNko0R0h4eEFUcDA5VFNvQWdLNjFwRlVaai1adjNFRlFKc2JQME9URktjUmstV3pta1M0T0hxYkE0a183Vm5uY1htc0t6QjJpRUk3LVJ0TjVtMHcwU3AwYWk4bXl0Qm94NG5hS2xSY29CbnRR?oc=5",
+      "medio": "EL MENSAJERO DE LA COSTA",
+      "fecha": "2026-12-01T17:08+00:00",
       "tema": "Comunidad"
     },
     {
-      "titulo": "Es oficial según el Consulado de Italia: la ciudadanía italiana por beneficio de ley para hijos menores pasa a ser gratuita hasta mayo de 2029",
-      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOeHU5X2lUZUdqR2pqalNkWXV0NDB2dEFFUlJaY0NlVnhfa0ZxMXQ1UHNaNjVMRm4za1ZtZUZRNGxmT0k1ZGxDRTlZem5fYUVrTnVhNTZtMWZKT29qb2dzMnlfcWprNXU4NldDTDRCY1RCYk5veDhrZnk1X0FXRDNjN1hSZzFyZk9aeUp4RkRvdVVFb3ZtSkpFYUtOYzNhWWdhaXdSQzZHbU9RU0xHQ05vd3RzTXBuZmNaUjBjcGtwXzNmQ2JZS2I2WnF6OTRYQ1dzVlBpVXE3MFdiMXQyMzA3VG0xb0hMcmVwck9kdFVSaWRWOUhfVG90dUpQODZabS16Z2FkMmlqNEpVWklJeU8xWkJjdXZrbFXSAbICQVVfeXFMTXBnQWdYeG4tVXg2bkpRa3Mwbkd3Ykx3UjExZERNUll5eU9XUk1XLW5TVVlVN0RCZzg3R1RMTDRsaFR4b3hzcjdaY1lENF9iRGI4LVBndmd6VVdpQmwtNXVPeVN4NWZNWkRqVXl5NnVvN0QzdXZsLTBiQ21GQ3BJNUswQzdUWDBQNXhaMmlXaHJ6MGxaUVFNcFlfdko4QXBiLXB2YU1oMU1RVUx5ZHZIbGpPVU9PQ2pXOGdKcy1XSWJORnE1dWVvTG5FdzdOR2xZZlQ4MUx6bElDVGtKM0t6anhOQlNiYXdfU2hBam04X0djZm5lQjJvWTN5aGpGV01ITVBJTEVhWHE3bmZTRURNejAtcTl3bFVMQ2xBdENob01oSFR5cVM5Vlh3NjJNSExKRml3?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-11-26T12:47+00:00",
+      "titulo": "Ciudadanía italiana y española: cómo acceder al nuevo asesoramiento en Neuquén",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEREVDZUVVBMU3oyeEstblVPYmdDNmFXVUZZUFMzT1dJQjVkdk50Y09MeEpzTHVKeWxneF8ydi1OVVU5OEUwZXBvaFhjUWVQOURpc0ttZlZHVW5PYk8zX3hDOFZwSEUweTRsX0x4UWFPYm5GbXh3clVidUR2UjhGSVl3TFR6YU80ZG9aMndGaVh5Yl9mdXJKTWotZm1ZWGVXT0JQT21GT3NzaHpnRE5NSDF0UDHSAbQBQVVfeXFMTXhERFQ2VFVQTFN6MnhLLW5VT2JnQzZhV1VGWVBTM09XSUI1ZHZOdGNPTHhKc0x1SnlsZ3hfMnYtTlVVOThFMGVwb2hYY1FlUDlEaXNLbWZWR1VuT2JPM194QzhWcEhFMHk0bF9MeFFhT2JuRm14d3JVYnVEdlI4RklZd0xUemFPNGRvWjJ3RmlYeWJfZnVySk1qLWZtWVhlV09CUE9tRk9zc2h6Z0ROTUgxdFAx?oc=5",
+      "medio": "MejorInformado.com",
+      "fecha": "2026-12-01T22:30+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "El Centro Cultural de la UNC propone dos miradas del cine italiano contemporáneo",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHVmVy1FQllrZkN6aHA4X2hKYnp4bzlFNDZoeUhKbXZvTEMtREFFUDU2RDJsbTlTbzJfaGFqRXZ6cHlCb3U0Tk4wQThfb2QwTWxjRG43XzZQa0NvTThRVGNraHVtTEpBdjJVcmJqZ1VCdy11SzNsbjBLSkF1TWpyQ3F2WVBKZnRlLTJSbmk5aWludXdZLU4tNFJCY1RMOFlCVDYxNjJvLXo1RzNkZER0T3FGbW9VVWhGcVRHQ2FzWHFaU1J6TmNDT1R4VjUwd25CWUw4SldtWQ?oc=5",
-      "medio": "Cba24n",
-      "fecha": "2026-11-30T20:39+00:00",
+      "titulo": "Entre volátiles bambalinas: un panorama de la literatura italiana",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT05Gd042UVRXc0M1amk1VlZ1b1BrRU1YWXpFUF9xLTdNUGpnamg5MWpjNFNxb3NBMm1NbTQ3enRQdTlURTl0anFoazN3TlRtX0thUlNoT1VORTRHbkZvY25XdE5SVDdYOXZHYi1XSzN5TTJ2MEdVNjZJY2xKRGMzZEUxZzlxSkhzaVNmWm5WSnh4NlYxSE5IRVJRTlcxLWJfV1ZPWHlOMmpBS0Z2WG1rRVpn?oc=5",
+      "medio": "Letras Libres",
+      "fecha": "2026-12-01T22:45+00:00",
       "tema": "Cultura"
     },
     {
@@ -31,17 +31,17 @@ window.NOTICIAS = {
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Cancillería se desmarca de impedimento de ingreso a relatora de la ONU sobre Palestina: “Es exclusivamente de resorte migratorio”",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVXg0TFNGQUhMTndIc0xfV0RFbmY5di1iOVVsdkw2RzE1cFh6T09RUDBrN3I0QjV0LVdDbVRxWTJ4eTU3SUtuYVNoVWlJa052RmROSTNLYkZha2RCMldmQU1oWUp6d3FEUjdRbjhpZk5xVVZQQk9DaFlsXzJ0MlYxR0UzUDdSU3l2bk9Kek1rVWQ1di1CcTdIZ1lYd1d3ZW14SEtWR2RwQ3Vwc0ZiODJsOVVUVDk0blF3MllBVWlyeTdZVHdJTVl6bnRBMHNrLWJUc2FFdWRGeUVlX3dzNjY0TWxzRXp6eG1RQXVJTnNMSzJWY1k?oc=5",
-      "medio": "AmeliaRueda.com",
-      "fecha": "2026-11-30T23:11+00:00",
+      "titulo": "Embajada de Italia solicitó reiteradamente a Costa Rica permitir el ingreso de Francesca Albanese",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXM3YUFxNE5MZUdkc0JaY0VBNnl6cWtBV2lfdXNqQ3VjVFVJY2EyN3NoQ056Z2QxS21Da0NfREc2NGZiWE5oSW1kX3czRVZrQTcxOGJ5LWJ6RDFlQVYxZXd3S3FVYXY0QzBTOHRtSmdBR2pTekw1N1I4UTlCM0lyS3JjNEx6OWVBZ2pOcU1CdnFRc2dveVM0bC1pVmdqNWxhbXo5RHlsSW0yR3EwT05lOU9vd3VfSXF1NGZqN1hQX2tGN3lGNi1r?oc=5",
+      "medio": "El Mundo CR",
+      "fecha": "2026-11-28T01:34+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "El Círculo Siciliano de Santa Fe cerró el año y presentó a su nueva comisión directiva",
-      "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdkhZa25oRlFkbDEtQ0VLLXBYa0JUaU5pckw4SE5yTlE2SG1aOUFERnpLUWFzczUzLTR0dHd2U3JlOGFxSTNrNk52TmkwYmNERUdXRngwS3B4Y1pIeGFEbWtTU01pTnd1dGZWSXl3RVA0UDFfNUxGbHdmek5QTV9pYWJfN2RiRHR5U0VtTERUY3ppLWhYMEFDRTN0TDV0Qm5vZGJVdWppbmdUXzZ1T2c0T1ZoU3ZVOHdFOE1yRFNPX0x0eUI2eVYtaGxsRThla1NHYWlrTC1zWXRmMW82N1c4VlI2WUczODFKNUlLQjYyUWNzbzlPWW8zMTM4cDNZT1d0SVFfR1ZDUGJaeV9RWmlTNFlyNFZYTGJac2RaMw?oc=5",
-      "medio": "El Litoral",
-      "fecha": "2026-11-30T12:22+00:00",
+      "titulo": "Parque Italia: más de 150 años de historia en el corazón de Valparaíso",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcklEMUhLb1pnQ1BzQU81X0JfcE9IUjNYc0x6WGlWaEJtckdyREtVVkRLazRKSnZ4WkNuLXdfRlBSRFM4NnhQcHY5UlFFY05xeHNtVzNhSXZ3TFFFdm90eTlSYXlYSTdQNF9SSWJQQVBiSEpnMG53LWI0TllOU2ZnQ2R1cGwxMHhHMkFpMWR0R3hwRkt1UUp0YTRyVmJoV3pXZDhZekpYUE5kbFVI?oc=5",
+      "medio": "Apuntes y Viajes -",
+      "fecha": "2026-12-01T13:04+00:00",
       "tema": "Comunidad"
     }
   ]
