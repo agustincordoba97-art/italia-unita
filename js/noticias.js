@@ -1,40 +1,40 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-03T12:40+00:00",
+  "actualizado": "2026-12-04T11:04+00:00",
   "items": [
     {
-      "titulo": "La Sociedad Italiana Dante Alighieri celebra 114 años de historia",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSkx4WEVhR3BSNmx3RXdWYkplNmxTM192cEI0RFFlQWZ1VkoteWtJTFFXNmNMTUJTZVozdFZCS2lSWGhhX1IwcVdVbFc2MGM3eDUtNko0R0h4eEFUcDA5VFNvQWdLNjFwRlVaai1adjNFRlFKc2JQME9URktjUmstV3pta1M0T0hxYkE0a183Vm5uY1htc0t6QjJpRUk3LVJ0TjVtMHcwU3AwYWk4bXl0Qm94NG5hS2xSY29CbnRR?oc=5",
-      "medio": "EL MENSAJERO DE LA COSTA",
-      "fecha": "2026-12-01T17:08+00:00",
+      "titulo": "¿Por qué el panetón se convirtió en un símbolo de la Navidad en el Perú? La historia de una tradición italiana",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcUpXTXh5eFQ3RWJPTlBacmZKN3Q1amcxQVZUTnFqcVp3V05rM3VlRF9wdnFZa0tXRlI2Znk3dk9LTWNEVjE0N1RFN1VCblhsUTNxTmpiVVpZTE12OS1EWlJKd2J1VURLakJ1bVB4VHpCdDdLN3VGZmoyZjFFUzJydF9IeDZPYXRLd0g3elE5bzZSZHNETkhqU1BLV0JkRXlWN0dSdjdpVEcxMzhGLWhUOU9wdHdoc3lMaEQ3TW5CSTNFeTcwN2hVVm1QS05IdWUwTXVURDVvVC1MQ01FRGc2OXJjc9IB_gFBVV95cUxNQmVUWDdoQ2V5WnZuOTdXQ1JnUjdMZkhPNE1mODI2bVFPODk0NWQ3UzlLY0JUeHRMZUVnR2h1WExrZW5DamFOSmxwY2cycUprcWVodGZ5OXdMbGdHNkpjTzBSSDN0X0tVLWNUV2lBcTBtd2Zmdmpsd2gySmNIcmdVWmhybnVzNEZDRHNCeVJPcERsMU5HTE5xeks1OVhGUVptT0Z3SnY5ZUZxMzdMLUtvYU5fOGlWV1VLd3F1U21vd3pQV1Z3LUtQYklCVWF4WnZJLXRVeGdzcFhMZmo2WExPZG93eU1TV2QwWGR1QVRhNVhZMjdTZXJkdDFkVG53Zw?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-03T16:35+00:00",
       "tema": "Comunidad"
     },
     {
       "titulo": "Lo exige la Ley 74/2025 para residentes en España: los nuevos requisitos y la tasa de 600 euros para pedir la ciudadanía italiana en el consulado",
-      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVNBYVplOGNtSFJ4cm5adjlabEdBSk1nX3BHNjBVZng1U1NIdW51SjZEVWRKWnVmaGgwaE02RS02ZEE3RGpLbENjQlhSdGkzTF9jUDhkU0twMFJPekZNN3pJdHdhZXFVaFFhdVNqMThnRmJYS05mVzJTNDBscklER3VkU01xYWpvWUFaUHpnYXFyVGFaZHdyYmZ3WUxrUV9ud0xfQTBYZHNNdTc4YXl4YUEwSmxkZHF2QmE0c0tFdDJQN0ZWOE9hVkJabVI5cXRnMTEtNi1reEJ4bXp2bThCeko0elMwbmhuTm5BcWluMDNIci1EdzZHeFJfVVotcjlpWWY2UWFqVzhyYl9kOW1iZk1RM1o1WHZ1SXc?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVNBYVplOGNtSFJ4cm5adjlabEdBSk1nX3BHNjBVZng1U1NIdW51SjZEVWRKWnVmaGgwaE02RS02ZEE3RGpLbENjQlhSdGkzTF9jUDhkU0twMFJPekZNN3pJdHdhZXFVaFFhdVNqMThnRmJYS05mVzJTNDBscklER3VkU01xYWpvWUFaUHpnYXFyVGFaZHdyYmZ3WUxrUV9ud0xfQTBYZHNNdTc4YXl4YUEwSmxkZHF2QmE0c0tFdDJQN0ZWOE9hVkJabVI5cXRnMTEtNi1reEJ4bXp2bThCeko0elMwbmhuTm5BcWluMDNIci1EdzZHeFJfVVotcjlpWWY2UWFqVzhyYl9kOW1iZk1RM1o1WHZ1SXfSAbQCQVVfeXFMTXo3cjNIVy1kelZMTDNIQlR0bEZ1R3k0UmVXN0xiR3BSWEQ5dzFEcFdKRGZaV2JScHhhbjRSMEdRdnRrVEdBOWRfM3ZiS09QdE95dENxTlFfQ2VBNnBPWmRXWFZSV3kzcnptYU16YjVfMmtlalhFZU9aR3EwcUVDMWtkSDl3S0FaN3VpNm4tM1hhXzI0UkVNMEdkOTE0V3pnU0w4M3BjckltaWtBWGNXUlZFaUpLRVpFRWJ1aXlFNEtBLVpxbEFCTE4xQ0xQZFdzRVpWek1vNnlQTFRRYjZzSzRWUzVrd1ZlLVRpc3dqcjYxc3JsY08tdHlUQ3RNamhWVTItZ2JreEdvWkFIZVNRSzNlSHdibHhkS3RGakRiZ3ZydHltcFF6RTR2UlhfSjJRUFRUOUs?oc=5",
       "medio": "El Cronista",
       "fecha": "2026-12-02T22:09+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "Chanel presenta su colección Métiers d’art 2027 en Roma",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY2F0ZWtTdTNjdHBtdFlvX2RCTk1CcThEWWxxTThXOFBkcjJFdjc5WVlkcGhRaUZDTnhoX25xY3R6ekwxLWJLcmFNYWdhY2ExQXl4SlFaLTlxNEtnY2t5VDFaNms3bGxZTnVGanhJLTdJaVhLY3JLWjFYUDQtaVJ0MVd1c1dDdw?oc=5",
-      "medio": "ELLE",
-      "fecha": "2026-12-03T09:21+00:00",
+      "titulo": "GUGA presenta en Madrid su cocina italiana a la parrilla rioplatense",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3JreUlabXhHSHdBaDNXcHBDSFc1SGltdzZONHZST2VjTlpsWFB1MFdTM0dENFM4cHVPWnAzbGRPWEdVcWZPTGlfd1hCQmdvbWFNa1NCNzg5aG9Pbk9oMjVBMHY0OEd2ZURIZlZXRDRwNWhwRFY4a1Z0c1UxeHBpdExEejlQdzdpMDU4eVBNUDRrdVpPZllhNXVpVm5PaTZjUldCWkt6UXI3LUZaSlRUWEUwOURlQ1hob1VVak54Zw?oc=5",
+      "medio": "Periodista Digital",
+      "fecha": "2026-12-04T08:03+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "\"Relatos de Humba\" multiplicará la magia ancestral en la Sociedad Italiana de Tucumán",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFB3RzZZd25jYzBVY0JWWXRUM2d4TEY1LW1TUHNncE9WVTRJMGhwSUI2cTlXeTZZOUlzajFQQV8xTi0tRVFzUkc5Rzh0TW1aUWhNVVBNaHNQMUU3VXVnOWlEckI0NG5DQ0xBaEpOUDA2R182bDQyVjNEY3U4ai14TFRPbFY1NWR6ZlREODVVeTd3a0prY1RPZGlrdzN3MXAwRjh4Zk5vN2pQblZ6aVRBcllYTVRVMzVRaHhj?oc=5",
-      "medio": "Diario Cuarto Poder",
-      "fecha": "2026-12-02T16:48+00:00",
+      "titulo": "La entrada es un juguete: estudiantes de Madryn llevarán al teatro una colecta de Navidad",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVpLY2YxVDFmNDJXbHRFWGltUDVfX0swMzNpTEpMOFdYN2RxN1FNMTRXdTJGZENQVW10VzU1M3M2T29NTDNkMFc3TGE4VDRydGZPNXQ5LUV3ZXk0b295VzhWNjM0SjQwRUdvd2EzQjRsWjM0NnI3QU1QU2F4UkZla2NQZUQ0ejJjNjVDMVFjZU1NRkw5MzhqcHZSUXJpWEJneVZKV0RZNFNHNnpvX3YtV1pUYzV4Nmdyc0xPSmt4Zk84YnNZaWJkd3Faa9IBvgFBVV95cUxNZjE3U0x2bWxWNFpjNUNOMkdSQU1oUk56Wjh6M1MwdnZDNFBNdUhuWGMwWVR6TFRVVUlFTW4tRk1LVHlDd3pWNWxVS2gwM0xLSEk4TUtJbWtKejFFV25QVTk1anJDTWJyeEtnU0hEZWhPRlhydS1QMUljbHk2TVFIb1lpYWNDV1dWeDRBQVN4TEdzTUgwVGF6OVZaUFdhMElmUXdHZm1WMG9ma0NNbGVFR3JWWUk4VTMzNXFYaWVB?oc=5",
+      "medio": "Madryn Ahora",
+      "fecha": "2026-12-02T15:36+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Jornada sobre desarrollo territorial e integración entre Italia y Argentina en la UNLP",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZvRXc3c3VkVjBxZzdacHk3TzlqZk9faTNLR2xiU3pEa01iVVhPTzl6bFowUUx5b2MwUm1URUxLZ2draWRsSHJ3T3pHTXhVa25IWjB5MW5wX0ZHbGcxdHJoSU9aVFdnYmxGRC1aRlRNbVdpamlWYWIzYlZsWlQ2cFlzVUtGOFo3OUlnekNaUnZyNnBfLXR4MjA4YV9WLTBld0xiTk9oSGQwXy1rQ0h6RnlrWWhzMWoyVlNUWVRn?oc=5",
-      "medio": "Infocielo",
-      "fecha": "2026-12-02T16:22+00:00",
+      "titulo": "El presidente del Senado apunta a la investidura de Feijóo entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdTY3TWNvME9ST3Z2YmdaUEJxZnVUMVdhb1dnMHpZUHFTNENjcUN2QmFkcHJaOUxVbk1nWXdfWkw1aHFXczJYU0JDbzA5eVZzclJ2WDJyRWYwUU1MQ2hfdTFkZ01QSG9uVldmOHNtS0tBMDBYLW9IYVExZTJUeFZyQ1dsMll3YURyY01sSnBiVVo2OHJwenhkQnhqTXkwVUpneW5UaWgxVHdWdUhPNEk4OVZ5TGZmMnlrQVBEZ0tBUUIyMWxFX1JMT3hwdnJVNm5pdlVaakZxWEQwRVlEWGxRQ2NpTHnSAeoBQVVfeXFMT0JObEhQVDdUZnMyVHV3OGZ5cC1FSzE3d3BOVVRPdm0wWmFBM19maFlCbTRQZG5xWUItY2hqODdQU2RfNkZwMXlmaHI1WFhJckpoVDVha1A4RGQ2Z3MyR1BwT3NNUjdTdnNyZ0Q0UVYwU25wT3dGeGRrV3dmaHpKV2VnUW1yaHN5LWVCYWtQUnVwbFQzcHotMjNwM3VsWEhDdXVvOGdNZEY3WWpMR1lUdEFJcHJ6Z09xNW1DR21jeHVjd0lhMmJ5dS1LSWE1VzVQZFM1TWVLbDF3N3NYMkVoMDFmeWxtWURjREtR?oc=5",
+      "medio": "Córdoba Buenas Noticias",
+      "fecha": "2026-12-03T18:34+00:00",
       "tema": "Italia y Argentina"
     },
     {
