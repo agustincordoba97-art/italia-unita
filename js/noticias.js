@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-04T11:04+00:00",
+  "actualizado": "2026-12-05T03:39+00:00",
   "items": [
     {
-      "titulo": "¿Por qué el panetón se convirtió en un símbolo de la Navidad en el Perú? La historia de una tradición italiana",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcUpXTXh5eFQ3RWJPTlBacmZKN3Q1amcxQVZUTnFqcVp3V05rM3VlRF9wdnFZa0tXRlI2Znk3dk9LTWNEVjE0N1RFN1VCblhsUTNxTmpiVVpZTE12OS1EWlJKd2J1VURLakJ1bVB4VHpCdDdLN3VGZmoyZjFFUzJydF9IeDZPYXRLd0g3elE5bzZSZHNETkhqU1BLV0JkRXlWN0dSdjdpVEcxMzhGLWhUOU9wdHdoc3lMaEQ3TW5CSTNFeTcwN2hVVm1QS05IdWUwTXVURDVvVC1MQ01FRGc2OXJjc9IB_gFBVV95cUxNQmVUWDdoQ2V5WnZuOTdXQ1JnUjdMZkhPNE1mODI2bVFPODk0NWQ3UzlLY0JUeHRMZUVnR2h1WExrZW5DamFOSmxwY2cycUprcWVodGZ5OXdMbGdHNkpjTzBSSDN0X0tVLWNUV2lBcTBtd2Zmdmpsd2gySmNIcmdVWmhybnVzNEZDRHNCeVJPcERsMU5HTE5xeks1OVhGUVptT0Z3SnY5ZUZxMzdMLUtvYU5fOGlWV1VLd3F1U21vd3pQV1Z3LUtQYklCVWF4WnZJLXRVeGdzcFhMZmo2WExPZG93eU1TV2QwWGR1QVRhNVhZMjdTZXJkdDFkVG53Zw?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-03T16:35+00:00",
+      "titulo": "Lasagna, tiramisú y lírica en vivo, así cierra el año la Sociedad Italiana en Salta",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTFYZm93VG8tR2tveElQZ2RPQVZkTnV3aVFnZmdRUkJaY2FyZUxJMzhxMGhVbjR0RVZsWng2NHRPU2JuV1ExRDlZdGQ0VENZUUE1Y1hqN0ZkdHBSX3NuclFTdFFpSnZxVVoyYWltU2dtLVhSRHdDU3VOY3VQYUl5UWp5ZlJLT2F0SUVJMzZUY1BrQ2UydG1rV2NPMGRHTDhqSTBDdkc1Um84NXdNVkNOMkxB0gG3AUFVX3lxTE9WTV9SZ1p6WFVOLXVHbFlXLUNPbWJNeUFrOW1TMnVyMWc0UDd3WFFoUGJZZlVRWG8zN2RfZkROQnI5TWdVVmpnTGlPUDJqekVCMkt5TzlULUQ4TnhxcTVROWtyN2swWTlIcUhLeDRuNmVXTWlDYi1PelA5U0VOTC00RXBlMHlaQ0tBMXY0YzZhM3o5aUwwZm5GakRGd1NpNWQtTDUtdEpqUnFxSnZkNExtVlBHQTJKSQ?oc=5",
+      "medio": "Gente de Salta",
+      "fecha": "2026-12-04T15:10+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "GUGA presenta en Madrid su cocina italiana a la parrilla rioplatense",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3JreUlabXhHSHdBaDNXcHBDSFc1SGltdzZONHZST2VjTlpsWFB1MFdTM0dENFM4cHVPWnAzbGRPWEdVcWZPTGlfd1hCQmdvbWFNa1NCNzg5aG9Pbk9oMjVBMHY0OEd2ZURIZlZXRDRwNWhwRFY4a1Z0c1UxeHBpdExEejlQdzdpMDU4eVBNUDRrdVpPZllhNXVpVm5PaTZjUldCWkt6UXI3LUZaSlRUWEUwOURlQ1hob1VVak54Zw?oc=5",
-      "medio": "Periodista Digital",
-      "fecha": "2026-12-04T08:03+00:00",
+      "titulo": "Fin de semana largo: cinco actividades para disfrutar de la Ciudad de Buenos Aires",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPell6cVd3NkxwTUNoWm52TzdoMm9DV0k4QTU2SkpsN0JRd2NWMHlLSFJMNFQ4ZVhYcElHcDg4cXlHRk1xZ3lObDNDTnUzM2xvRFVhZjZDQ0VxcjVQQmZsb3k4OG8xbDJvazlJdjdWNEdWLW1taDNwUDluRmZJR29TTGFJLUxEZWRURXMyTTdaOVJDWTBrM283cWxXeGJFS0dsWWtJb1o3aTRLckFpRXEtdzM4TnItUUxsbFV1TkQ4QXhqT1VLZGZaUGRMWXhDN0dneFE?oc=5",
+      "medio": "Perfil",
+      "fecha": "2026-12-04T20:35+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "La entrada es un juguete: estudiantes de Madryn llevarán al teatro una colecta de Navidad",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVpLY2YxVDFmNDJXbHRFWGltUDVfX0swMzNpTEpMOFdYN2RxN1FNMTRXdTJGZENQVW10VzU1M3M2T29NTDNkMFc3TGE4VDRydGZPNXQ5LUV3ZXk0b295VzhWNjM0SjQwRUdvd2EzQjRsWjM0NnI3QU1QU2F4UkZla2NQZUQ0ejJjNjVDMVFjZU1NRkw5MzhqcHZSUXJpWEJneVZKV0RZNFNHNnpvX3YtV1pUYzV4Nmdyc0xPSmt4Zk84YnNZaWJkd3Faa9IBvgFBVV95cUxNZjE3U0x2bWxWNFpjNUNOMkdSQU1oUk56Wjh6M1MwdnZDNFBNdUhuWGMwWVR6TFRVVUlFTW4tRk1LVHlDd3pWNWxVS2gwM0xLSEk4TUtJbWtKejFFV25QVTk1anJDTWJyeEtnU0hEZWhPRlhydS1QMUljbHk2TVFIb1lpYWNDV1dWeDRBQVN4TEdzTUgwVGF6OVZaUFdhMElmUXdHZm1WMG9ma0NNbGVFR3JWWUk4VTMzNXFYaWVB?oc=5",
-      "medio": "Madryn Ahora",
-      "fecha": "2026-12-02T15:36+00:00",
+      "titulo": "Puerto Madryn celebra la sexta Fiesta de la Italianidad",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFV6RERrbTFwdXhoMjNYdk1IaU5zV3hfTXI4QW00S2hxV25fRXM4RWZmU3J3Y3U4Y0pXN1RGUVZwXzhfRzJkTVE0SWxKQTdEU1B3N1dsYzdnR1JfalFraTY1MW0yN1g5ZndPeGxfbFZydGc4YmFXT1dpYVJhbDFYR282Z1RvSGdoNm9CVlZxRzc1Vmp1Ty0zZA?oc=5",
+      "medio": "Radio 3 Cadena Patagonia",
+      "fecha": "2026-12-04T17:43+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "El presidente del Senado apunta a la investidura de Feijóo entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdTY3TWNvME9ST3Z2YmdaUEJxZnVUMVdhb1dnMHpZUHFTNENjcUN2QmFkcHJaOUxVbk1nWXdfWkw1aHFXczJYU0JDbzA5eVZzclJ2WDJyRWYwUU1MQ2hfdTFkZ01QSG9uVldmOHNtS0tBMDBYLW9IYVExZTJUeFZyQ1dsMll3YURyY01sSnBiVVo2OHJwenhkQnhqTXkwVUpneW5UaWgxVHdWdUhPNEk4OVZ5TGZmMnlrQVBEZ0tBUUIyMWxFX1JMT3hwdnJVNm5pdlVaakZxWEQwRVlEWGxRQ2NpTHnSAeoBQVVfeXFMT0JObEhQVDdUZnMyVHV3OGZ5cC1FSzE3d3BOVVRPdm0wWmFBM19maFlCbTRQZG5xWUItY2hqODdQU2RfNkZwMXlmaHI1WFhJckpoVDVha1A4RGQ2Z3MyR1BwT3NNUjdTdnNyZ0Q0UVYwU25wT3dGeGRrV3dmaHpKV2VnUW1yaHN5LWVCYWtQUnVwbFQzcHotMjNwM3VsWEhDdXVvOGdNZEY3WWpMR1lUdEFJcHJ6Z09xNW1DR21jeHVjd0lhMmJ5dS1LSWE1VzVQZFM1TWVLbDF3N3NYMkVoMDFmeWxtWURjREtR?oc=5",
-      "medio": "Córdoba Buenas Noticias",
-      "fecha": "2026-12-03T18:34+00:00",
+      "titulo": "Brasil contra Italia y Argentina contra España serán los grandes duelos de los cuartos de final del Mundial Sub-17 de 2026.",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVBsYVRRRkVzNzBieElYSjg4eHI4TmdqNGlNRy1JVEZnQXh5T0dxSWh4UFY0X0tpMklUSnpFR2Ryc2RtT2t0UENKajNpdFY2SUVyR2hQcTJVa0Q5OVgtd1JoU0lMY0lqQnE1NFZkWFJPTzAyN18tWjAxTHNMQngzVXlEMWx1SGo4MjQwLTV5VnZrcnJ6VFhVT1FNSmwtR29mTFV5RnpaU3pqZnB5NVNr?oc=5",
+      "medio": "Vietnam.vn",
+      "fecha": "2026-12-04T23:24+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "La colectividad italiana elegirá representantes el 4 de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTAxbDc1NjM2SVFqY3dBOGJESnhPN0xaYTlXRHZBUjhfN2RBcUxaRm1ScUtfY3hDTDFhMVl5RmNrUEY0dXE5aVhPQmNkRl9JUE9KTExLNFBNbkJ2NmpUc2c3X1ZZdXpsTF9iMF9kNTFEYlB2U1ZFcnJMTjRvMUZjRThweGVtaXc3WHFoUnJyT1hnZFBpeWFXTE84NGZoQkNsbVNpeURQV0RyTERyQkpBZF8ydHNEMUZB0gG-AUFVX3lxTFBtNWxsU0RqLUFBVlVCX3JqeWxVYmJheDVveEF6QXdjV0VGLTRIQTYxNWw1UHl6RDJ0eDlncVBsdzAxc1BmTG5fQW9aNzQ0S0ZpemRhdjRKLUhQRW4zUFR4Ql9xbnlaNHpIT0Fpb0hOVEZ5cE00aXFuN2VtQURneHAtNFRTeWpKMl95aW90TTlkZGhyQlFOUHNuNE40eHB6czBLZG01akY4M3h0Y1hCUFNWMVYyMktyRUhmRlhrX1E?oc=5",
-      "medio": "Clarin.com",
-      "fecha": "2026-11-30T20:42+00:00",
+      "titulo": "Este sábado regresa el Mercatino di Natale a San Lorenzo: habrá gastronomía italiana, música y danzas",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6c9IB1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6cw?oc=5",
+      "medio": "11 Noticias",
+      "fecha": "2026-12-04T02:00+00:00",
       "tema": "Comunidad"
     }
   ]
