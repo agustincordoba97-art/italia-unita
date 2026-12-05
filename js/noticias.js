@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-05T03:39+00:00",
+  "actualizado": "2026-12-05T18:48+00:00",
   "items": [
     {
       "titulo": "Lasagna, tiramisú y lírica en vivo, así cierra el año la Sociedad Italiana en Salta",
@@ -17,17 +17,17 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Fin de semana largo: cinco actividades para disfrutar de la Ciudad de Buenos Aires",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPell6cVd3NkxwTUNoWm52TzdoMm9DV0k4QTU2SkpsN0JRd2NWMHlLSFJMNFQ4ZVhYcElHcDg4cXlHRk1xZ3lObDNDTnUzM2xvRFVhZjZDQ0VxcjVQQmZsb3k4OG8xbDJvazlJdjdWNEdWLW1taDNwUDluRmZJR29TTGFJLUxEZWRURXMyTTdaOVJDWTBrM283cWxXeGJFS0dsWWtJb1o3aTRLckFpRXEtdzM4TnItUUxsbFV1TkQ4QXhqT1VLZGZaUGRMWXhDN0dneFE?oc=5",
-      "medio": "Perfil",
-      "fecha": "2026-12-04T20:35+00:00",
+      "titulo": "Concluye en ciudad de Siracusa foro sobre cocina italiana",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnozY2hGQjVuZWxwUGgzS0VDNFQ3cGFXRHJSY25OdllRSGtVdDJqRnltTDc5bE5OUHlfQVdaMzZpMUx4S3J4Q25LZ1d6NmFyMTFnSXVKQm1qdXdqckFhUFUwOWYzdXFMTmtJcFpzUW15X2hYN29QOFBnWnRjYTNnS0FnYVROU05ObktWUWo2RG9EcEZ4aXJlS2JlMGdYakU?oc=5",
+      "medio": "Prensa Latina",
+      "fecha": "2026-12-05T13:40+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Puerto Madryn celebra la sexta Fiesta de la Italianidad",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFV6RERrbTFwdXhoMjNYdk1IaU5zV3hfTXI4QW00S2hxV25fRXM4RWZmU3J3Y3U4Y0pXN1RGUVZwXzhfRzJkTVE0SWxKQTdEU1B3N1dsYzdnR1JfalFraTY1MW0yN1g5ZndPeGxfbFZydGc4YmFXT1dpYVJhbDFYR282Z1RvSGdoNm9CVlZxRzc1Vmp1Ty0zZA?oc=5",
-      "medio": "Radio 3 Cadena Patagonia",
-      "fecha": "2026-12-04T17:43+00:00",
+      "titulo": "Este fin de semana, en Salliqueló, se proyectará Hechizo: bienvenidos a Hexe",
+      "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YNmJNei1ER3pPdGdBbEVRSmtHNGYzN0hOZXlQWDJuSVBEVU9IdERveWpDcFNsVExlYWlPc3N3YjdZNkZ5ZDF1Q05vbUo5Y0lyQjkw?oc=5",
+      "medio": "Veradia.com",
+      "fecha": "2026-12-05T10:31+00:00",
       "tema": "Patrimonio"
     },
     {
