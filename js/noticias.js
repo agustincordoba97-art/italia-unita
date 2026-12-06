@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-06T03:17+00:00",
+  "actualizado": "2026-12-06T18:44+00:00",
   "items": [
     {
       "titulo": "Lasagna, tiramisú y lírica en vivo, así cierra el año la Sociedad Italiana en Salta",
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Visitas y programación-Festival de Cine Italiano de Madrid",
-      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFgwaTYzMVRxeFgzWWR0LXRZdHlpMmxNV0VIUGc5bndIbTVpVFNaUUlEckItTVcyV2tSd3NxTWdPazFIRDhxYlBCRHh2UXNJMUJLdm5lYkZReXA2cE9NdEtKLTJBZU9vSHpMakVMMFhxVFN5YWlsaXhETEt3OUR0WnhvdXpITHFBc3dzV042OC0xSDg?oc=5",
-      "medio": "Mundoplus.tv",
-      "fecha": "2026-12-05T18:48+00:00",
+      "titulo": "La cocina italiana ya no tiene quien la herede: un año como patrimonio mundial",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQllwclRON0xhT3hrdmViRVdhR2hVUlB0dUhyWXhEU0xvcm5GdHExTFk3a1IwV2traEllQzRtM2p4OUtKeE1RcThTdWREOFEwV1MyeUdfYVVDWTdSOFlTSUZLLUNXT0xlSkRNLTBXcDJ0djJzbXdaT2JWSEtUR2ZaUS1FTmZpcDBUdzlNaHp5MkZLTmVDSUFV0gGcAUFVX3lxTE4zREtRZHg2Y0pMUFU1S2QyLVFscXJjdEI5WUhBOUFEcXExWEg1Zk8xU1kyWTA5SkZtakQ5Qjd3NXoyTDAwWGdsZlItOUZITXFvMDZhQ0NFZjNSdDlIUU9wcWE0aXhIYUVNVnpUaFJKZ1pIX2lFeFhlbjlnVnRoSFZNeE1KMmMzQmttdmVMX0Y5QzZsU2IyeS1XTG00dw?oc=5",
+      "medio": "ABC",
+      "fecha": "2026-12-06T18:34+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "San Lorenzo se prepara para una nueva edición del Mercatino di Natale: habrá gastronomía, música y danzas italianas",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeWtKZHJ6dG1GU3pDYno4MzZCVGlSd0FBVUlyN0J0ZE5OREVvS0prSHlTY3Z4UlRFNmRvZkZFUnNhRV9ieVFxSURiRTVJbnkwbGJidzYwdDA5X0hBRUdHSFJfOUgxUnU0blBUbXdUQjVVVjgxcTY1LUZrMUR4dElDZVBlYVFEbzRPNFh5cjNEZ1hBYjluQ3VycnhGNVhjNGNoTHRGSDVtVGluZmxNekx4NlRZQUlHVjZ4S2Z4NDdlMGhDU21FSWJvNUVVUmRUY2FudHhQMldWb2NWbjNGOC01aWJ2ZFo?oc=5",
-      "medio": "Infocielo",
-      "fecha": "2026-12-03T16:58+00:00",
+      "titulo": "Este sábado regresa el Mercatino di Natale a San Lorenzo: habrá gastronomía italiana, música y danzas",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6c9IB1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6cw?oc=5",
+      "medio": "11 Noticias",
+      "fecha": "2026-12-04T02:00+00:00",
       "tema": "Comunidad"
     }
   ]
