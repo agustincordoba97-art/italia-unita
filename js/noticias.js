@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-07T03:32+00:00",
+  "actualizado": "2026-12-07T23:51+00:00",
   "items": [
     {
-      "titulo": "Lasagna, tiramisú y lírica en vivo, así cierra el año la Sociedad Italiana en Salta",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTFYZm93VG8tR2tveElQZ2RPQVZkTnV3aVFnZmdRUkJaY2FyZUxJMzhxMGhVbjR0RVZsWng2NHRPU2JuV1ExRDlZdGQ0VENZUUE1Y1hqN0ZkdHBSX3NuclFTdFFpSnZxVVoyYWltU2dtLVhSRHdDU3VOY3VQYUl5UWp5ZlJLT2F0SUVJMzZUY1BrQ2UydG1rV2NPMGRHTDhqSTBDdkc1Um84NXdNVkNOMkxB0gG3AUFVX3lxTE9WTV9SZ1p6WFVOLXVHbFlXLUNPbWJNeUFrOW1TMnVyMWc0UDd3WFFoUGJZZlVRWG8zN2RfZkROQnI5TWdVVmpnTGlPUDJqekVCMkt5TzlULUQ4TnhxcTVROWtyN2swWTlIcUhLeDRuNmVXTWlDYi1PelA5U0VOTC00RXBlMHlaQ0tBMXY0YzZhM3o5aUwwZm5GakRGd1NpNWQtTDUtdEpqUnFxSnZkNExtVlBHQTJKSQ?oc=5",
-      "medio": "Gente de Salta",
-      "fecha": "2026-12-04T15:10+00:00",
+      "titulo": "En su primera elección, UNITI se convirtió en la segunda fuerza de la colectividad italiana",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3RYVWNXZFJVZGpoaF9xMFluYVV2TTNKX1MtRXZqOV9DZTlZRGd3ZzdGX1ZXa0xwMjZhYkpNTUUzTlNmb3d5UDZ3WWxaMmNOR2xPVTFXTVRZVTMwWHEteUtBNFFIN0dYQXFWY2tvNUYtbkRQSmxQRXNRQlhVSUtRNHJpTnhaQklvcF9qWDRiX1RFZE1EOTRMdHRBdUZQNmk2OXZscjZvWG9RU3dmUExxQTh5N2dhTy1OdmF0VlU1STVUbmV2T2M5U1ZLMjc1V1E?oc=5",
+      "medio": "Diario Popular",
+      "fecha": "2026-12-07T22:21+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,17 +17,17 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "La cocina italiana ya no tiene quien la herede: un año como patrimonio mundial",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQllwclRON0xhT3hrdmViRVdhR2hVUlB0dUhyWXhEU0xvcm5GdHExTFk3a1IwV2traEllQzRtM2p4OUtKeE1RcThTdWREOFEwV1MyeUdfYVVDWTdSOFlTSUZLLUNXT0xlSkRNLTBXcDJ0djJzbXdaT2JWSEtUR2ZaUS1FTmZpcDBUdzlNaHp5MkZLTmVDSUFV0gGcAUFVX3lxTE4zREtRZHg2Y0pMUFU1S2QyLVFscXJjdEI5WUhBOUFEcXExWEg1Zk8xU1kyWTA5SkZtakQ5Qjd3NXoyTDAwWGdsZlItOUZITXFvMDZhQ0NFZjNSdDlIUU9wcWE0aXhIYUVNVnpUaFJKZ1pIX2lFeFhlbjlnVnRoSFZNeE1KMmMzQmttdmVMX0Y5QzZsU2IyeS1XTG00dw?oc=5",
-      "medio": "ABC",
-      "fecha": "2026-12-06T18:34+00:00",
+      "titulo": "Caffè Vergnano celebra la cultura del café en la Semana de la Cocina Italiana en el Mundo – RC Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEVSMTRpWFRFT3BHQXZqOEQ3azVFN2I0bmczU0pvVkNiWVBDWkJnQUFDZXc2aDJOY3Jqcjd2VEJjdGdUclpPZDNKZ2pINXNDNWF3bW9vNy1OOTk0dnl5NlFGa0g3SHJ6UFFOa0JxVjhEN1ZTWG1qWWd1ZlJ0N2ZiM09ycmtCRGVmc0JHQUxJcEo5ci1CS243dzR0MF96d0tYN2REU0lkWm9WXy1HUGRFQ1BNS3JFSWM?oc=5",
+      "medio": "RC Noticias",
+      "fecha": "2026-12-07T23:00+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Este fin de semana, en Salliqueló, se proyectará Hechizo: bienvenidos a Hexe",
-      "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YNmJNei1ER3pPdGdBbEVRSmtHNGYzN0hOZXlQWDJuSVBEVU9IdERveWpDcFNsVExlYWlPc3N3YjdZNkZ5ZDF1Q05vbUo5Y0lyQjkw?oc=5",
-      "medio": "Veradia.com",
-      "fecha": "2026-12-05T10:31+00:00",
+      "titulo": "Llega la 6ª Fiesta de la Italianidad en la Calle",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmlQdkZVcmxNLUVoUG9nSVB3R3NxU2VrRUtrX1p5WnVOUTZWaks0cmRibmozRkFmN0dHcXhsaUhnd1VMVlZPRzE1eDN3UndxMi1EY0FNMW04eDdCTk1UdHU4T08wakIzdERMNl92Qm14c19ZMEd4anowMk82QnN2c2RCN1pIM2RKclpNWVE1MmliRVhVbGVCQzFQTEs?oc=5",
+      "medio": "Diario Jornada",
+      "fecha": "2026-12-07T11:05+00:00",
       "tema": "Patrimonio"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Este sábado regresa el Mercatino di Natale a San Lorenzo: habrá gastronomía italiana, música y danzas",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6c9IB1wFBVV95cUxPbVZ2T24zUVFkNm16MnlFYmZXU3dCTmlmMHB6YThGZXQzYjRmTndRel90TVR6aXo5aU54ZlIzaUZHWFVyZk0wNXduYlNzdHZGRTlIYV9qSlczZkM3a3JXaUhGdEpJMkdnQ3MwdzZBR1I5NXFPMlgwdHN4S0NBOGlLRkQ0R1dtTmtvTlh6cHVURzlFYnVZbjZKWlZueEpGaERqTkpzdUZPY1FqWmF5T1hQLUNTdDhFbDJvMGU5S3JlVEQtNzV1QWh6SGMwRFZRVGFnVjN1WVR6cw?oc=5",
-      "medio": "11 Noticias",
-      "fecha": "2026-12-04T02:00+00:00",
+      "titulo": "San Lorenzo comenzó a celebrar la Navidad",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVNwMDJibDBRMW5SRlFCWmk2Zl9wYVlVbENtYnZGb1NtcGc3T0JSLUxBbUktU3JMU05tVkhHZUJsM2lWajViTFZaNF9pUFBiNkJsVlFETVdwczhvWkZjbDZsU005NWkyOUlPdXphRnNpeDFxN3l1NUVEU2o2a0VFb2J5d1FUcElqZjZkeXM3QlJsN1dyT0RtX0ZzSG9aQUVGTVlV?oc=5",
+      "medio": "Diario SINTESIS",
+      "fecha": "2026-12-07T19:30+00:00",
       "tema": "Comunidad"
     }
   ]
