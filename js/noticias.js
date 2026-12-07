@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-06T18:44+00:00",
+  "actualizado": "2026-12-07T03:32+00:00",
   "items": [
     {
       "titulo": "Lasagna, tiramisú y lírica en vivo, así cierra el año la Sociedad Italiana en Salta",
@@ -10,10 +10,10 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Lo exige la Ley 74/2025 para residentes en España: los nuevos requisitos y la tasa de 600 euros para pedir la ciudadanía italiana en el consulado",
-      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVNBYVplOGNtSFJ4cm5adjlabEdBSk1nX3BHNjBVZng1U1NIdW51SjZEVWRKWnVmaGgwaE02RS02ZEE3RGpLbENjQlhSdGkzTF9jUDhkU0twMFJPekZNN3pJdHdhZXFVaFFhdVNqMThnRmJYS05mVzJTNDBscklER3VkU01xYWpvWUFaUHpnYXFyVGFaZHdyYmZ3WUxrUV9ud0xfQTBYZHNNdTc4YXl4YUEwSmxkZHF2QmE0c0tFdDJQN0ZWOE9hVkJabVI5cXRnMTEtNi1reEJ4bXp2bThCeko0elMwbmhuTm5BcWluMDNIci1EdzZHeFJfVVotcjlpWWY2UWFqVzhyYl9kOW1iZk1RM1o1WHZ1SXfSAbQCQVVfeXFMTXo3cjNIVy1kelZMTDNIQlR0bEZ1R3k0UmVXN0xiR3BSWEQ5dzFEcFdKRGZaV2JScHhhbjRSMEdRdnRrVEdBOWRfM3ZiS09QdE95dENxTlFfQ2VBNnBPWmRXWFZSV3kzcnptYU16YjVfMmtlalhFZU9aR3EwcUVDMWtkSDl3S0FaN3VpNm4tM1hhXzI0UkVNMEdkOTE0V3pnU0w4M3BjckltaWtBWGNXUlZFaUpLRVpFRWJ1aXlFNEtBLVpxbEFCTE4xQ0xQZFdzRVpWek1vNnlQTFRRYjZzSzRWUzVrd1ZlLVRpc3dqcjYxc3JsY08tdHlUQ3RNamhWVTItZ2JreEdvWkFIZVNRSzNlSHdibHhkS3RGakRiZ3ZydHltcFF6RTR2UlhfSjJRUFRUOUs?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-12-02T22:09+00:00",
+      "titulo": "Desde Brasilia, un camino para recuperar el derecho al voto de los italianos en el exterior",
+      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE41RGNSbnVMbHI4dWV0UjlzLUJvaXg0WkppRTFicVJPN0FUbnpMNXdxRTQ1dHZ0QkNRWWRtYjlsS1hEVmpKZDlDVVN1c2I5ZmdWTG5Wd2dXRlJ4QWFoUnFEMFh1VG1IbHlYdDgzdDZFby1Pdw?oc=5",
+      "medio": "Insieme",
+      "fecha": "2026-12-06T19:52+00:00",
       "tema": "Consulado"
     },
     {
