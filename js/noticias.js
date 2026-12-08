@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-07T23:51+00:00",
+  "actualizado": "2026-12-08T21:57+00:00",
   "items": [
     {
-      "titulo": "En su primera elección, UNITI se convirtió en la segunda fuerza de la colectividad italiana",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3RYVWNXZFJVZGpoaF9xMFluYVV2TTNKX1MtRXZqOV9DZTlZRGd3ZzdGX1ZXa0xwMjZhYkpNTUUzTlNmb3d5UDZ3WWxaMmNOR2xPVTFXTVRZVTMwWHEteUtBNFFIN0dYQXFWY2tvNUYtbkRQSmxQRXNRQlhVSUtRNHJpTnhaQklvcF9qWDRiX1RFZE1EOTRMdHRBdUZQNmk2OXZscjZvWG9RU3dmUExxQTh5N2dhTy1OdmF0VlU1STVUbmV2T2M5U1ZLMjc1V1E?oc=5",
-      "medio": "Diario Popular",
-      "fecha": "2026-12-07T22:21+00:00",
+      "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXpFMVRZLUF1b3lEZnBDQVBZbGEtZVFRM282X3Q3N1paZ1NYc3VwaFZ3MFpYNURuSl9aMTUzdDJrS29iczJ6TXcwSnRMUlhzc2luYzZBb0JWOHN3NEVMd09XaG1iOWkwZDVsVWgtcl9UTFBrdWY5Q0lSaFZhZF9aNXRfelJUeU1DbXpxRThn?oc=5",
+      "medio": "Noticias Urbanas",
+      "fecha": "2026-12-08T21:42+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Caffè Vergnano celebra la cultura del café en la Semana de la Cocina Italiana en el Mundo – RC Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEVSMTRpWFRFT3BHQXZqOEQ3azVFN2I0bmczU0pvVkNiWVBDWkJnQUFDZXc2aDJOY3Jqcjd2VEJjdGdUclpPZDNKZ2pINXNDNWF3bW9vNy1OOTk0dnl5NlFGa0g3SHJ6UFFOa0JxVjhEN1ZTWG1qWWd1ZlJ0N2ZiM09ycmtCRGVmc0JHQUxJcEo5ci1CS243dzR0MF96d0tYN2REU0lkWm9WXy1HUGRFQ1BNS3JFSWM?oc=5",
-      "medio": "RC Noticias",
-      "fecha": "2026-12-07T23:00+00:00",
+      "titulo": "La cultura italiana se tomó las calles de Santiago con una celebración sobre ruedas",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemZMX0ZGNE1QN3A3ZnZ3b3JGUGxWRTlIZ0t0Qm1zUko0OVpSZlkxeHRjRXVRTHpBNm44bHk4YnRkUklhWC1VZUFuX3lvMnBPMFQzY2Rlb05iX3ZKU1pIajJPenRSeGtnczh0d2RlSzFsbEd5NVJWdlU1dDN4a3IxMWdKRmxrWG9PWndYTnFhdFY5RlhONFV6eWNaNHlPQ2h1MENhbURTMzk4LXprVnAwdllEdmtsakk2?oc=5",
+      "medio": "G5noticias",
+      "fecha": "2026-12-08T13:26+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Llega la 6ª Fiesta de la Italianidad en la Calle",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmlQdkZVcmxNLUVoUG9nSVB3R3NxU2VrRUtrX1p5WnVOUTZWaks0cmRibmozRkFmN0dHcXhsaUhnd1VMVlZPRzE1eDN3UndxMi1EY0FNMW04eDdCTk1UdHU4T08wakIzdERMNl92Qm14c19ZMEd4anowMk82QnN2c2RCN1pIM2RKclpNWVE1MmliRVhVbGVCQzFQTEs?oc=5",
-      "medio": "Diario Jornada",
-      "fecha": "2026-12-07T11:05+00:00",
+      "titulo": "Sierra Chica celebra la fiesta patronal de Santa Lucía con una procesión y espectáculos",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXl1SVZBTngxYlVVakxKcC1OaFZESktMd21lbWFiczkwNG1xRGI0OGMxMjIzblhLc0Z2dVFzeFcxdnNPVXp5UV9rQXBKdGhVWXdqNnZaanYxQUtQUlV1MllZd1laQmdoeG43d2RqUTZwQVozWENvRl85bFNxWXpwdTFPdWRycVFMYllBWnAwU0xWLThlX0Rvc3loaEpfeE42YTNONmRwYWVMbzlhajQwTzFMdlFVOUtiLXc4TmxRVXFqNlVyRDBkVmpnR1JCZ0pLM2tiZUxtb03SAecBQVVfeXFMTU1aWG1LZk5VdUVuN3dLa3FhUmpxUVdhSk14RFhyV0NHUmNBMnZENzE2VlZmV1RYYVg5UXUxekJqaDNUS1R5M1pFd1hSbkdKN3JvYjhmT2cwLXNGWnh6YWNRUi1qSjJTbHJ5YzJmQ0tJaFdvMTkwRnlocEtyRW9zMXp0elNxYUlKQ2NVazJTd256RFJEYm8zS0FMZm9CZGliZmM3YzVDUVZMT1BMNi0tb2xoeDctSXVuWFRtZUxPQ1F2WFU4ellnN3EzcUZ4NTF5OFMyWVB0ckdLUmh1amxWS2ZTUUczTUUw?oc=5",
+      "medio": "Conexión 7400",
+      "fecha": "2026-12-08T00:54+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Brasil contra Italia y Argentina contra España serán los grandes duelos de los cuartos de final del Mundial Sub-17 de 2026.",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVBsYVRRRkVzNzBieElYSjg4eHI4TmdqNGlNRy1JVEZnQXh5T0dxSWh4UFY0X0tpMklUSnpFR2Ryc2RtT2t0UENKajNpdFY2SUVyR2hQcTJVa0Q5OVgtd1JoU0lMY0lqQnE1NFZkWFJPTzAyN18tWjAxTHNMQngzVXlEMWx1SGo4MjQwLTV5VnZrcnJ6VFhVT1FNSmwtR29mTFV5RnpaU3pqZnB5NVNr?oc=5",
-      "medio": "Vietnam.vn",
-      "fecha": "2026-12-04T23:24+00:00",
+      "titulo": "Andrea Melillo asume presidencia de la Cámara Italiana en Panamá",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYk8tUUFibFJ2NUZTZEQ2ZF9OMzg0d0JrR19lbUFLbjdUd0h6OGdWLUN3VjlpTWpaUWxNblBDMmhBRzJzQjhadWFESkh3RWczQU9JNnBSU3lwenpRZzREcy1vUWU0M2tGZzRLQ0ctbWV0SkVIZmhLVVo3ZHBlQWVHUWt2VHJIMGRLX0J2c053LTVDd3JfZ09ja29BR3ZoS0Z6V09qVDFTSm5rY0ZGa0hGUThEOTJYNmFmRVHSAboBQVVfeXFMTmJPLVFBYmxSdjVGU2RENmRfTjM4NHdCa0dfZW1BS243VHdIejhnVi1Dd1Y5aU1qWlFsTW5QQzJoQUcyc0I4WnVhREpId0VnM0FPSTZwUlN5cHp6UWc0RHMtb1FlNDNrRmc0S0NHLW1ldEpFSGZoS1VaN2RwZUFlR1FrdlRySDBkS19CdnNOdy01Q3dyX2dPY2tvQUd2aEtGeldPalQxU0pua2NGRmtIRlE4RDkyWDZhZkVR?oc=5",
+      "medio": "La Estrella de Panamá",
+      "fecha": "2026-12-08T00:00+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "San Lorenzo comenzó a celebrar la Navidad",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVNwMDJibDBRMW5SRlFCWmk2Zl9wYVlVbENtYnZGb1NtcGc3T0JSLUxBbUktU3JMU05tVkhHZUJsM2lWajViTFZaNF9pUFBiNkJsVlFETVdwczhvWkZjbDZsU005NWkyOUlPdXphRnNpeDFxN3l1NUVEU2o2a0VFb2J5d1FUcElqZjZkeXM3QlJsN1dyT0RtX0ZzSG9aQUVGTVlV?oc=5",
-      "medio": "Diario SINTESIS",
-      "fecha": "2026-12-07T19:30+00:00",
+      "titulo": "Legislatura: Sánchez Zinny dará un nuevo informe de gestión",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemZzdU9Dak50eTY0Q29mbm12M1NtMElRRWtBN1N5ZDE0SEFTX0F3TUtnUV9HWm85UE1TbHJiUjRYMndKdjJZeURXbzVURUgtbnUwdFluWDNsUG9kLUFXOE9NS0RzM2p0YzRzMXROR1lyQVpfYXdzdkx0TUtxTEo4QVg3RS1aWDB6S1hrMWpwUDRLTEhhSVNZMg?oc=5",
+      "medio": "Noticias Urbanas",
+      "fecha": "2026-12-08T21:13+00:00",
       "tema": "Comunidad"
     }
   ]
