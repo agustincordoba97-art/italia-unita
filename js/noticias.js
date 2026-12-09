@@ -1,10 +1,10 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-08T21:57+00:00",
+  "actualizado": "2026-12-09T06:47+00:00",
   "items": [
     {
       "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeXpFMVRZLUF1b3lEZnBDQVBZbGEtZVFRM282X3Q3N1paZ1NYc3VwaFZ3MFpYNURuSl9aMTUzdDJrS29iczJ6TXcwSnRMUlhzc2luYzZBb0JWOHN3NEVMd09XaG1iOWkwZDVsVWgtcl9UTFBrdWY5Q0lSaFZhZF9aNXRfelJUeU1DbXpxRThn?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3FNcmxnRWl1VGdkcTNBWUxLSUREbGFKZy1qSFBrb0o3TnFYYWFVMTdVeXNsT0pHcThPNTRfbW9TZ0txeDd4Y0NyeXhweFQxOVJyRnRaa2t3NV9KLVR0VkQtaEpuUE1Hajc1YWFiY1ZxX0dsakdKRkNDUTJ0aktGd2RyS01jc3Nn?oc=5",
       "medio": "Noticias Urbanas",
       "fecha": "2026-12-08T21:42+00:00",
       "tema": "Comunidad"
@@ -24,17 +24,17 @@ window.NOTICIAS = {
       "tema": "Cultura"
     },
     {
-      "titulo": "Sierra Chica celebra la fiesta patronal de Santa Lucía con una procesión y espectáculos",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXl1SVZBTngxYlVVakxKcC1OaFZESktMd21lbWFiczkwNG1xRGI0OGMxMjIzblhLc0Z2dVFzeFcxdnNPVXp5UV9rQXBKdGhVWXdqNnZaanYxQUtQUlV1MllZd1laQmdoeG43d2RqUTZwQVozWENvRl85bFNxWXpwdTFPdWRycVFMYllBWnAwU0xWLThlX0Rvc3loaEpfeE42YTNONmRwYWVMbzlhajQwTzFMdlFVOUtiLXc4TmxRVXFqNlVyRDBkVmpnR1JCZ0pLM2tiZUxtb03SAecBQVVfeXFMTU1aWG1LZk5VdUVuN3dLa3FhUmpxUVdhSk14RFhyV0NHUmNBMnZENzE2VlZmV1RYYVg5UXUxekJqaDNUS1R5M1pFd1hSbkdKN3JvYjhmT2cwLXNGWnh6YWNRUi1qSjJTbHJ5YzJmQ0tJaFdvMTkwRnlocEtyRW9zMXp0elNxYUlKQ2NVazJTd256RFJEYm8zS0FMZm9CZGliZmM3YzVDUVZMT1BMNi0tb2xoeDctSXVuWFRtZUxPQ1F2WFU4ellnN3EzcUZ4NTF5OFMyWVB0ckdLUmh1amxWS2ZTUUczTUUw?oc=5",
-      "medio": "Conexión 7400",
-      "fecha": "2026-12-08T00:54+00:00",
+      "titulo": "Puerto Madryn celebró su italianidad con una noche de sabores y música",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnRLWnpvZWplcmVvZC1RclBOa1hMLVl0N19xYkZ5cDNoVTEteEVjMTdHWERoU1lwdl9STWtHdjZlMVlsRDFLWmxjZHFBTDNuMVlXdW5UdzNKSEg0cXBkU1BfeUl2LXZJTENkTjlIRlMtZHEwOE15dzVqRmRhU2lqT1d3OW5XS2hxMFdTTzQ4WklIZHZadUR4dkI4UEdZbHVTcktDVTlIRW5BV3ZvbGxsdW04T2VGR2Fac0E?oc=5",
+      "medio": "El Chubut",
+      "fecha": "2026-12-09T03:04+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Andrea Melillo asume presidencia de la Cámara Italiana en Panamá",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYk8tUUFibFJ2NUZTZEQ2ZF9OMzg0d0JrR19lbUFLbjdUd0h6OGdWLUN3VjlpTWpaUWxNblBDMmhBRzJzQjhadWFESkh3RWczQU9JNnBSU3lwenpRZzREcy1vUWU0M2tGZzRLQ0ctbWV0SkVIZmhLVVo3ZHBlQWVHUWt2VHJIMGRLX0J2c053LTVDd3JfZ09ja29BR3ZoS0Z6V09qVDFTSm5rY0ZGa0hGUThEOTJYNmFmRVHSAboBQVVfeXFMTmJPLVFBYmxSdjVGU2RENmRfTjM4NHdCa0dfZW1BS243VHdIejhnVi1Dd1Y5aU1qWlFsTW5QQzJoQUcyc0I4WnVhREpId0VnM0FPSTZwUlN5cHp6UWc0RHMtb1FlNDNrRmc0S0NHLW1ldEpFSGZoS1VaN2RwZUFlR1FrdlRySDBkS19CdnNOdy01Q3dyX2dPY2tvQUd2aEtGeldPalQxU0pua2NGRmtIRlE4RDkyWDZhZkVR?oc=5",
-      "medio": "La Estrella de Panamá",
-      "fecha": "2026-12-08T00:00+00:00",
+      "titulo": "Dos años después del ataque en Banjska, la Embajada de Italia: Los autores deben responder por sus crímenes",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMndxdDY2bHU0NVhUYmU5eHM5emNwWklvRHZCdlF5TDJhVDhwY0diZlRSZDdzWXBpQjBaeDFYc0prZzNvdjlNeV9DZWlBQ2I4Vkx1MGxWblRnbnpQb0dST0NzU0g4OVdsUTRsTTZTMzV5MThYZjR6dDRhY2hXanVYc3l2d2xWWFZ1N01tZDhGY0tsUnFldUtuZkp5anhiTmR0Z05CbXdfVHc1UTRKUXM5ck1adjNaMXNNRVpJdHFqY3VacVZuV1pQVzdKSmYzenNYM21ESkItUjN5dXlMR2c?oc=5",
+      "medio": "Bota Sot",
+      "fecha": "2026-12-08T02:15+00:00",
       "tema": "Italia y Argentina"
     },
     {
