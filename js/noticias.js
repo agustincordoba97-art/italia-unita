@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-09T06:47+00:00",
+  "actualizado": "2026-12-10T00:56+00:00",
   "items": [
     {
       "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
@@ -10,38 +10,38 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Desde Brasilia, un camino para recuperar el derecho al voto de los italianos en el exterior",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE41RGNSbnVMbHI4dWV0UjlzLUJvaXg0WkppRTFicVJPN0FUbnpMNXdxRTQ1dHZ0QkNRWWRtYjlsS1hEVmpKZDlDVVN1c2I5ZmdWTG5Wd2dXRlJ4QWFoUnFEMFh1VG1IbHlYdDgzdDZFby1Pdw?oc=5",
-      "medio": "Insieme",
-      "fecha": "2026-12-06T19:52+00:00",
+      "titulo": "Malika Ayane: la voz más destacada de Italia presenta su show Live 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa09LVTZwZjMtTXJRRnpfOUgwMW1KZllQTzc0bXdHX1lrcS1Xd1lVaGxuSEZOMFRhZEpWN3JpWTZjUDI5MEIzdXFVZHVpbGtWTUhwNWh0MEMtSDdNVnBJaVN1TWFMR0dQaFcyQl96dGdBMmN5eXBmVmpLS0E3TjJ3Nzl0a25KMkViQUowaVlNamhaS0JveEJ3YWlQN0NBblp3UnFfYlVWOUZXOFN1S2J2LQ?oc=5",
+      "medio": "FM Alpina",
+      "fecha": "2026-12-09T13:16+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "La cultura italiana se tomó las calles de Santiago con una celebración sobre ruedas",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemZMX0ZGNE1QN3A3ZnZ3b3JGUGxWRTlIZ0t0Qm1zUko0OVpSZlkxeHRjRXVRTHpBNm44bHk4YnRkUklhWC1VZUFuX3lvMnBPMFQzY2Rlb05iX3ZKU1pIajJPenRSeGtnczh0d2RlSzFsbEd5NVJWdlU1dDN4a3IxMWdKRmxrWG9PWndYTnFhdFY5RlhONFV6eWNaNHlPQ2h1MENhbURTMzk4LXprVnAwdllEdmtsakk2?oc=5",
-      "medio": "G5noticias",
-      "fecha": "2026-12-08T13:26+00:00",
+      "titulo": "CAVENIT celebra el primer aniversario del reconocimiento de la cocina italiana como Patrimonio Cultural Inmaterial de la Humanidad con «La Festa del Panettone",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPcFlRYXBXTVZLZU5lVEppOEdGM2IzTmdPRWNZdi1XTElzOTlFemx5N2hROUtvbng0WEZuNHVpLXlhRjgyZ1lXMmZQM0oxTGlTdjhLNWVqYlRaM0Y3eElXdjZ5LWFzdEZxVFk1ZjJHczBMZGlSYS1oZ2dBQTBqYzJFWFYtZ0kxVTgtZ3N5THlmQld5NHludFZ2TE1QTDJYcVJPdVRXWVNXcW9CeVJQWm02M2JLeW5HNHlWM2drcU1IQlUyMEtvSzlocmRzOVdvQXdWMmNsNmpIcWM5Tlg3UTd3d0Q4emE2aG1SQlU4V3lJN1FjOHIzSDI5SmlqNF9NZVJEQ3RaTkxoa2lmalo0ZDEwUUo0UDFuRWhEbzZ6U2FpYjhmdkV6MTAzeURB?oc=5",
+      "medio": "La Voce d'Italia",
+      "fecha": "2026-12-09T21:29+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Puerto Madryn celebró su italianidad con una noche de sabores y música",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnRLWnpvZWplcmVvZC1RclBOa1hMLVl0N19xYkZ5cDNoVTEteEVjMTdHWERoU1lwdl9STWtHdjZlMVlsRDFLWmxjZHFBTDNuMVlXdW5UdzNKSEg0cXBkU1BfeUl2LXZJTENkTjlIRlMtZHEwOE15dzVqRmRhU2lqT1d3OW5XS2hxMFdTTzQ4WklIZHZadUR4dkI4UEdZbHVTcktDVTlIRW5BV3ZvbGxsdW04T2VGR2Fac0E?oc=5",
-      "medio": "El Chubut",
-      "fecha": "2026-12-09T03:04+00:00",
+      "titulo": "Dos años de teatro, formación y cultura: Marcelo Allasino presentará el balance de su gestión en La Fenice",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFA5MjFCcDRuSXl6UkkyWXN3TFpNSVBrVWRuaWxPSjBvd0M5VC1BQ0JtRVpVdnZCel9hZ2NKUXpJVDhmNzBCdndLR1lZNkoyd1FPTEtIUjNLRElpSGNlcWUyM3VKMHMxZTBEck5NVkE4M194ZlhNaTVsSWg5RXBlNXJJdF96LWlSYi04OHpJRWxYc0dfQ1pSRHNZU0tpaVphWmg3S1l4UEVvWDNGRGFIWHoxZmR1MGM?oc=5",
+      "medio": "Radio ADN 979 Rafaela",
+      "fecha": "2026-12-09T12:52+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Dos años después del ataque en Banjska, la Embajada de Italia: Los autores deben responder por sus crímenes",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMndxdDY2bHU0NVhUYmU5eHM5emNwWklvRHZCdlF5TDJhVDhwY0diZlRSZDdzWXBpQjBaeDFYc0prZzNvdjlNeV9DZWlBQ2I4Vkx1MGxWblRnbnpQb0dST0NzU0g4OVdsUTRsTTZTMzV5MThYZjR6dDRhY2hXanVYc3l2d2xWWFZ1N01tZDhGY0tsUnFldUtuZkp5anhiTmR0Z05CbXdfVHc1UTRKUXM5ck1adjNaMXNNRVpJdHFqY3VacVZuV1pQVzdKSmYzenNYM21ESkItUjN5dXlMR2c?oc=5",
-      "medio": "Bota Sot",
-      "fecha": "2026-12-08T02:15+00:00",
+      "titulo": "Cómo generar trabajo en tiempos de crisis: conferencia abierta en la UNLP -",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmtUd2EzMENRd0lDZGdpTEw4NnpwWmxiZWNqVG9jNjBiZ1lvZVRyYUpWSmZXdW9QYWIxOUs2TG5xZkZUUmFKQU9iMFYwY0lSR0pvdXpUbGstbC01NEl5bjM2bld5dENhVkw2bkhmYnVheHI3N2R2NkJSVk9SUm1acV9LTGZER18tcGVpQlpSM0dPalkxTkM1ZlNR?oc=5",
+      "medio": "Sin Filtro",
+      "fecha": "2026-12-09T14:32+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Legislatura: Sánchez Zinny dará un nuevo informe de gestión",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemZzdU9Dak50eTY0Q29mbm12M1NtMElRRWtBN1N5ZDE0SEFTX0F3TUtnUV9HWm85UE1TbHJiUjRYMndKdjJZeURXbzVURUgtbnUwdFluWDNsUG9kLUFXOE9NS0RzM2p0YzRzMXROR1lyQVpfYXdzdkx0TUtxTEo4QVg3RS1aWDB6S1hrMWpwUDRLTEhhSVNZMg?oc=5",
+      "titulo": "¿Rusia debería enviar psiquiatras a Kiev?",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hc3prQkdwazU2MnBudzRXSnV3ZzUtdmxuZkFvcnR0ZkMydk41SmhZUXctUi1TS2pjRmNoVDdxQWl4NFloVWR1YVZtU0xQREpnaXhOVEw0ZmRYUWFEY24xLUJQUk81NTlfcEszZEIwQ3hERDJNalF1bTZFbDZGSTA?oc=5",
       "medio": "Noticias Urbanas",
-      "fecha": "2026-12-08T21:13+00:00",
+      "fecha": "2026-12-08T20:33+00:00",
       "tema": "Comunidad"
     }
   ]
