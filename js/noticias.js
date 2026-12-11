@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-10T00:56+00:00",
+  "actualizado": "2026-12-11T03:33+00:00",
   "items": [
     {
-      "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3FNcmxnRWl1VGdkcTNBWUxLSUREbGFKZy1qSFBrb0o3TnFYYWFVMTdVeXNsT0pHcThPNTRfbW9TZ0txeDd4Y0NyeXhweFQxOVJyRnRaa2t3NV9KLVR0VkQtaEpuUE1Hajc1YWFiY1ZxX0dsakdKRkNDUTJ0aktGd2RyS01jc3Nn?oc=5",
-      "medio": "Noticias Urbanas",
-      "fecha": "2026-12-08T21:42+00:00",
+      "titulo": "Por qué los argentinos comen pan dulce en Navidad pese al calor",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWd6VTVSR2NGV0Rhd04xd2RuNGhKb3RoZmFnVzVDVmFVVHZKcGJNdk5QRFkzRWJJeHBQYXpRN2h1Tkh6bWhORXhYQUVfSVd1STRlSUw0QVNROTRxYkxEdjdiZXBiandObjJHd3RZbGlTamFtd3VNR0xZVUI2Vk9fQm5UZ0tmVnEzWFZOV2hIcUJIX19zOUlQLUxyWkwtWi1oMUQ3SHlWd0JRQnYwNFp4VU9sTHTSAbQBQVVfeXFMUFlnelU1UkdjRldEYXdOMXdkbjRoSm90aGZhZ1c1Q1ZhVVR2SnBiTXZOUERZM0ViSXhwUGF6UTdodU5Iem1oTkV4WEFFX0lXdUk0ZUlMNEFTUTk0cWJMRHY3YmVwYmp3Tm4yR3d0WWxpU2phbXd1TUdMWVVCNlZPX0JuVGdLZlZxM1hWTldoSHFCSF9fczlJUC1MclpMLVotaDFEN0h5VndCUUJ2MDRaeFVPbEx0?oc=5",
+      "medio": "iProfesional",
+      "fecha": "2026-12-10T16:04+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "CAVENIT celebra el primer aniversario del reconocimiento de la cocina italiana como Patrimonio Cultural Inmaterial de la Humanidad con «La Festa del Panettone",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPcFlRYXBXTVZLZU5lVEppOEdGM2IzTmdPRWNZdi1XTElzOTlFemx5N2hROUtvbng0WEZuNHVpLXlhRjgyZ1lXMmZQM0oxTGlTdjhLNWVqYlRaM0Y3eElXdjZ5LWFzdEZxVFk1ZjJHczBMZGlSYS1oZ2dBQTBqYzJFWFYtZ0kxVTgtZ3N5THlmQld5NHludFZ2TE1QTDJYcVJPdVRXWVNXcW9CeVJQWm02M2JLeW5HNHlWM2drcU1IQlUyMEtvSzlocmRzOVdvQXdWMmNsNmpIcWM5Tlg3UTd3d0Q4emE2aG1SQlU4V3lJN1FjOHIzSDI5SmlqNF9NZVJEQ3RaTkxoa2lmalo0ZDEwUUo0UDFuRWhEbzZ6U2FpYjhmdkV6MTAzeURB?oc=5",
-      "medio": "La Voce d'Italia",
-      "fecha": "2026-12-09T21:29+00:00",
+      "titulo": "La música italiana llega a Corrientes con una noche de serenatas y emociones",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlUyaEp2VU8wbEIzVGdVTmR4Z2M0NTIwNHE0VlNqbmdOaWlUdlhaUGZCeWx5NFNJMVBwZEYyblhjVjZTSUxNRHFvQlplM0hMRmZaajBKSTFudzhkR014OHd0TE00SkFYSFFUQjRESTR1M09jckhpR1RCbkt2dTBWYTdHUmRybXdJMjRaUmxqXy1YdjdHRUZiT2lwOGZnQzJZMVRHWnhIc19xYmlXMjhYSEpvVWZQUQ?oc=5",
+      "medio": "Norte Corrientes",
+      "fecha": "2026-12-11T00:48+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Dos años de teatro, formación y cultura: Marcelo Allasino presentará el balance de su gestión en La Fenice",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFA5MjFCcDRuSXl6UkkyWXN3TFpNSVBrVWRuaWxPSjBvd0M5VC1BQ0JtRVpVdnZCel9hZ2NKUXpJVDhmNzBCdndLR1lZNkoyd1FPTEtIUjNLRElpSGNlcWUyM3VKMHMxZTBEck5NVkE4M194ZlhNaTVsSWg5RXBlNXJJdF96LWlSYi04OHpJRWxYc0dfQ1pSRHNZU0tpaVphWmg3S1l4UEVvWDNGRGFIWHoxZmR1MGM?oc=5",
-      "medio": "Radio ADN 979 Rafaela",
-      "fecha": "2026-12-09T12:52+00:00",
+      "titulo": "La Sociedad Italiana de Junín lanzó su agenda de viajes internacionales 2027: España, Marruecos y Portugal encabezan las salidas grupales",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnlCcGg3bTRzOEdKX2g1Q2tNTnBUSWtQbFRUdDBOM3ROcXpocDRDc0VrVWptLUpCRmpnZ1FwQzdkTXdZRkFKdzk5MHU0WnBlcGd2dHRXZFBmVm5wbS1MZnBGU3o5OEZJNGc3bmoyVEtNVU8zQkUwUkZtZjRxS1lwdUJza3dmQnBQXzRKbnBwWDFWRy1hTElUQXNaOXRhdkVUYTAxWF96M25ab1RPLW5HallNWXpTdTFkVlE2MW9neGV0N2pnYUxxclcwZDMwZzk3R2Y0N3VqMDA3WmxDYjduQUI4TWZZSFlQSXhGUGNGblplUjVvZXJWdg?oc=5",
+      "medio": "Junín 24",
+      "fecha": "2026-12-10T03:56+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Cómo generar trabajo en tiempos de crisis: conferencia abierta en la UNLP -",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmtUd2EzMENRd0lDZGdpTEw4NnpwWmxiZWNqVG9jNjBiZ1lvZVRyYUpWSmZXdW9QYWIxOUs2TG5xZkZUUmFKQU9iMFYwY0lSR0pvdXpUbGstbC01NEl5bjM2bld5dENhVkw2bkhmYnVheHI3N2R2NkJSVk9SUm1acV9LTGZER18tcGVpQlpSM0dPalkxTkM1ZlNR?oc=5",
-      "medio": "Sin Filtro",
-      "fecha": "2026-12-09T14:32+00:00",
+      "titulo": "La UNLP organiza una jornada sobre empleo y desarrollo territorial con foco en la cooperación entre Italia y Argentina",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZkZDMk5zSzQ3S1pYMWhSRlNqeU5sN3F6Zzk0SXFIY1JtZFRZQ2w1NEVLLThmSVVNWktTTHNhOFg0azVNWVJrek14Z0NJX1VwaERRMGVISkxQLUZhUGtzdzR1OXZFdGRVTHFTWGVDY1gtTGJIZ3NodFYtR2NDNTZNYV9sbTJiQnFpZlVFS2F2SFFuYXRPVTh1QkREOWwxWlU3U1lEUUkzSDNaYWRxSnFJcVNxY2R6OF9idXRNQVQ3X2hNNmRIb1JicFktR253RHNsRUQ0YmpSTzg1SEZLZFItWVFwbkVMZWlOSTYtVw?oc=5",
+      "medio": "Punto Capital Noticias",
+      "fecha": "2026-12-10T12:32+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "¿Rusia debería enviar psiquiatras a Kiev?",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hc3prQkdwazU2MnBudzRXSnV3ZzUtdmxuZkFvcnR0ZkMydk41SmhZUXctUi1TS2pjRmNoVDdxQWl4NFloVWR1YVZtU0xQREpnaXhOVEw0ZmRYUWFEY24xLUJQUk81NTlfcEszZEIwQ3hERDJNalF1bTZFbDZGSTA?oc=5",
+      "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3FNcmxnRWl1VGdkcTNBWUxLSUREbGFKZy1qSFBrb0o3TnFYYWFVMTdVeXNsT0pHcThPNTRfbW9TZ0txeDd4Y0NyeXhweFQxOVJyRnRaa2t3NV9KLVR0VkQtaEpuUE1Hajc1YWFiY1ZxX0dsakdKRkNDUTJ0aktGd2RyS01jc3Nn?oc=5",
       "medio": "Noticias Urbanas",
-      "fecha": "2026-12-08T20:33+00:00",
+      "fecha": "2026-12-08T21:42+00:00",
       "tema": "Comunidad"
     }
   ]
