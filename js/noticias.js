@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-11T03:33+00:00",
+  "actualizado": "2026-12-12T03:26+00:00",
   "items": [
     {
       "titulo": "Por qué los argentinos comen pan dulce en Navidad pese al calor",
@@ -11,37 +11,37 @@ window.NOTICIAS = {
     },
     {
       "titulo": "Malika Ayane: la voz más destacada de Italia presenta su show Live 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa09LVTZwZjMtTXJRRnpfOUgwMW1KZllQTzc0bXdHX1lrcS1Xd1lVaGxuSEZOMFRhZEpWN3JpWTZjUDI5MEIzdXFVZHVpbGtWTUhwNWh0MEMtSDdNVnBJaVN1TWFMR0dQaFcyQl96dGdBMmN5eXBmVmpLS0E3TjJ3Nzl0a25KMkViQUowaVlNamhaS0JveEJ3YWlQN0NBblp3UnFfYlVWOUZXOFN1S2J2LQ?oc=5",
-      "medio": "FM Alpina",
-      "fecha": "2026-12-09T13:16+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1E0ZUo2VHE3d25LbHRtdTBuS2JXYUZyblNkRTFBdFNnZ01NNnk3aVFYbkwwaDh4SG5pVUdRcUNLWHYzZ3JtRVVjVFBmcmZGSFZUUklDOFNFUWxBSU5QblhLUUJBRXRaZ1ZzUjJtMnZ4dnR0MTFSdDdDMHpHekRSdTlzbkNBWGtMSE1SVlhUNkdrczdGdHpleVRaY09HT1VVWHJSbTd2eFU5UWV6clpYQ28xSGowQjQ0OGc?oc=5",
+      "medio": "FM Universo 97.3",
+      "fecha": "2026-12-09T13:29+00:00",
       "tema": "Consulado"
     },
     {
       "titulo": "La música italiana llega a Corrientes con una noche de serenatas y emociones",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlUyaEp2VU8wbEIzVGdVTmR4Z2M0NTIwNHE0VlNqbmdOaWlUdlhaUGZCeWx5NFNJMVBwZEYyblhjVjZTSUxNRHFvQlplM0hMRmZaajBKSTFudzhkR014OHd0TE00SkFYSFFUQjRESTR1M09jckhpR1RCbkt2dTBWYTdHUmRybXdJMjRaUmxqXy1YdjdHRUZiT2lwOGZnQzJZMVRHWnhIc19xYmlXMjhYSEpvVWZQUQ?oc=5",
-      "medio": "Norte Corrientes",
-      "fecha": "2026-12-11T00:48+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObDBMT254V01QZi1lSDFGY21XaXBWdlA4ck9rQ2FjTGJvakdTaFdjUzlkOFpNZDN5bFJCS2ljdzdYNFp5Mjc3NzNVam53SjNkdmxWcjZpT1ZzZ2dZYm94cWdOQ0tTNjdqM01FRkJPMmxBc1dDeTdzSnVYQzlJdVVzckJfdk4zYTlNRTFxaV92QlQybm9RTXBRbm5UWEJ5WHNQUzRFMTkxXzFWQi1jTmp2eWNSOG5XX1JQOUVqMG5Wb1JCSy1pVFhHSFlBZ3M?oc=5",
+      "medio": "El Litoral | Novedades de Corrientes",
+      "fecha": "2026-12-11T21:16+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "La Sociedad Italiana de Junín lanzó su agenda de viajes internacionales 2027: España, Marruecos y Portugal encabezan las salidas grupales",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnlCcGg3bTRzOEdKX2g1Q2tNTnBUSWtQbFRUdDBOM3ROcXpocDRDc0VrVWptLUpCRmpnZ1FwQzdkTXdZRkFKdzk5MHU0WnBlcGd2dHRXZFBmVm5wbS1MZnBGU3o5OEZJNGc3bmoyVEtNVU8zQkUwUkZtZjRxS1lwdUJza3dmQnBQXzRKbnBwWDFWRy1hTElUQXNaOXRhdkVUYTAxWF96M25ab1RPLW5HallNWXpTdTFkVlE2MW9neGV0N2pnYUxxclcwZDMwZzk3R2Y0N3VqMDA3WmxDYjduQUI4TWZZSFlQSXhGUGNGblplUjVvZXJWdg?oc=5",
-      "medio": "Junín 24",
-      "fecha": "2026-12-10T03:56+00:00",
+      "titulo": "DOS PIBES DE 15 Y OTRO DE 17 ROBARON DOS MOTOS, LOS VIERON EN LA AMPLIACIÓN URBANA Y TERMINARON APREHENDIDOS (YA RECUPERARON LA LIBERTAD)",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWlZvdS0wNXZxZFQ2MzBfcmFNeHhQZFBxNW5BWm9NT3ZiT3pXcDJ0Qm1IS3EtdWFySkFCMDZWZlREMVVjTmZlczFOS0Zjb1ZYT1BzNnZRbUdZTUNIOGgxS1Zwa3NVckNvWEtoR190T0Q5WG53UW9MVm1Ea2pMVzBHQnBTb25HaGh0Z1hjLXFFVDVia1Mwemp6TnBza0d0Z25rdnFZdlhlZkZyRmhFNDhlVTlVT3hPWlVFOUZJMDhxYl9mSGgxQThWZjdscGRHdFNON1h6T3FtY3JQc1ZaZl90RmxpajJnR0FnQ0NvTUhIZnZMeWRF?oc=5",
+      "medio": "DataTrenque",
+      "fecha": "2026-12-12T00:04+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "La UNLP organiza una jornada sobre empleo y desarrollo territorial con foco en la cooperación entre Italia y Argentina",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZkZDMk5zSzQ3S1pYMWhSRlNqeU5sN3F6Zzk0SXFIY1JtZFRZQ2w1NEVLLThmSVVNWktTTHNhOFg0azVNWVJrek14Z0NJX1VwaERRMGVISkxQLUZhUGtzdzR1OXZFdGRVTHFTWGVDY1gtTGJIZ3NodFYtR2NDNTZNYV9sbTJiQnFpZlVFS2F2SFFuYXRPVTh1QkREOWwxWlU3U1lEUUkzSDNaYWRxSnFJcVNxY2R6OF9idXRNQVQ3X2hNNmRIb1JicFktR253RHNsRUQ0YmpSTzg1SEZLZFItWVFwbkVMZWlOSTYtVw?oc=5",
-      "medio": "Punto Capital Noticias",
-      "fecha": "2026-12-10T12:32+00:00",
+      "titulo": "Avances tecnológicos de Italia y Francia en materia de defensa en VNDE 2026.",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmxPZkt2d0ZJNnNFOTE0YTBlTHBtQkZHYzgxZlZOTEZYRFRhUl9LeThNRlpOYWZGVHRfU3F2VU05QkF3VUxvckhiNXd5ck5uRVVtalBUUHpOSHBVYmw0TTBCM2hPMm1odXRlRm5JN0xnRENOVHplemg2bUY5U1RLaG4wN2lDc19xbUQwWkpLMXA?oc=5",
+      "medio": "Vietnam.vn",
+      "fecha": "2026-12-11T21:02+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Incendiaron la puerta de la sede del PJ de Rosario",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3FNcmxnRWl1VGdkcTNBWUxLSUREbGFKZy1qSFBrb0o3TnFYYWFVMTdVeXNsT0pHcThPNTRfbW9TZ0txeDd4Y0NyeXhweFQxOVJyRnRaa2t3NV9KLVR0VkQtaEpuUE1Hajc1YWFiY1ZxX0dsakdKRkNDUTJ0aktGd2RyS01jc3Nn?oc=5",
-      "medio": "Noticias Urbanas",
-      "fecha": "2026-12-08T21:42+00:00",
+      "titulo": "Familias que dejaron huella",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV2g0ZmZrdFd0WTlsLVZQNFBPWENXLV9VaWh3eDJGNU5INzBQQjFkV0lKdUJ4Q0o4bGdZVUVzcW81anM5X0IyNmZvdkpQVGNpWl9vS1Z2RDNkdndxc1NkdHJyRHlOUXNxWUhPZk5mWW9tRmYwUWZkcHJ1dw?oc=5",
+      "medio": "El diario de Tandil",
+      "fecha": "2026-12-09T16:24+00:00",
       "tema": "Comunidad"
     }
   ]
