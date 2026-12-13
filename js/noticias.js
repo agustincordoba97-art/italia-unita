@@ -1,33 +1,33 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-12T03:26+00:00",
+  "actualizado": "2026-12-13T02:02+00:00",
   "items": [
     {
-      "titulo": "Por qué los argentinos comen pan dulce en Navidad pese al calor",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWd6VTVSR2NGV0Rhd04xd2RuNGhKb3RoZmFnVzVDVmFVVHZKcGJNdk5QRFkzRWJJeHBQYXpRN2h1Tkh6bWhORXhYQUVfSVd1STRlSUw0QVNROTRxYkxEdjdiZXBiandObjJHd3RZbGlTamFtd3VNR0xZVUI2Vk9fQm5UZ0tmVnEzWFZOV2hIcUJIX19zOUlQLUxyWkwtWi1oMUQ3SHlWd0JRQnYwNFp4VU9sTHTSAbQBQVVfeXFMUFlnelU1UkdjRldEYXdOMXdkbjRoSm90aGZhZ1c1Q1ZhVVR2SnBiTXZOUERZM0ViSXhwUGF6UTdodU5Iem1oTkV4WEFFX0lXdUk0ZUlMNEFTUTk0cWJMRHY3YmVwYmp3Tm4yR3d0WWxpU2phbXd1TUdMWVVCNlZPX0JuVGdLZlZxM1hWTldoSHFCSF9fczlJUC1MclpMLVotaDFEN0h5VndCUUJ2MDRaeFVPbEx0?oc=5",
-      "medio": "iProfesional",
-      "fecha": "2026-12-10T16:04+00:00",
+      "titulo": "Día del Hincha de Boca: por qué se celebra el 12 de diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzR0Tl9oNmtGRzM3RFI2V1N5X0MtZzlkUHpnSnBnZkZ5NmwyUVhSYTBmcmJSNXVia0NMc2FZbzNTRTdNUkNmeDJfb1NjZ3RJaWtmS1RLa3NnS0xmaUtORWdhejNIbFBGRHhtZXdsQ1VJRXB3QjBpc2xtd18tdWVPQ0otOGpGU1FQWTNDel9YME1lTGZHQW9la0N0ZDdVRzZEdnJqNFFKa25acGlhalFjOTNpYzhuRWlELUc40gG7AUFVX3lxTE03NHROX2g2a0ZHMzdEUjZXU3lfQy1nOWRQemdKcGdmRnk2bDJRWFJhMGZyYlI1dWJrQ0xzYVlvM1NFN01SQ2Z4Ml9vU2NndElpa2ZLVEtrc2dLTGZpS05FZ2F6M0hsUEZEeG1ld2xDVUlFcHdCMGlzbG13Xy11ZU9DSi04akZTUVBZM0N6X1gwTWVMZkdBb2VrQ3RkN1VHNkR2cmo0UUprblpwaWFqUWM5M2ljOG5FaUQtRzg?oc=5",
+      "medio": "Radio Sudamericana",
+      "fecha": "2026-12-12T13:39+00:00",
       "tema": "Comunidad"
     },
     {
       "titulo": "Malika Ayane: la voz más destacada de Italia presenta su show Live 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1E0ZUo2VHE3d25LbHRtdTBuS2JXYUZyblNkRTFBdFNnZ01NNnk3aVFYbkwwaDh4SG5pVUdRcUNLWHYzZ3JtRVVjVFBmcmZGSFZUUklDOFNFUWxBSU5QblhLUUJBRXRaZ1ZzUjJtMnZ4dnR0MTFSdDdDMHpHekRSdTlzbkNBWGtMSE1SVlhUNkdrczdGdHpleVRaY09HT1VVWHJSbTd2eFU5UWV6clpYQ28xSGowQjQ0OGc?oc=5",
-      "medio": "FM Universo 97.3",
-      "fecha": "2026-12-09T13:29+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa09LVTZwZjMtTXJRRnpfOUgwMW1KZllQTzc0bXdHX1lrcS1Xd1lVaGxuSEZOMFRhZEpWN3JpWTZjUDI5MEIzdXFVZHVpbGtWTUhwNWh0MEMtSDdNVnBJaVN1TWFMR0dQaFcyQl96dGdBMmN5eXBmVmpLS0E3TjJ3Nzl0a25KMkViQUowaVlNamhaS0JveEJ3YWlQN0NBblp3UnFfYlVWOUZXOFN1S2J2LQ?oc=5",
+      "medio": "FM Alpina",
+      "fecha": "2026-12-09T13:16+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "La música italiana llega a Corrientes con una noche de serenatas y emociones",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObDBMT254V01QZi1lSDFGY21XaXBWdlA4ck9rQ2FjTGJvakdTaFdjUzlkOFpNZDN5bFJCS2ljdzdYNFp5Mjc3NzNVam53SjNkdmxWcjZpT1ZzZ2dZYm94cWdOQ0tTNjdqM01FRkJPMmxBc1dDeTdzSnVYQzlJdVVzckJfdk4zYTlNRTFxaV92QlQybm9RTXBRbm5UWEJ5WHNQUzRFMTkxXzFWQi1jTmp2eWNSOG5XX1JQOUVqMG5Wb1JCSy1pVFhHSFlBZ3M?oc=5",
-      "medio": "El Litoral | Novedades de Corrientes",
-      "fecha": "2026-12-11T21:16+00:00",
+      "titulo": "Caffè Vergnano celebra la cultura del café en la Semana de la Cocina Italiana en el Mundo",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS3l2Yzk5N0tYSkZ4VHZYQ1JQdFVtb0kwODVITXYxTzBlOFRrcTZHald5VUhsRFV2eEpkeW9LZGJUbE0xbXBYMVVuTXc2NVYxWlJZcGpuZGlFSFB1dkM4RUxaRWM2NTNkMkpmQ29SX2N5ZGZUVnRMemxRQkZSTG5RUFB6OFp3clBCRTJOYnI5S2dvMXBoeDRVX0loMnMwUXBQZGNSZzMzOFdpMGk2a2hlOHJQR1Q5V1hNcDh5YjlnNmloYjdSUDRNNVJkUWZmclE?oc=5",
+      "medio": "Periódico Digital Centroamericano y del Caribe",
+      "fecha": "2026-12-13T00:36+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "DOS PIBES DE 15 Y OTRO DE 17 ROBARON DOS MOTOS, LOS VIERON EN LA AMPLIACIÓN URBANA Y TERMINARON APREHENDIDOS (YA RECUPERARON LA LIBERTAD)",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWlZvdS0wNXZxZFQ2MzBfcmFNeHhQZFBxNW5BWm9NT3ZiT3pXcDJ0Qm1IS3EtdWFySkFCMDZWZlREMVVjTmZlczFOS0Zjb1ZYT1BzNnZRbUdZTUNIOGgxS1Zwa3NVckNvWEtoR190T0Q5WG53UW9MVm1Ea2pMVzBHQnBTb25HaGh0Z1hjLXFFVDVia1Mwemp6TnBza0d0Z25rdnFZdlhlZkZyRmhFNDhlVTlVT3hPWlVFOUZJMDhxYl9mSGgxQThWZjdscGRHdFNON1h6T3FtY3JQc1ZaZl90RmxpajJnR0FnQ0NvTUhIZnZMeWRF?oc=5",
-      "medio": "DataTrenque",
-      "fecha": "2026-12-12T00:04+00:00",
+      "titulo": "Noche histórica en Rufino: la Sala Marconi volvió a brillar junto a Baglietto y Vitale",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTY1RC1YblRfS1ZPQ2ZYT1BuVlY5X3dLSm0xeWJUTkhJNnpTQ1JGQWFOQVB0eWI2bHhUTTdmejVBSExpcnE3V3c2SlJNMlhwaWdoc3F1b2t0cjdZSmJJQkd1VlAtUUlpUmV0dXd6NHcyWHZZaHJUY21jM0VmLWR1Sk9GNFZ2Ni1RbWtoSWp2bTVWZUVvRVc1aW1aNGNQZVFBSEh5TWl5REpCRUthVDdLMXVCVzV0X1pBVWxj?oc=5",
+      "medio": "Sur 24 Noticias",
+      "fecha": "2026-12-12T13:40+00:00",
       "tema": "Patrimonio"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Familias que dejaron huella",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV2g0ZmZrdFd0WTlsLVZQNFBPWENXLV9VaWh3eDJGNU5INzBQQjFkV0lKdUJ4Q0o4bGdZVUVzcW81anM5X0IyNmZvdkpQVGNpWl9vS1Z2RDNkdndxc1NkdHJyRHlOUXNxWUhPZk5mWW9tRmYwUWZkcHJ1dw?oc=5",
-      "medio": "El diario de Tandil",
-      "fecha": "2026-12-09T16:24+00:00",
+      "titulo": "Mercatino di Natale: feria al estilo italiano desde la Costanera de Encarnación",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkJEYWZYbTlLbGdIaGMzdHZ4dU1GcTRZUDJRS0NPamdaZWRrLUJ5WDZ2aVlWazB2b0I1SUpjWTFkMXpucFk5M2RXblVodlRNX2U4Q3dQWktaMXFnWDk2Njk2Z205eFd4WHZlMXZKRVBVN1AzemRCVjBxa3Ixc3hlVzJjWWFmSk9MUzR0Qm1iQzlGcEVvanM0RjZMTGJvQnExSE1CMnVxTXloY0ZLQnowTWNFcjJ5T2NpVl96eHR4OElHZw?oc=5",
+      "medio": "ABC Color",
+      "fecha": "2026-12-12T12:48+00:00",
       "tema": "Comunidad"
     }
   ]
