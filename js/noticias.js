@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-16T04:46+00:00",
+  "actualizado": "2026-12-16T19:56+00:00",
   "items": [
     {
-      "titulo": "Ana Biasone es la primera mujer en presidir el COM.IT.ES Mar del Plata",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0xTV2FnaWU5a3pqU3dQRDNubURfdy1LOTdwLV90bjhyZl9hejMwakExWXZqNC1lV2d2S2NaX05QbkNTZWJ1TVQzaHZlN0Z5RHZ1UkJvWkRvY21jSnhhaDI5LTBfeVNfQUNjbE8tUG1oVUljbEhkTGQ2Z0NOaWJXMkV5azl2UXhraXRKc2RBSm5xZjJhVDEyT1I4NkdNSzU5X3BfS01ULUJjZUtqb3NOZTJvX3g0X2JHcXJ6RF8wUdIBxAFBVV95cUxQVUVTYjBvbTM3LWxFTVdTTGtLYWpvdTFRMUp2SWVlWi1RcW1TNGZhcHJJNWhzOWtnNnRHZjZQMi1acWo0bzEtSVdTRTZ6Y2ZvYVBQcEEyUkM5MFh6dXRGaE1ndTZBeGdUWnIybXU4X2g4Tk1jX25wV25ZX2ZDYlktMmtvUXg0VnVfbEwxaU5Ya010MV9SdW12V2tILV9JQ0MwSHoyQU51d2N0RGpJOER2R3RPaHExcFlQUDk3TG1LNk5nVlYt?oc=5",
-      "medio": "Infobrisas",
-      "fecha": "2026-12-15T12:17+00:00",
+      "titulo": "Realizan una charla sobre \"La tavola di Natale\" en Tres Arroyos",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDhneHpmVHRORndlUlQ3SVpETnlVQVA3N09tZlJwWVdaTE1qd2tzTm05MGZHbkVZTldURDdySURQd0lDSk1mOTlUN3h4cU9iWndBdE43eldtWjk4S0JFQ1NzNjRUdVYwSThpbzJRQ3lXVHluQkNQcnU2VlhqU3NZLV8ybTBtcndZOUwzcjJrYUR2dzBqbUZlTEhxMA?oc=5",
+      "medio": "La Voz del Pueblo",
+      "fecha": "2026-12-16T14:57+00:00",
       "tema": "Comunidad"
     },
     {
@@ -24,25 +24,25 @@ window.NOTICIAS = {
       "tema": "Cultura"
     },
     {
-      "titulo": "Carlos Casares recibirá por primera vez el «Gloria» de Antonio Vivaldi en un concierto especial de fin de año",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDEzWTNPdDlxY21IcGJXT0p6b0VQTU5LWkZVTGNYQXpVV05rbnJ3QVhNcTJRYTFFVWpQUXVLN1JXaTZpSGQ3dnhFWmk1bXdUaDNnTXlLdFBVSDRCalVDUzk5V1FsODR4NEVDLUl5eUVKeDlSbTE5Skxnc0VjYUQ5SmhwbUhLSDNkaFVjblgzenl1dDg4X0RmclpJUnVWSW9YS0VHSEkxT2VTYkJKSkQ0MjNBSUVlaGpkQ2VVcHF1b1ZYWk9FM0o2UHRKdWRkNE9iQzdCYVFtNFZILWZEX1BFMQ?oc=5",
-      "medio": "Cadena Nueve - Diario Digital",
-      "fecha": "2026-12-15T18:51+00:00",
+      "titulo": "SE INAUGURÓ LA PUESTA EN VALOR DE LA HISTÓRICA GLORIETA DEL JARDÍN DE INFANTES N.º 901 EN UN TRABAJO ARTICULADO ENTRE EL MUNICIPIO E INSTITUCIONES",
+      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSHlRNC1jVGt3LUc0enp3dV9BTU45a1A0a2o5QzB0b0RFQWtucUtMYkVudnRqWmJpazB3amd4NXhuQmw1SmJkaUR4Y3g0Tl92ZF9IRnlfeVBEMnlUTUtoY0dKSVlXcFlWY1o3QU9GeWRYNjgxQ09semc0WlhNZkR0QUVWMGV6TFhvX1hUaGp4RGI5VjdpNkJRRWhqbkdZaVBDRHdSMnRGTlpPTHNDYmZEQ3MzR3ZfOEpuQ0ltS2FfQlZmWDVLOXRpSWJSajNXdnRsQTlJaDc2M2J1Q1hFXzN5Y3NkYl9FTUdCbUM4VXFOX0pfbThSQUZBUUU2LXZfVXY3SlBlbkZ0aEo3XzFTdGJtcWNDVjRnQnVVNUE?oc=5",
+      "medio": "Municipalidad de Trenque Lauquen",
+      "fecha": "2026-12-16T13:40+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Nace #LordItaliano: se estaciona en ciclovía y presume trabajar en el gobierno",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWHZzUkxqRW9jVXJBdFZ1NUFWUktMVWtYV0kwWXljUGRjWnNfYVJyd2ZiSnlfR1h6OHBfNDZ0ZUFwR0lWX1JVbHhxd3dKTFdjaVpFcm1OdktzcU1RMklOYldlcmZaeE5DR0FaNjAxRURTOXN6c1NGMDVZb3hGNHN6SlFZTjlDRXFJbFo3dVpidmFqUVhCT0Q4ZzlDVW83Ul9hdmYxXzFrZU9OMmtUMXR2RnJyS1FVR2ltZU1TWmJIRDdMUQ?oc=5",
-      "medio": "Ovaciones",
-      "fecha": "2026-12-16T02:26+00:00",
+      "titulo": "¿Quién es Lord Italiano? Esto sabemos del conductor que aseguró TRABAJAR en Embajada de Italia tras invadir CI",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVltcGdsZkt4MmlaWVNWZ1lacU8zZzA4cU10Q0hidnBDYXFoLWNPZDFNYXBvU2xaUGpjc3BWSERvX2tHMy1jTzRoalVobTFHaFEycGNqS3dXdkZJbGhzQjJQeUhLWS1ZN0pzMVpYbmNaUmNLcEFrY21vSk5IZE9kZk83MV8zaHRPYzh6enM0NTnSAZABQVVfeXFMT2U4TWdUWlV2X0V5Y0E4VENiU01OT0hIWVh1U0pnbXdSekYzNG5ZSHFVLTNBLXVKRUJlNUxuc1RVbDJmUkt3c3pwZ2p4VXRXQk1MNGNkdVRZSmlEazRZQkxibkdUOERHT25QMndqaTVsUGs2NmJvb25QOE1ETHMyT21Ib09jdzF4Sk5WcFMtR0o3?oc=5",
+      "medio": "MILENIO",
+      "fecha": "2026-12-16T18:50+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Ana Biasone, la primera mujer al frente del Comité de los Italianos en el Exterior de Mar del Plata",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUlucXBzeXo4SjhwWncwbVhDTjhmV3lUZnN2VElwSWJNd0pmM1VKa1NOcTJwM3N3d0x0TkNyODJNaXRKMDZRdGdPcWwzX201RVJuXy01M01OWGxTVjl4Q0hFN1EzdjlFOVBVUEJSUk9IQUlUS05XUGlZU2lFQVRULUNlclVlSHppZkRNZ01OeHV4cFR5ZjJYTnY0RTk3TXlmZWxoU09sdmhmZ3VtTnBXWDJPMTAyX2dhSXJYaldsX1FsclhIVloyRHhhVGJsVmdxWmRFOTdR?oc=5",
-      "medio": "AHORA Mar del Plata",
-      "fecha": "2026-12-15T11:28+00:00",
-      "tema": "Comunidad"
+      "titulo": "Homenaje a los inmigrantes en el Consulado de Italia",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTRUUEozdW9oMGUtWlpzRnRWX2QxZXk4R1JPU2FiSDduSHlCWWt0THR2d1lrZEE3OTFYLUxMaE1uVzFqRHU1U29WbzF6UUJsSGMyX1N0OGVVU2hpQ3pQQkZURzZEbmFES0pReHFWSHZ5aUI5bWRDSDUwdDJTLWhOY05lTGNCSTZy?oc=5",
+      "medio": "Diario El Atlántico",
+      "fecha": "2026-12-15T06:07+00:00",
+      "tema": "Consulado"
     }
   ]
 };
