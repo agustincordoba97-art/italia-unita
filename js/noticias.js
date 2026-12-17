@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-17T02:29+00:00",
+  "actualizado": "2026-12-17T16:38+00:00",
   "items": [
     {
       "titulo": "Se inauguró la puesta en valor de la histórica Glorieta del Jardín 901",
@@ -24,10 +24,10 @@ window.NOTICIAS = {
       "tema": "Cultura"
     },
     {
-      "titulo": "¿Quién es ‘Lord Italiano’? Conductor invade la ciclovía y se viraliza por asegurar que trabaja para la embajada",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN25FVWNMaW5EUFlXVGdOUVdiYXktdEktYXRiOUNZZmtvbi1zZXdQakRZaVlESWdYMWQwd2lqWk5BMFpHUWxVd0RCMWxKNVNTWlhJbEFzY0tvamxqbnRBTEVRZUg2R19iNjVmUWlfcXB5OG43d3J6b3VkWWpKWVU0Tk10dFBfUXJDVU00N0tsY3VfdkdJdURjandKV3lkZkZ5R05qRFBqWktmUHNKLW9NUnNWN2RiTmxmdXRjbWN1U1ZUQk13ZkpuU3BZcW9YUFliVkhlVXZaX0stb1pWLWxWbERFVmN3cGVjSXAwZE1n?oc=5",
-      "medio": "La Crónica de Hoy",
-      "fecha": "2026-12-16T20:53+00:00",
+      "titulo": "¿Nuevo Lord en CdMx? Italiano invade ciclovía en Polanco y lanza advertencia: “Soy del gobierno” | VIDEO",
+      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWTI4YS1PVzk2ekFLa0tmcG5iUkRDNjRyU29jQjZYVmxyU2dIR2I2bnM1QWtOZHUwS1hrU2I0SzE3SWxYQWxfaV93cmJDel9qWnllbDRnblZXdVhoZ1FZVy1tUlROa0Y3aExyaHY5R093TjJPNnJMR0NDWFpVNWZKVUkzdW1sNU3SAYcBQVVfeXFMUC1fZDl6R015c2U0eURabFlvbGoxSTNJRXl5c3B2aTdkSUx0LVJuU2pha1VWS3V0akNzZzhyMGZhbmZycFFDbmQ5THBza19nN2tTaVRpbEpYVHNUdW16MUp4dGxEMWZPOXRyMVJjelJhcjFvZWppdUJ1LWhaZVdwYkNVNC1zWWl3?oc=5",
+      "medio": "MILENIO",
+      "fecha": "2026-12-17T15:37+00:00",
       "tema": "Italia y Argentina"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Homenaje a los inmigrantes en el Consulado de Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTRUUEozdW9oMGUtWlpzRnRWX2QxZXk4R1JPU2FiSDduSHlCWWt0THR2d1lrZEE3OTFYLUxMaE1uVzFqRHU1U29WbzF6UUJsSGMyX1N0OGVVU2hpQ3pQQkZURzZEbmFES0pReHFWSHZ5aUI5bWRDSDUwdDJTLWhOY05lTGNCSTZy?oc=5",
-      "medio": "Diario El Atlántico",
-      "fecha": "2026-12-15T06:07+00:00",
+      "titulo": "Ana Biasone es la primera mujer en presidir el COM.IT.ES Mar del Plata",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWh3SGszWmVmTlhnWXZYUnR5cTRxcDZRZjFYNFpWOFNzZlgzUnEyWS0xNGI2SkQ0YVRncHRrLV8zbVFfaDBXaklBNGxCeFpEZk9ueWpaZ0l6MlBod2pKQXU4Q2pDSlVBRnVFRWZEREFVOFoxd0c0TnZNdVFMUzBRM1VrYjUtWlhlZENYT0RKZkcxLUx2MTRyYS12elI1Mk5xcVNVY1laRC0?oc=5",
+      "medio": "QZ | Noticias",
+      "fecha": "2026-12-15T11:30+00:00",
       "tema": "Consulado"
     }
   ]
