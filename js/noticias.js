@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-16T19:56+00:00",
+  "actualizado": "2026-12-17T02:29+00:00",
   "items": [
     {
-      "titulo": "Realizan una charla sobre \"La tavola di Natale\" en Tres Arroyos",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDhneHpmVHRORndlUlQ3SVpETnlVQVA3N09tZlJwWVdaTE1qd2tzTm05MGZHbkVZTldURDdySURQd0lDSk1mOTlUN3h4cU9iWndBdE43eldtWjk4S0JFQ1NzNjRUdVYwSThpbzJRQ3lXVHluQkNQcnU2VlhqU3NZLV8ybTBtcndZOUwzcjJrYUR2dzBqbUZlTEhxMA?oc=5",
-      "medio": "La Voz del Pueblo",
-      "fecha": "2026-12-16T14:57+00:00",
+      "titulo": "Se inauguró la puesta en valor de la histórica Glorieta del Jardín 901",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHU2SGdLY2hQd2UxOHR4X2llX25VVlN2ZnB3WjBKc29fblFJTk1odVNpYy1sUEtxeFFxRmhTUWlzbW41cEdyLUd2RHZzbmNtakpyZHgtUjYxT1hLS3Q1VVp3UGRPMktYTExaOUFRaDk3a2ZqSDJmNnhCTTN4YjVQSk85ZE12eXZsczFFOTE2bHZWOW1rSndSTXlzN2pQb3VkMHUtZ05pMi0?oc=5",
+      "medio": "OesteBA",
+      "fecha": "2026-12-16T20:05+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,25 +17,25 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "El cine italiano de 2026 recupera los niveles de 2018 y 2019",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLU1EUUkzNi1VR29zYVZqLV9OTVo1dnBEY2VlZ3BSQ1dFZnNKRnZ5MmlraUl6a25iaXlrWjA2endUNlg0QnJFdzlUdkFnR2RyVlFta01jSnVia0FCTC1GM2dwOTktU2ZtX1ByY05nQWVfVnV1R28yaVdISTJVYXNPZHZWb21ZaEc2UjdZc2NVQ2tGaWM3U2IwX29raHcwNEZV?oc=5",
+      "titulo": "Marateale in Winter premia al cine italiano en el Campidoglio",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelJkV09obkFoUk9lNy1BMXM5cFZBTkEzSXMzMVlqSmxTRnQzNWxhTFdLdTk2WmlVUjRkVEhsVmt4U2JpbnVqTGlYVlJWYk5iWmNUUWFBcFdvY1FYMks3NjR2NGxvUEppdlRuOXdUZjNZaWQtanN1S29NNGw0cUFMRS1kRTIteE1ncFQzSnNzZllrMHNBdGNlTG5xUk9MY0d2eXc?oc=5",
       "medio": "Foro3D",
-      "fecha": "2026-12-15T10:00+00:00",
+      "fecha": "2026-12-16T10:00+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "SE INAUGURÓ LA PUESTA EN VALOR DE LA HISTÓRICA GLORIETA DEL JARDÍN DE INFANTES N.º 901 EN UN TRABAJO ARTICULADO ENTRE EL MUNICIPIO E INSTITUCIONES",
-      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSHlRNC1jVGt3LUc0enp3dV9BTU45a1A0a2o5QzB0b0RFQWtucUtMYkVudnRqWmJpazB3amd4NXhuQmw1SmJkaUR4Y3g0Tl92ZF9IRnlfeVBEMnlUTUtoY0dKSVlXcFlWY1o3QU9GeWRYNjgxQ09semc0WlhNZkR0QUVWMGV6TFhvX1hUaGp4RGI5VjdpNkJRRWhqbkdZaVBDRHdSMnRGTlpPTHNDYmZEQ3MzR3ZfOEpuQ0ltS2FfQlZmWDVLOXRpSWJSajNXdnRsQTlJaDc2M2J1Q1hFXzN5Y3NkYl9FTUdCbUM4VXFOX0pfbThSQUZBUUU2LXZfVXY3SlBlbkZ0aEo3XzFTdGJtcWNDVjRnQnVVNUE?oc=5",
-      "medio": "Municipalidad de Trenque Lauquen",
-      "fecha": "2026-12-16T13:40+00:00",
-      "tema": "Patrimonio"
+      "titulo": "¿Quién es ‘Lord Italiano’? Conductor invade la ciclovía y se viraliza por asegurar que trabaja para la embajada",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN25FVWNMaW5EUFlXVGdOUVdiYXktdEktYXRiOUNZZmtvbi1zZXdQakRZaVlESWdYMWQwd2lqWk5BMFpHUWxVd0RCMWxKNVNTWlhJbEFzY0tvamxqbnRBTEVRZUg2R19iNjVmUWlfcXB5OG43d3J6b3VkWWpKWVU0Tk10dFBfUXJDVU00N0tsY3VfdkdJdURjandKV3lkZkZ5R05qRFBqWktmUHNKLW9NUnNWN2RiTmxmdXRjbWN1U1ZUQk13ZkpuU3BZcW9YUFliVkhlVXZaX0stb1pWLWxWbERFVmN3cGVjSXAwZE1n?oc=5",
+      "medio": "La Crónica de Hoy",
+      "fecha": "2026-12-16T20:53+00:00",
+      "tema": "Italia y Argentina"
     },
     {
-      "titulo": "¿Quién es Lord Italiano? Esto sabemos del conductor que aseguró TRABAJAR en Embajada de Italia tras invadir CI",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVltcGdsZkt4MmlaWVNWZ1lacU8zZzA4cU10Q0hidnBDYXFoLWNPZDFNYXBvU2xaUGpjc3BWSERvX2tHMy1jTzRoalVobTFHaFEycGNqS3dXdkZJbGhzQjJQeUhLWS1ZN0pzMVpYbmNaUmNLcEFrY21vSk5IZE9kZk83MV8zaHRPYzh6enM0NTnSAZABQVVfeXFMT2U4TWdUWlV2X0V5Y0E4VENiU01OT0hIWVh1U0pnbXdSekYzNG5ZSHFVLTNBLXVKRUJlNUxuc1RVbDJmUkt3c3pwZ2p4VXRXQk1MNGNkdVRZSmlEazRZQkxibkdUOERHT25QMndqaTVsUGs2NmJvb25QOE1ETHMyT21Ib09jdzF4Sk5WcFMtR0o3?oc=5",
-      "medio": "MILENIO",
-      "fecha": "2026-12-16T18:50+00:00",
-      "tema": "Italia y Argentina"
+      "titulo": "Realizan una charla sobre \"La tavola di Natale\" en Tres Arroyos",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDhneHpmVHRORndlUlQ3SVpETnlVQVA3N09tZlJwWVdaTE1qd2tzTm05MGZHbkVZTldURDdySURQd0lDSk1mOTlUN3h4cU9iWndBdE43eldtWjk4S0JFQ1NzNjRUdVYwSThpbzJRQ3lXVHluQkNQcnU2VlhqU3NZLV8ybTBtcndZOUwzcjJrYUR2dzBqbUZlTEhxMA?oc=5",
+      "medio": "La Voz del Pueblo",
+      "fecha": "2026-12-16T14:57+00:00",
+      "tema": "Comunidad"
     },
     {
       "titulo": "Homenaje a los inmigrantes en el Consulado de Italia",
