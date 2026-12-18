@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-18T01:30+00:00",
+  "actualizado": "2026-12-18T16:17+00:00",
   "items": [
     {
       "titulo": "Liliana Marchetti presentará su libro \"De pasados y presentes\" en el ECA Sur",
@@ -17,17 +17,17 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Marateale in Winter premia al cine italiano en el Campidoglio",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelJkV09obkFoUk9lNy1BMXM5cFZBTkEzSXMzMVlqSmxTRnQzNWxhTFdLdTk2WmlVUjRkVEhsVmt4U2JpbnVqTGlYVlJWYk5iWmNUUWFBcFdvY1FYMks3NjR2NGxvUEppdlRuOXdUZjNZaWQtanN1S29NNGw0cUFMRS1kRTIteE1ncFQzSnNzZllrMHNBdGNlTG5xUk9MY0d2eXc?oc=5",
-      "medio": "Foro3D",
-      "fecha": "2026-12-16T10:00+00:00",
+      "titulo": "La Nueva Cocina Italiana: 5 Restaurantes que Revolucionan el Sabor en Buenos Aires",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUw4MkNsemV2SUhqTUVpX1k0VGp5QThfc1g3ZDJ5TnZPLVBURkZNT2YzVzRKWnljNUtYOTExZUJsQ1hKSEJHclZKNHNaWGJFVHN6U0RycXAtWFZZd0dXdVQ2cmUwc2c5VGQxRlp2QWxRSzR1cXczLUh6RzdjOG53dFFzZ1VTX0NtM0t3dlJuZUNNQ2QzYVhtODVoOGJGcUo4ckVYUzY5bUtKN2hDZlBrZ2d4SQ?oc=5",
+      "medio": "Radio El Condor",
+      "fecha": "2026-12-18T14:22+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Recoulat: \"Es una obra que no solamente puso en valor, cuidó el patrimonio histórico\"",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2JLOHhNZks1OTFTRzg2bmdsZ1h0ZktHYVhQRkRCQXNIWDB6REc5c1NxVEdQbDlrSF9aNjM0NTZiMGh2UkUwUTJ2MHh2Z1lUUWg2Z3d0ZEJIZW1SYUZCcGM3bzJNTmt0YUREWlhSRnJ3T1JDXzFYMlU0bmYyV0Npci1nUlZHLTdDcUpUVFpzeTA3YnMzLWUtNnBjNzJxUnhlS3AwWHlpLTdTZGxKM0RmcXdBMjAzeVZxNXpmRkJicl93d0xST3fSAb4BQVVfeXFMUGdod011OV80TnVlRkVQOXExV1lnMHkycWdoV09uWDhWWjZCZnQxSVZxcmdQNG5RcTA5Q0l4dFhJUGZCblFxam1vZy0tTU1oN0p1X00zRk14dkIzZHBNbWpYMkczZGg0LXF2TzVXLU5KV1I5LWxBSnctMl92VEo2VWs3dGpZcUc5dG1Bc1hHYl8tekc2OEFrS0YxMHlmYTNNYU5lTE5CUzNvNXREWmFmZjNkLXNCZlZPY2w2M3VmUQ?oc=5",
-      "medio": "Grupo La Provincia",
-      "fecha": "2026-12-17T16:36+00:00",
+      "titulo": "VERDECCHIA INVIERTE EN CULTURA: AVANZA LA RECONSTRUCCIÓN DEL TEATRO GABRIELE D'ANNUNZIO DE LAS ROSAS",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX01CMHRmNFlpbjVzYnpsRS1ndHg2S0g0QUc3emFtS2QtT3FnUlFOUzUyRDl4M3IwUFZyTmJZc1lsaUhqZmI5bFZURnNsOFpObm1QZ0pHNHZxMURIell0V1pkbFB2b1BDbTBRY2VPZUJWWTk5NXhrQWtRV2VmM1ktT09aWVhOOW5MeXp3NlBxakZORThSY29DOTJQc0dPbWg5VEExQzRGcWk2S2FteVowaHYySlN4RzBjRnNBN3NB?oc=5",
+      "medio": "FM Renacer",
+      "fecha": "2026-12-18T11:26+00:00",
       "tema": "Patrimonio"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Se inauguró la puesta en valor de la histórica Glorieta del Jardín 901",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHU2SGdLY2hQd2UxOHR4X2llX25VVlN2ZnB3WjBKc29fblFJTk1odVNpYy1sUEtxeFFxRmhTUWlzbW41cEdyLUd2RHZzbmNtakpyZHgtUjYxT1hLS3Q1VVp3UGRPMktYTExaOUFRaDk3a2ZqSDJmNnhCTTN4YjVQSk85ZE12eXZsczFFOTE2bHZWOW1rSndSTXlzN2pQb3VkMHUtZ05pMi0?oc=5",
-      "medio": "OesteBA",
-      "fecha": "2026-12-16T20:05+00:00",
+      "titulo": "Recoulat: \"Es una obra que no solamente puso en valor, cuidó el patrimonio histórico\"",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2JLOHhNZks1OTFTRzg2bmdsZ1h0ZktHYVhQRkRCQXNIWDB6REc5c1NxVEdQbDlrSF9aNjM0NTZiMGh2UkUwUTJ2MHh2Z1lUUWg2Z3d0ZEJIZW1SYUZCcGM3bzJNTmt0YUREWlhSRnJ3T1JDXzFYMlU0bmYyV0Npci1nUlZHLTdDcUpUVFpzeTA3YnMzLWUtNnBjNzJxUnhlS3AwWHlpLTdTZGxKM0RmcXdBMjAzeVZxNXpmRkJicl93d0xST3fSAb4BQVVfeXFMUGdod011OV80TnVlRkVQOXExV1lnMHkycWdoV09uWDhWWjZCZnQxSVZxcmdQNG5RcTA5Q0l4dFhJUGZCblFxam1vZy0tTU1oN0p1X00zRk14dkIzZHBNbWpYMkczZGg0LXF2TzVXLU5KV1I5LWxBSnctMl92VEo2VWs3dGpZcUc5dG1Bc1hHYl8tekc2OEFrS0YxMHlmYTNNYU5lTE5CUzNvNXREWmFmZjNkLXNCZlZPY2w2M3VmUQ?oc=5",
+      "medio": "Grupo La Provincia",
+      "fecha": "2026-12-17T16:36+00:00",
       "tema": "Comunidad"
     }
   ]
