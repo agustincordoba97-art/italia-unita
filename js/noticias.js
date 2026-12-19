@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-19T01:21+00:00",
+  "actualizado": "2026-12-19T15:29+00:00",
   "items": [
     {
       "titulo": "Liliana Marchetti presentará su libro \"De pasados y presentes\" en el ECA Sur",
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "‘7 y ½’, de Guadalupe Alonso Coratella: El pacto con la belleza de la cultura italiana",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUxrVVJOUW5mM05TWTI2eWZ3dzdUa1pNRlVFLWhyY3JaNEVlMVlXUi1wS0dGS1dIUmRaQUZDMW4tUmpBVlZSUXI0OEJoRS1OZDdqU0dHVlR2V3RZN1dpTkVfUk5weEhJdWVqQXp0S1JYU011S1BlYkdtbE9ad01NR3JOSmR1bVMwNmdENTljeVJJaW45eXBR0gGXAUFVX3lxTE1ST1lNLWViS0pxd2llWThfdWtILTVfOWZMS1ZjbHo4Y3RZaXh4NnM2MXdCTXo1R3dIS1ZBcVB5aGUtWmltYlJzQzUwYkhOZzNPZlR1bEsySnFEd1RZOHRiaEJUU0ktb3dnUndRVHIzWlVXeDhPaU13WlMwS3NXOC1iSk5fRC1GUG1oU0JDRUZPa3pvMDRTQzg?oc=5",
-      "medio": "MILENIO",
-      "fecha": "2026-12-18T19:08+00:00",
+      "titulo": "Cierra Sandro Restaurante, un emblema de la cocina italiana: «La cabeza me pide parar, pero volveremos»",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaklNTmhEdXJpN0JCSFRhdHdNQmNranFLMk9EVUhxQ2RkUGNVT2RGQWJUb2tHdUR3c0kzajlnV1k4M3dNZ2ZrbDFiTjlhRlgteEx0RklwV29QM0w2czFaMHdpNmEwZkR0YVBwcjBKQTVkdjl0YlBpbGhSeXhadVNhZG5ERGRqYVVvbklsa2N3RDNTZG1COXlsOENqbVQ4VjFUMkpzUzRBejI4VkpkODFXU3lSZjZjdk5RS09PU0ZQZmdYeXdkdGZTaENuc1AtZUJYTFY2OUc5dnF5aDU3U0xlWG5B0gHiAUFVX3lxTE81QmNqVGVnSXl2MmNhLTRsaDhVeHBDbjhTX0x3cDlpdDlBRUQzTEF5ZkV1OGpYZUI3S1FXdnl6cEpweTVHX0VlbHVwMWlkVC1hWUJwbFZ3LUJ5NTNnTVR2cHlBNU1kYlhnNkE2dUVjakdmWGphSy02cjg1djdQVEt6OTNscFREdHFCVGtMdDlUMFNYaXo3bVpISU9Ed2RTbVhRZ3BJQUNpQXJBRzVWaldBNFlobGI5OE9FM3ZoSG1zZ0Vic1FQOG92SDk3V2RxWE1kSDhTM3p2MWRpWTc4dFNsUlE?oc=5",
+      "medio": "Ultima Hora",
+      "fecha": "2026-12-19T03:44+00:00",
       "tema": "Cultura"
     },
     {
@@ -31,10 +31,10 @@ window.NOTICIAS = {
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Embajada de Italia en Venezuela ofrece vacante de empleo: cargo y cómo postularse",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVM1RUV3eWVUSTRvSmhkZlZVc2Z5T2tacXIwdEVSdE0xMW0xeGduTEFfR1B1OWZ6dm13aW5XdU1IbENiVUtRb05sUzlMaGRFbUI5eVVZdnhQbzJtRkVrQV85bWxQUzNUcjg0eEZPS25mR2xMRndRY1lLQ1p4cF91cEhZemwxXzY1X3NRZTdxX05MOXpYTFdwUnlWNjc2QzhQT0U4SjBtQ3ZBLVV3Y3A3OFZtRGtfamlCc0JtUmlYVHlhVDVUampN?oc=5",
-      "medio": "2001 Online",
-      "fecha": "2026-12-18T22:26+00:00",
+      "titulo": "Soldado que ganó más de USD 400.000 en Polymarket con apuestas sobre Maduro es declarado culpable de fraude",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12dG56RWJGbS1ReUJWYkY3TmhTMjZocTNVQXR3R2x4dGhIRXdDSm5mUjFUWmNjRTM0NUFN?oc=5",
+      "medio": "Howl.link",
+      "fecha": "2026-12-19T02:26+00:00",
       "tema": "Italia y Argentina"
     },
     {
