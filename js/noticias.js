@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-20T01:02+00:00",
+  "actualizado": "2026-12-20T15:42+00:00",
   "items": [
     {
-      "titulo": "La dura infancia de Luis Landriscina: la muerte de su madre a los 2 años que lo marcó y el difícil camino hasta ser un referente del humor",
-      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONktGeW52ZU1nOHY2OWN4YVJOdGk5TmRQSG0xRENyUDNRQnUwekw3MEFzQ3pIaWJrY0FZc2lPU0tDQ3BSWUV5c2Fod0w2dW5Oa0pERU1obHNlQ1ZsSjMxLUpYUFRiUnBvX0FZaVlSMXd1V0dfMjc2QTJmdkl2cGJFYmd2YThXQjR2OVJrUmdjY08tbjUzQWRLa0FVX1RrX2VocDhIUExqUzF2akZGVXVYdW5MNVpzaWhUSDVIdVVGdE44S0R5ZXhuaWNSYldxUDlmT2ZaX2Y0VFphZzdvdkFrQUdiUFFlejlxZDdxMHlQWXY2ZFZDNjNiOVp4Vk5yY0IzaUtBcDBRTThWZXFSc1Vzc3pxZw?oc=5",
-      "medio": "Radio Mitre",
-      "fecha": "2026-12-19T20:52+00:00",
+      "titulo": "Presidente Orsi y expresidente Lacalle Pou recordaron a Luis Landriscina: \"Nos ha regalado recuerdos que trascienden generaciones\"",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU3FuWi14QmJTeHZGVi1xZE5wMVdFZWMtU2Y5Z3JSUllPMTcwX3A3SXhiSTdDNGlSUGFYZTVOdy0zMEFudjVNb0N1RzRuVzRDVEpPeEFOZnN2RUJvS0xNU055YWFlRUJPbjVPSHdZOVJMdWF3N3FFWEstYVhhMG5JbFhhR1RfWnNRd011d010SGRXVlg4QVVTczZWdUZESnhuVXFnQU9mcHJ3dTFvYW9fREcwUXVJMGxENGJxbi1nNjVIWk5sQ1pRTmpwb29WaWo1SFJsUmZuTGU3RkQ3OTZqSkJvZlRtNVJSVS0xVnRud0hIdTdqcGfSAfsBQVVfeXFMTThLd3kydVFITjlGT1ZLOWp2LUVSQlZsUlpRTU9UaDgwc0JBOGdsRXlGekFHcEJ3MkJ4MGVqX0plNUNSeGRaQ3k1TVMwNmJQb3lUOGJ6X3hxbjRvVUhCZ253Z1JGdnAxMU5sazNWd0ROR1VXWWJQNVN2bUp4cS1NZnNfakVnVDdhMzVtd1A4b2JFTjF3OE05ekVWZ3dfNjJtVXg1Q2FYNnFJREJHQmF0dFM1WEd1TG1HSHRhMXExM2dZMXdHcG5lR3FBMmFnaUFVcnhXejFabzJtSkJTN2VUSlFXbUZ5NWlDM2VKTXNGTmZsazRVczJaX2JXOUk?oc=5",
+      "medio": "subrayado.com.uy",
+      "fecha": "2026-12-20T13:00+00:00",
       "tema": "Comunidad"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Así fue la primera aparición de Luis Landriscina en Cosquín a los 28 años: poema sobre sus raíces chaqueñas y cambio abrupto en su carrera",
-      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVEthc1J2QVBhaTE5Vms0MHlBWmFGV1hIa0JHY0lhQlQzVFlfVmNsSzhFTmNKT1g1OWxhMDB1dWpLYkVEdlBiVjd1VzJHcEV2Zl93TGREZTYtRGpvamVKQmF4LWc1bFozM2hJVzZNNFVkRFBTYUExXzlfV2RHNHFHWldGOGlfRTVNeTN4cU9XSDZKZTNLZWFfMktqc1JnMlhacWZ3VXRSdUE2YzZGeUFITVRYRmVUOHZmQ0tYcTIyWnpDMXZsNHUxdkZIT21DcFNYcG1jQzNyY19TM0FmRml0cnNhZXdMSVVSNzlqR3Z6ZW5KekRzVWJTUHQtcHdDVDNUNU9kWEpDTWVSRGk2WXhIQXdCTQ?oc=5",
-      "medio": "Radio Mitre",
-      "fecha": "2026-12-19T20:47+00:00",
+      "titulo": "Cuál era el verdadero nombre de Luis Landriscina, puesto en honor de su padre italiano",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzlmZGdKSi15TkxlaEN5eUE2RFViVW1SdEdXajl0M2xlak5JQnlfLTFZeW1MUXV1LVZNcWVNc0J0WnJIS1kzeWltS1dIdnI4RHNfVXItX0FOV00ydDNSQ0ZPVVF2ODdCQTR3b3NsMWhDaEx2WWNvSHNMUjEwbF9VbC1HR3BNSnNyM1pLMml0OFFoaEdGX3VYMHRiSjVPbG1Vd09TVm5wWmw2MFRnZEdlazJuU3R6UdIBuwFBVV95cUxPNV9mQWtSeWZ6QlpGYTVFZktPbnNLWjFSaTBTMXk5UHN4UnlkRl9rWW1uVU4tTGxGU3VlSGRrUnhxZTRnNmEyNkF3VXZiampEX2NmUG1PbU5UVllhdG9QMFFPdGpFZkJlUVJadHdqOE1TQXEtZHhqTmlON2o4OG15MFlsRV8tYzZFekRFbnRNb1RPR2VTWVhyQ2M5U1g4VDdMTWFrWWQ4ME1felp2VzlpZWZGRVNTUURscDV3?oc=5",
+      "medio": "C5N",
+      "fecha": "2026-12-20T00:55+00:00",
       "tema": "Comunidad"
     }
   ]
