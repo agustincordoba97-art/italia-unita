@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-19T15:29+00:00",
+  "actualizado": "2026-12-20T01:02+00:00",
   "items": [
     {
-      "titulo": "Liliana Marchetti presentará su libro \"De pasados y presentes\" en el ECA Sur",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0l1LUZuOUZjVmMxWnhOT21jWUFtcWpMTnNDM0NjUk1LcWJmMExzQTI2b19yVUQ5Q2ZJTEhVSFVOMGl4UHVONU1jVTdvMElyVFh5Z2xfYXpMT3I3Nm5sOXh6cWlyM19oYncwdzlxTzJ3anJ3a1N6Y3g1UjRwYlJnc2NzQ3JfN3VsTDA1aFRlVWJzMDNST1ZXWlgxV2NoVEtpNTM3SHJVcVc1ZjAzYk5FU1ZJSjA0dEl1YlZCaG54bzPSAcYBQVVfeXFMT25ZYWs3ZU4waEp1dnJaR1BJSWNtWjBpclllZzE0dnhqS21WVE9HTzNfalRacHdsN1dwdXNxTlJUR1Nzb0ZMVG9GakZjSWdiVjk5Sm5abk5XQTJsbUMzQUl5ZE04aGFTMmlReFFqV2ZzQU9raXNlc2Z1ak1Oc1l1bkw2Z0U2Z1VOYXhBWnVRMmZidTdmX0ZSVU9fdnotWkU4YndYdHlzbjFubU1jZk1WNTYxUWxmelg1SGFfOGRUdGoteDhBT0Zn?oc=5",
-      "medio": "Diario Mendoza",
-      "fecha": "2026-12-17T21:36+00:00",
+      "titulo": "La dura infancia de Luis Landriscina: la muerte de su madre a los 2 años que lo marcó y el difícil camino hasta ser un referente del humor",
+      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONktGeW52ZU1nOHY2OWN4YVJOdGk5TmRQSG0xRENyUDNRQnUwekw3MEFzQ3pIaWJrY0FZc2lPU0tDQ3BSWUV5c2Fod0w2dW5Oa0pERU1obHNlQ1ZsSjMxLUpYUFRiUnBvX0FZaVlSMXd1V0dfMjc2QTJmdkl2cGJFYmd2YThXQjR2OVJrUmdjY08tbjUzQWRLa0FVX1RrX2VocDhIUExqUzF2akZGVXVYdW5MNVpzaWhUSDVIdVVGdE44S0R5ZXhuaWNSYldxUDlmT2ZaX2Y0VFphZzdvdkFrQUdiUFFlejlxZDdxMHlQWXY2ZFZDNjNiOVp4Vk5yY0IzaUtBcDBRTThWZXFSc1Vzc3pxZw?oc=5",
+      "medio": "Radio Mitre",
+      "fecha": "2026-12-19T20:52+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Cierra Sandro Restaurante, un emblema de la cocina italiana: «La cabeza me pide parar, pero volveremos»",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaklNTmhEdXJpN0JCSFRhdHdNQmNranFLMk9EVUhxQ2RkUGNVT2RGQWJUb2tHdUR3c0kzajlnV1k4M3dNZ2ZrbDFiTjlhRlgteEx0RklwV29QM0w2czFaMHdpNmEwZkR0YVBwcjBKQTVkdjl0YlBpbGhSeXhadVNhZG5ERGRqYVVvbklsa2N3RDNTZG1COXlsOENqbVQ4VjFUMkpzUzRBejI4VkpkODFXU3lSZjZjdk5RS09PU0ZQZmdYeXdkdGZTaENuc1AtZUJYTFY2OUc5dnF5aDU3U0xlWG5B0gHiAUFVX3lxTE81QmNqVGVnSXl2MmNhLTRsaDhVeHBDbjhTX0x3cDlpdDlBRUQzTEF5ZkV1OGpYZUI3S1FXdnl6cEpweTVHX0VlbHVwMWlkVC1hWUJwbFZ3LUJ5NTNnTVR2cHlBNU1kYlhnNkE2dUVjakdmWGphSy02cjg1djdQVEt6OTNscFREdHFCVGtMdDlUMFNYaXo3bVpISU9Ed2RTbVhRZ3BJQUNpQXJBRzVWaldBNFlobGI5OE9FM3ZoSG1zZ0Vic1FQOG92SDk3V2RxWE1kSDhTM3p2MWRpWTc4dFNsUlE?oc=5",
-      "medio": "Ultima Hora",
-      "fecha": "2026-12-19T03:44+00:00",
+      "titulo": "Marcello Mastroianni: a 30 años de la muerte de un ícono del cine italiano",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1A4UWZCSnFQMnNPaTgwdDFTZ0ZqclNMdHJLR3R6MjdsQ2xZUTJRb0pVaXRrRkhmRFZiWmZYRnplMnhjRDJCYkRMMG1GS29yTmRWWDJSNGxUZVRlQ1N5NzVEOXpQb053VVBhUEQ3XzZGOWhQaTJabUQ4YkdyTENwWkZ1VTVzZUphLVZXMjUxdV9PcndieXJ3cEt5YlloQQ?oc=5",
+      "medio": "Canal 12 Web",
+      "fecha": "2026-12-19T17:22+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Recoulat: \"Es una obra que no solamente puso en valor, cuidó el patrimonio histórico\"",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2JLOHhNZks1OTFTRzg2bmdsZ1h0ZktHYVhQRkRCQXNIWDB6REc5c1NxVEdQbDlrSF9aNjM0NTZiMGh2UkUwUTJ2MHh2Z1lUUWg2Z3d0ZEJIZW1SYUZCcGM3bzJNTmt0YUREWlhSRnJ3T1JDXzFYMlU0bmYyV0Npci1nUlZHLTdDcUpUVFpzeTA3YnMzLWUtNnBjNzJxUnhlS3AwWHlpLTdTZGxKM0RmcXdBMjAzeVZxNXpmRkJicl93d0xST3fSAb4BQVVfeXFMUGdod011OV80TnVlRkVQOXExV1lnMHkycWdoV09uWDhWWjZCZnQxSVZxcmdQNG5RcTA5Q0l4dFhJUGZCblFxam1vZy0tTU1oN0p1X00zRk14dkIzZHBNbWpYMkczZGg0LXF2TzVXLU5KV1I5LWxBSnctMl92VEo2VWs3dGpZcUc5dG1Bc1hHYl8tekc2OEFrS0YxMHlmYTNNYU5lTE5CUzNvNXREWmFmZjNkLXNCZlZPY2w2M3VmUQ?oc=5",
-      "medio": "Grupo La Provincia",
-      "fecha": "2026-12-17T16:36+00:00",
+      "titulo": "Así fue la primera aparición de Luis Landriscina en Cosquín a los 28 años: poema sobre sus raíces chaqueñas y cambio abrupto en su carrera",
+      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVEthc1J2QVBhaTE5Vms0MHlBWmFGV1hIa0JHY0lhQlQzVFlfVmNsSzhFTmNKT1g1OWxhMDB1dWpLYkVEdlBiVjd1VzJHcEV2Zl93TGREZTYtRGpvamVKQmF4LWc1bFozM2hJVzZNNFVkRFBTYUExXzlfV2RHNHFHWldGOGlfRTVNeTN4cU9XSDZKZTNLZWFfMktqc1JnMlhacWZ3VXRSdUE2YzZGeUFITVRYRmVUOHZmQ0tYcTIyWnpDMXZsNHUxdkZIT21DcFNYcG1jQzNyY19TM0FmRml0cnNhZXdMSVVSNzlqR3Z6ZW5KekRzVWJTUHQtcHdDVDNUNU9kWEpDTWVSRGk2WXhIQXdCTQ?oc=5",
+      "medio": "Radio Mitre",
+      "fecha": "2026-12-19T20:47+00:00",
       "tema": "Comunidad"
     }
   ]
