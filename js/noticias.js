@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-21T19:50+00:00",
+  "actualizado": "2026-12-22T03:21+00:00",
   "items": [
     {
-      "titulo": "Perú consume más panetón que Italia: ¿cómo llegó este tradicional bizcocho navideño al país?",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzR3eTdHbnN5cEdyRFBiT2Z4NWx6Tlk3NFdFVDg4dFE5bUxYVUtmaHFZZnlfbVNjdVJTZ3U4Sk9jekszQ0JLbWJkYUpuNnU3RWJUOHVjdjRvamFnZFo4bXhoQ1I4V25lN3BUdTFsZGdad0lqSUV5Wjk0VklKNE9RelJFQjlIRTdjSUVseVg0Q0p0MUVFSzFGc3pCX1J1SlVubTdvVWhVdmdwVWJ3N3NfWFBTMHZUb2Y1SVE?oc=5",
-      "medio": "tvperu.gob.pe",
-      "fecha": "2026-12-21T17:00+00:00",
+      "titulo": "Al año cada peruano consume 1.1 kilos de panetón, superando a Italia",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0JJeTR1WGlreE51dmtISWw3dWZxSmwtM0w2Ynd1UUxzdV9WN1g0UUhKR1ctckhOTzh2UkpaV1dmRGpzRlhnUkVEaXRWMFhYdWRaNm5nN21ndlNaWlVZRGtHQzI0SG9ldlNZUE93RndJeVJTN3EzM25DdWQ2TzZDZFlxT2ZsWjFaYVdUdWgtbFg5ZlZkZEpNOW1pS18?oc=5",
+      "medio": "Perú Informa",
+      "fecha": "2026-12-21T22:59+00:00",
       "tema": "Comunidad"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Murió Frankie Valli, de The Four Seasons, a los 92 años: había sido internado en Los Ángeles",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnpBOWptVkJaeE5rVk1CWGVvLVJlaDNmWlZyWWxPRTVBUU9vLVhUWHo0RTNtX19NWWdCWm9RazR5NWdvRzFndjhTdWFETGhTaXV3dElTZkpsUnlxSXR0eU5vSUl3UXowSHZaUzg5ZlRPSkZFY2Z0Q0RONnpTbjlPYnNhSkRpdnVxWjJrV2xTOWtsTk1XZHNqRzc2SVM1MTZSOURtS0ZRWm1PcVpCYWVIanIzRVB4MzgxSFR1eUtNZXFfQ0JKQXBTczJQZWpQZEXSAdcBQVVfeXFMUE55SHVfQ2xQZmMxRlliNmhYSFZTQlpaRkpFdHZvRUhyNDdaOGZZVjItVWhabno5b0loR0F3QWdGRWtBektuZ3hFLXo2TnVDVXExNDJlUEd5aGlMNU1YNHUza2FCVEhnanpmZjRwZXBKUDkzVU5ac1RyTmNqSGtxQUpsaEI2UGFCN21vdEZDS05iTWtPVy1LRFc4NUZtaXFwaVQ4X0RydUp5SnY4X0drSmRGMFkwazJsbmhXOEhNSDNIcEVubndvMUs2RnpZcmc2VFMtazJWeGM?oc=5",
-      "medio": "Diario Río Negro",
-      "fecha": "2026-12-21T13:04+00:00",
+      "titulo": "Dos familias italianas construyeron un molino en 1885, iluminaron un pueblo bonaerense y crearon una industria que sigue en pie 141 años después",
+      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPU3Z2U2Zka1hORlBjZGFONDMwTHdNRnlMUjNCSF85V2VQc2RfQ0hTXzNwd2lYTkZ2ZHhwcjBheUM5YWMtUE9FVS01WTZ2dXNKd1Z0X0RtOG45amgzNzFTT2xLa01KODJOQ3liWDF6a3ZEMnR2d2ptNUktcWk5REE4YzNRazRVVTNYallRUFlPcEZBQUZCVWtVekNIeHRmak8tS2dKd196TzRQM2RtVTRLdXo5RXpjS0VMRU80THVjSWgtSDBQaFhCSllKYldodldKclBYSnhnQVlfcUhQY3ZMOHI5Q1h3NExfd1ZDU08tdmZfRVZUNHBMRU9Da3E1aUk2SkJsTEp4bVhqczFmbW9fYl9tci15R2s?oc=5",
+      "medio": "Canal26",
+      "fecha": "2026-12-21T21:00+00:00",
       "tema": "Comunidad"
     }
   ]
