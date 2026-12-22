@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-22T03:21+00:00",
+  "actualizado": "2026-12-22T17:34+00:00",
   "items": [
     {
-      "titulo": "Al año cada peruano consume 1.1 kilos de panetón, superando a Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0JJeTR1WGlreE51dmtISWw3dWZxSmwtM0w2Ynd1UUxzdV9WN1g0UUhKR1ctckhOTzh2UkpaV1dmRGpzRlhnUkVEaXRWMFhYdWRaNm5nN21ndlNaWlVZRGtHQzI0SG9ldlNZUE93RndJeVJTN3EzM25DdWQ2TzZDZFlxT2ZsWjFaYVdUdWgtbFg5ZlZkZEpNOW1pS18?oc=5",
-      "medio": "Perú Informa",
-      "fecha": "2026-12-21T22:59+00:00",
+      "titulo": "Santoral de hoy, 22 de diciembre: Francisca Javiera Cabrini, patrona de los inmigrantes",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0dibk4xa2pZSF91ODBhN1RVMFJjM1JQdHZHbkd4VHFSNUVuX1BOY2JqeUF0WV9qcHRpa2oxNnJmRFRuTjFiLTFZMHlydmpTMURMN0VEQlJqZmllZzlJQXJGQXRjcko1M3dUc2JMSjZPRlU0d1R1VGlZZkx4a2gyYnByb0RhazR4VDY3U2h1VWo0elZBWmtPb2JVTnlEdW9tS3VYTWZWSmVBYWZ0d2xWMEUtZTNycm1Ib05XY0QxX0HSAcYBQVVfeXFMT3hKYUYxcjNLc1NiUFgwSlkyVUxndm1FQ1lnbVhKZ095V2FYdGVqc3M1MjF2S1UzWHpuT0RBRlZTWnk2ZXJhcjlGRHQ2UlV0SHZNUndZREY4dGxMRDUwTmczbFlmY2dJT1VKZVlxUHBfMjlvWjQwYzhWVGdXMnp3YnU3RHlFYm9VMXBxNDJHNmxqLVJBenZiQVE5Q3JSUThWMFVkV2hpa0ZZYW5uQmRXSDRuaTY4QVh4Sm9yUnF4cmN3TmhwZnZR?oc=5",
+      "medio": "Diario del Yaqui",
+      "fecha": "2026-12-22T15:13+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Un maestro del cine italiano nos anima a bailar y hacer el amor",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUpnWWl5eEpsaTlaZTFBSlNvamdMNWVrZUpFNm5YbGlLMmllOFhPVnkxajdVQWUyS2RCWDB4eGo4ZUp4YnIxSVpYRWtLMEttbktNaVBiWU00M1I1WlVTeEhwc3c4T0o1X21SZkVZWDZEX3MyWFd2VTZPNmplVFJaal8taElvTjdZME5WTkZ2d1YwSVVKN1lHTEZFUQ?oc=5",
-      "medio": "Diari ARA",
-      "fecha": "2026-12-21T19:06+00:00",
+      "titulo": "Seis restaurantes que no cierran el 25 de diciembre para comer en Navidad",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzFtYk5UUWctOE5HaTJkcS14UGs4T0NHY1djdC1sU00xMHFyYzlsNmZUVzZwY0hkY183eGZSeTV1d3lOWGM5YnlxUlhJbnhFUDRkOFJ6ZmVLRjR0X3p1T3FnSzNzZGNMYURZX0VUZWZuWkdleVlQTG5TVE13VUJaRWpjX1FfaTBKMEszaVdQbklURFloOHdOQm1HcW43bzBIZWVUdlpWNjNJa2h4aDM0UXZXNDZielp6RmRlMQ?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-22T02:27+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "RECONOCIERON A LOS ARTISTAS DE «MEMORIA DE UN PUEBLO»",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTndBbzBtcWRqMXowS0xBRy0xRU50SVBxZTMxOW02REZMTWFULW1QREZWWHZHaTl3Y3FXX1pVOHo2RG5VTE1TcU1yX2pkYVNZYTByTkVuVlMzc1JwMXJIWmhaekNMT2pURUVqXzhhdFBFb3NiWktZUlNISEgzMjlIN3M0aUpvbUxoZlE?oc=5",
-      "medio": "Portal San Jorge",
-      "fecha": "2026-12-18T21:12+00:00",
+      "titulo": "Grupos teatrales evaluaron como muy positiva la experiencia del programa “Tocó Teatro” junto a la sede Salto Udelar y el INAE MEC",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMG1CcmZGNVlYUW85RlFvbC1KTTRNSG9lanYwZ3Z1SDBPT0lHTjItZmZDd0VSLXZ0RkJWMDhuSHg1WmFSWUVCNEtWbVA2Y1BZNGJIZWVMbzFodjRLN0w0Q0c4Q1E5VGU4d2dXTVprZ0stQjRISDhhLS1WbHVEcVo4cUNVTmRXQXlGcGtEc0NrUC1LaGZPT3g5akhQaGlaSEt4aFNSbDRKWVg1Z0ZrLS04WEp6Q3N5dXE1VXp4dEdjWTU3cGRGNzRkaEdpR0tsMnJmbkNWLWNxRzFacl81REVSTG5yTzl5ejFOUGNnY3FISQ?oc=5",
+      "medio": "Radio Libertadores",
+      "fecha": "2026-12-20T21:13+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "“Concerto di Natale”: Paraguay e Italia celebran la Navidad con una velada musical",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONG5Id3VHX1o3dVV4dGxhWGRSd1VGUVlqT20xQWZoV0RIcXRuZTZ5d2dyUXdVT0NLS1JqUlBKeUh2ZVFhd21HZnU2SzV2aVhTVlRacTlmbTRwSGJ6QXZTVU1DV05mektFRm0tVXU5STNIZWpJVjJqV0o0dkJZcV9hVzgzZHVPVS1uWXN2WE9abTBsS0cycHlFbndTOExNTGx0MnpLNlJaWDVxVFVFNXZkaXRIQzVSWVNJUU56anJhZFloaFh0aHNEaG1acw?oc=5",
-      "medio": "La Nación",
-      "fecha": "2026-12-21T10:45+00:00",
+      "titulo": "Wanda Nara cumplió 40 años y terminó las grabaciones de su docu-reality para Disney+: ¿cuándo se estrena?",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnYwR19BcDJ4bko4MDZLa1VWaUJtS3JpYlVQRGJ1LUNVTzN0VEJjVEJOOTgtOFlveUktZmg5ZldhX2xwdUItRVctb0VJNTFXRjh0bGVpVWFPZFR0Q0pBMEYwOXJacGNlZXB6Q1ROZ3pMMjNzTkhQRFY0cC1xSDR3eURtV0lMTU5PdEdEcGVoX283eVZEQmgyc1o3ODFaQzYyd0k1dl9PbHdDMnNEc2hyVmctbWd3VFMtUzFiSU52ZzJtMW9y?oc=5",
+      "medio": "El Boyaldía",
+      "fecha": "2026-12-22T11:52+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Dos familias italianas construyeron un molino en 1885, iluminaron un pueblo bonaerense y crearon una industria que sigue en pie 141 años después",
-      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPU3Z2U2Zka1hORlBjZGFONDMwTHdNRnlMUjNCSF85V2VQc2RfQ0hTXzNwd2lYTkZ2ZHhwcjBheUM5YWMtUE9FVS01WTZ2dXNKd1Z0X0RtOG45amgzNzFTT2xLa01KODJOQ3liWDF6a3ZEMnR2d2ptNUktcWk5REE4YzNRazRVVTNYallRUFlPcEZBQUZCVWtVekNIeHRmak8tS2dKd196TzRQM2RtVTRLdXo5RXpjS0VMRU80THVjSWgtSDBQaFhCSllKYldodldKclBYSnhnQVlfcUhQY3ZMOHI5Q1h3NExfd1ZDU08tdmZfRVZUNHBMRU9Da3E1aUk2SkJsTEp4bVhqczFmbW9fYl9tci15R2s?oc=5",
-      "medio": "Canal26",
-      "fecha": "2026-12-21T21:00+00:00",
+      "titulo": "Fallece el cantante Frankie Valli icónica voz de The Four Seasons",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFRKcC1KZUNlZ3B1bGN3dERJOTRKZGxfVGlTSjZUaWhOemRaSTFVaEdUUURwYTB1VTc3QkdfUEpiMzNXa1J4SlRsTVFma2FWOVNZMWwxOWNja1N2ajJXSDk1dkp2Rm9EREFuanRaM25WRjhWcURQWnp5RThDRUJVcmM0ZkxHdUxZSjhvZ3Y3Y1B4WmhwS1FMeXNuTndDSTJLZ2RLZGtRRUVWcmV6REE?oc=5",
+      "medio": "El Diario - Bolivia",
+      "fecha": "2026-12-22T10:36+00:00",
       "tema": "Comunidad"
     }
   ]
