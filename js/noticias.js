@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-23T02:28+00:00",
+  "actualizado": "2026-12-23T17:23+00:00",
   "items": [
     {
       "titulo": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita",
@@ -17,24 +17,24 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Seis restaurantes que no cierran el 25 de diciembre para comer en Navidad",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzFtYk5UUWctOE5HaTJkcS14UGs4T0NHY1djdC1sU00xMHFyYzlsNmZUVzZwY0hkY183eGZSeTV1d3lOWGM5YnlxUlhJbnhFUDRkOFJ6ZmVLRjR0X3p1T3FnSzNzZGNMYURZX0VUZWZuWkdleVlQTG5TVE13VUJaRWpjX1FfaTBKMEszaVdQbklURFloOHdOQm1HcW43bzBIZWVUdlpWNjNJa2h4aDM0UXZXNDZielp6RmRlMQ?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-22T02:27+00:00",
+      "titulo": "Dos chefs, dos tradiciones y una cena extraordinaria en Madrid para celebrar la cocina italiana en el mundo",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmY0MkpvTUFkTEFkbkVmRkRzUGJnY2N4bVc3UWZZXzJKbndzcVdoWTRLMFVBbjAzQmZrZzl1ZUlUbG1Yby0yUjh4Vl9oNUVOelkwcklESV80YUdDcjByVFVPdGZlaGRhZFFVTFRnOGdST1o5S085cHpvMjVrQUlONGkwbDczbllFMjdxcTV0WmhrTnJXMnRoQ3lNcWJHV0NVMkl2dHNiRVNwZnNGanc?oc=5",
+      "medio": "ELLE",
+      "fecha": "2026-12-23T15:40+00:00",
       "tema": "Cultura"
     },
     {
       "titulo": "Grupos teatrales evaluaron como muy positiva la experiencia del programa “Tocó Teatro” junto a la sede Salto Udelar y el INAE MEC",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMG1CcmZGNVlYUW85RlFvbC1KTTRNSG9lanYwZ3Z1SDBPT0lHTjItZmZDd0VSLXZ0RkJWMDhuSHg1WmFSWUVCNEtWbVA2Y1BZNGJIZWVMbzFodjRLN0w0Q0c4Q1E5VGU4d2dXTVprZ0stQjRISDhhLS1WbHVEcVo4cUNVTmRXQXlGcGtEc0NrUC1LaGZPT3g5akhQaGlaSEt4aFNSbDRKWVg1Z0ZrLS04WEp6Q3N5dXE1VXp4dEdjWTU3cGRGNzRkaEdpR0tsMnJmbkNWLWNxRzFacl81REVSTG5yTzl5ejFOUGNnY3FISQ?oc=5",
-      "medio": "Radio Libertadores",
-      "fecha": "2026-12-20T21:13+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXdBbTh5cmkxR2dYMF9sSTFUcUZsUUxTY2xEMVJmX0VNZDdUUmxuQW52bFNickRoVlUwb2xLUUdvLW9UN200a19Ncm9YREpZZWVCSFZhaXNrTmNpUFBkT0szc0FiV1Q2YWhiQUtJNUJmVks1c0lTd0d1TjdDR3I0bU5qYUhyS3RNcU92WmZ4el9Lcmw4NXRTdUJUVk8yUDEtZlZLNnFJZjg3cERzazlfSEJ3cXp4NmR0aEZJX0gxY2ZCNDV2MHFIb1hnaWswLW9XazNlY2tTZC1WaGVDTldNRXMxdmhWMmp3?oc=5",
+      "medio": "10minutos.com.uy",
+      "fecha": "2026-12-23T10:04+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Wanda Nara cumplió 40 años y terminó las grabaciones de su docu-reality para Disney+: ¿cuándo se estrena?",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnYwR19BcDJ4bko4MDZLa1VWaUJtS3JpYlVQRGJ1LUNVTzN0VEJjVEJOOTgtOFlveUktZmg5ZldhX2xwdUItRVctb0VJNTFXRjh0bGVpVWFPZFR0Q0pBMEYwOXJacGNlZXB6Q1ROZ3pMMjNzTkhQRFY0cC1xSDR3eURtV0lMTU5PdEdEcGVoX283eVZEQmgyc1o3ODFaQzYyd0k1dl9PbHdDMnNEc2hyVmctbWd3VFMtUzFiSU52ZzJtMW9y?oc=5",
-      "medio": "El Boyaldía",
-      "fecha": "2026-12-22T11:52+00:00",
+      "titulo": "México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYUJNR2JaZU5fSFRleDR6T1o3SE5hUFdMb294RnNQcDJuVzRtWmFHS0I0VzFMeFY0cnJfZTBsRjlPbDB3bnR3OFFvUGlfOHVwWEM5SXl1V1VJZU0tTzE2Z1ZxWWhqMlNlVDN6ZmpzUmIyRXEwUHc?oc=5",
+      "medio": "Quinta Fuerza",
+      "fecha": "2026-12-23T16:23+00:00",
       "tema": "Italia y Argentina"
     },
     {
