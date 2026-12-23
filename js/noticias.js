@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-22T17:34+00:00",
+  "actualizado": "2026-12-23T02:28+00:00",
   "items": [
     {
-      "titulo": "Santoral de hoy, 22 de diciembre: Francisca Javiera Cabrini, patrona de los inmigrantes",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0dibk4xa2pZSF91ODBhN1RVMFJjM1JQdHZHbkd4VHFSNUVuX1BOY2JqeUF0WV9qcHRpa2oxNnJmRFRuTjFiLTFZMHlydmpTMURMN0VEQlJqZmllZzlJQXJGQXRjcko1M3dUc2JMSjZPRlU0d1R1VGlZZkx4a2gyYnByb0RhazR4VDY3U2h1VWo0elZBWmtPb2JVTnlEdW9tS3VYTWZWSmVBYWZ0d2xWMEUtZTNycm1Ib05XY0QxX0HSAcYBQVVfeXFMT3hKYUYxcjNLc1NiUFgwSlkyVUxndm1FQ1lnbVhKZ095V2FYdGVqc3M1MjF2S1UzWHpuT0RBRlZTWnk2ZXJhcjlGRHQ2UlV0SHZNUndZREY4dGxMRDUwTmczbFlmY2dJT1VKZVlxUHBfMjlvWjQwYzhWVGdXMnp3YnU3RHlFYm9VMXBxNDJHNmxqLVJBenZiQVE5Q3JSUThWMFVkV2hpa0ZZYW5uQmRXSDRuaTY4QVh4Sm9yUnF4cmN3TmhwZnZR?oc=5",
-      "medio": "Diario del Yaqui",
-      "fecha": "2026-12-22T15:13+00:00",
+      "titulo": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWpSbEFDd0k1N2VBSVpHWHRuVktDdWNnVjdDRGFBUTdCSS01MUZlc052dGp4R3hrMkNGMXNUZ2plNmllSF9hYUF5dFhQZnlHeVlicUsxUUNVV3Njd1N1dGZPWlplM2hybjVHUDRpaF8ybllEZHYwaXI1NDNIeTZjbHMxdlBRazU4U0tUM1gtS2wyLVkycE5VUXdpaU1TSFB3UHEwcWNKWGpLNjg5YVRlMnZiM2dZeDJBRmZTb2ZYZ0N6R09aNWZCQ2RLMlUtX2ZTRjNDU0hnSlJCWnA5TVZtMG5VNDExZ9IBgAJBVV95cUxNSmZ3ei1WWGJTbTUydlpaM1dwaHc2R2pqZGcwSTNick9hbGNsOWhQVG9waEVyQ2cyU2pCcEZOMjJCQ3FtOGpFQzhDQWcxTGhlNDJkbnBOY3JOMldmTmVPX3c0QVo5M1E4WDJMdkhKaUs5X1YzdHlIOWJxcmJta0ViSERhVHNJT2ZOTXJUdGVvaGdkNW9LT3EyR3hZRnJDUjQ4R3A3bi05a1QwNmxOM2tXcThUaVFyQmo3SFdRS2pjUWlZaWgzUHpBdHVrMk5YdlVWclktM2VMMTNwT2ZwcHN1aXVMaGVYVHJJVnpaVGs5aWxQamI2MUp4a1UwSURNU1U0?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-22T21:52+00:00",
       "tema": "Comunidad"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Fallece el cantante Frankie Valli icónica voz de The Four Seasons",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFRKcC1KZUNlZ3B1bGN3dERJOTRKZGxfVGlTSjZUaWhOemRaSTFVaEdUUURwYTB1VTc3QkdfUEpiMzNXa1J4SlRsTVFma2FWOVNZMWwxOWNja1N2ajJXSDk1dkp2Rm9EREFuanRaM25WRjhWcURQWnp5RThDRUJVcmM0ZkxHdUxZSjhvZ3Y3Y1B4WmhwS1FMeXNuTndDSTJLZ2RLZGtRRUVWcmV6REE?oc=5",
-      "medio": "El Diario - Bolivia",
-      "fecha": "2026-12-22T10:36+00:00",
+      "titulo": "Familias que dejaron huella",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV2g0ZmZrdFd0WTlsLVZQNFBPWENXLV9VaWh3eDJGNU5INzBQQjFkV0lKdUJ4Q0o4bGdZVUVzcW81anM5X0IyNmZvdkpQVGNpWl9vS1Z2RDNkdndxc1NkdHJyRHlOUXNxWUhPZk5mWW9tRmYwUWZkcHJ1dw?oc=5",
+      "medio": "El diario de Tandil",
+      "fecha": "2026-12-22T15:55+00:00",
       "tema": "Comunidad"
     }
   ]
