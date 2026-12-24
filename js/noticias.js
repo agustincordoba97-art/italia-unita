@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-24T02:41+00:00",
+  "actualizado": "2026-12-24T17:18+00:00",
   "items": [
     {
       "titulo": "Dos inmigrantes italianos crearon una moto argentina en una fábrica de heladeras en 1957: 67 años después, tres ejemplares sorprendieron en Italia tras recorrer 1.600 kilómetros",
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "¿Cuáles son los países con las mejores gastronomías del mundo? Este es el ranking de 2026 | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzdDMV9DbmtqMm82aXZXWnA3S0J2azBGN3VyRGRmcjIwMk9WLXBLSDBIRTd2VlF0Qks4TzhrTG5aeGRnbkVBTG11RWZ0eWVOYnNOSldvNVU4V0FDOFhXbHBmcWNfaFYyUl9yb2ZTYXNtQTQwZzh6emhqM3Vud3BRVTlBY2xDRHBlemo5dFpXTGhtZmlWUUpsazJKMldJT0FEeW5FQUFhRHEyeWpqa2NtSkM1YWY2SFJSWGExdlpqVnU5UdIBxwFBVV95cUxPTktoSWY5dFVhT3d3ZVBuTkRVQXQ0TFcxVUtxbVNNc2FNUTNIWmxiLU4zb0otZ1ZQT3MtN0pib3hyREI2SEx3dm5JT0VUUEFXT0JiR2tzQTlxNVo2VmxoTFNHMXY3Vks3MVI0dmp3TDZBejh6dnhtLVktclhvdFA4TnlYeWNfcGQ4MXp3TGJxT0prT21hbTlpRnM4d1B5ZTVsMURSS21kZ2tOQkZJeHQ0NEZaeGdCRUpNb1k1cFVUTnpBUDZzTWZR?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-23T20:02+00:00",
+      "titulo": "La cocina italiana encabeza el ranking mundial de TasteAtlas 2026/27",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHVNNEpUc3EyZmZkX2x3UGJ2UDNGcU95YjRIclBKaTNIdFJUUENWNXBzMV9pdE53WHlvYkFKOG8wUlJOUC1GWjBfZ0loYU1sbU1XcVdkUWtsbDV3VXRVYkthd3BCWmFwZmt6N0ladjZ5eU45bS16NG9IcEZlUUhoU3hUUzF0aDBEMkxRY00zQUZuUHFicl9sdW5SM2t6Y1dCeUl5MHJqcFNJZFNGcDEyNzlSZU9SUGZHTEtndA?oc=5",
+      "medio": "Expreso - Diario de viajes y turismo",
+      "fecha": "2026-12-24T05:01+00:00",
       "tema": "Cultura"
     },
     {
