@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-24T17:18+00:00",
+  "actualizado": "2026-12-25T02:37+00:00",
   "items": [
     {
-      "titulo": "Dos inmigrantes italianos crearon una moto argentina en una fábrica de heladeras en 1957: 67 años después, tres ejemplares sorprendieron en Italia tras recorrer 1.600 kilómetros",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPc2U5MGhlTzhvTXRPbkhQeXJTMlVHYTQ4ajRRelFmOU9XaDdESlJKYXl3eTFYbEw1R0ppcFZwZVVHc0dUM0JydFl4WEE3Ukl6Q0ZLemp4d1o5bWVjWFRjRFhBem92TGRqYWtNcDJ0V2RPOG5pbkUxLWZORlNiWURUTEhLcmJpTFFiOW9sQUxPQ0tNdWViRzF4cGlBRE4tZUtvYXN3a3lEV3NQTG9jMWVrVUZXckhtYTZHR05jQ3VuM1l6OVZlNHhwVXFEbkhMWTdla3BoMEx4eVRGbjdWYjdfd2xGTHlCNG1wdThyYW1UV092WkFFLVNpRmJwREtXeVZUUC1oajV1eVl4VmpZWm52RjhaaG13bW5RS2E2aWxlemljX3gzbktKRHVRX040TjhMS2drNDd2a2hyTWZwNXoyVw?oc=5",
+      "titulo": "De 14 inmigrantes italianos a una fábrica con 16.000 modelos: la increíble historia de la ciudad de Santa Fe que se convirtió en la Capital Nacional del Cristal Artesanal",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZlFoekFHZnlaU29zanQxbFhOc0g3bGxEWW5WdUU3ZTFXRWJrOTIydkVUSm9tdkFoX19YVmYzRE51NHNZQVpTS2JIbVRLSjVMT09Hc1J2U2FodlQxbjE2ZWFpVzhjNFFFaTZwZTBENFcwZlJtUjVSYnBPVEd1RVY5M2dvOTF2LW9kTHo2anZINlB5Y2VfSmhJaEUtTEFkUksxci1Ed08xVzd5MkJSVm5BZzZxSWFwdzh4SDFCQVFZdVJkSjloUWtqdXFvMEQ2SWtfWFkzVEd3TkVwaTRLaGtDazhpdy05OUd2eDQxM2kyZ3BwTEJKQkRxdjRuU1I5dlFqdzlEamNPUWQ4LWlGcXl3WUIzaHozM1ZoenhhWkI1R09NdnlJSmU3T3RqYkdrRHhKZ2VxcktYZXg?oc=5",
       "medio": "Canal26",
-      "fecha": "2026-12-23T21:00+00:00",
+      "fecha": "2026-12-25T00:08+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,31 +17,31 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "La cocina italiana encabeza el ranking mundial de TasteAtlas 2026/27",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHVNNEpUc3EyZmZkX2x3UGJ2UDNGcU95YjRIclBKaTNIdFJUUENWNXBzMV9pdE53WHlvYkFKOG8wUlJOUC1GWjBfZ0loYU1sbU1XcVdkUWtsbDV3VXRVYkthd3BCWmFwZmt6N0ladjZ5eU45bS16NG9IcEZlUUhoU3hUUzF0aDBEMkxRY00zQUZuUHFicl9sdW5SM2t6Y1dCeUl5MHJqcFNJZFNGcDEyNzlSZU9SUGZHTEtndA?oc=5",
-      "medio": "Expreso - Diario de viajes y turismo",
-      "fecha": "2026-12-24T05:01+00:00",
+      "titulo": "Italia lidera el ranking mundial de cocinas de TasteAtlas 2026/27",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0dIRU4zME5JY3NXV01EeXFqMEdSQjJGbG9oSnlGUTdHQ1d3RFJmcmRmWlNuN0Qtc2wwNUd0SVNvczM5QjVYZ1BEX0g3eDd3eXlEbGxNUXI3VkxLbnVqLVJqSzQ3aEdySHRIdV9xVEdZejB5cWppLS1VZVVjNzdDYnNB?oc=5",
+      "medio": "Diario de Plasencia",
+      "fecha": "2026-12-24T07:33+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Grupos teatrales evaluaron como muy positiva la experiencia del programa “Tocó Teatro” junto a la sede Salto Udelar y el INAE MEC",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXdBbTh5cmkxR2dYMF9sSTFUcUZsUUxTY2xEMVJmX0VNZDdUUmxuQW52bFNickRoVlUwb2xLUUdvLW9UN200a19Ncm9YREpZZWVCSFZhaXNrTmNpUFBkT0szc0FiV1Q2YWhiQUtJNUJmVks1c0lTd0d1TjdDR3I0bU5qYUhyS3RNcU92WmZ4el9Lcmw4NXRTdUJUVk8yUDEtZlZLNnFJZjg3cERzazlfSEJ3cXp4NmR0aEZJX0gxY2ZCNDV2MHFIb1hnaWswLW9XazNlY2tTZC1WaGVDTldNRXMxdmhWMmp3?oc=5",
-      "medio": "10minutos.com.uy",
-      "fecha": "2026-12-23T10:04+00:00",
+      "titulo": "Tocó Teatro /Balance positivo y expectativas de continuidad para 2027",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT194VkR0RTBvYXBDZ285M0l1a3BBMkprNEZEcTc3UU1ScERQd2J3WHgzczI1bEFWUncxRFAtOWVidmpZWjFTQU5DOW5abXI1bkw5SThIN0dpZHVGRmRhYmh0YW9EQjFhNWhBSG8yUkxURDE3emxfS2RvR0t6dDhmNXprQjkwMUtnRlFrdkVFVWphOW10OGNTQkkzaU52dTFFSXJZYmRBNUJsdkJ2d1RGSk9GQ2tpeFdObmFlSEFB?oc=5",
+      "medio": "laprensa.com.uy",
+      "fecha": "2026-12-24T16:19+00:00",
       "tema": "Patrimonio"
     },
     {
-      "titulo": "México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYUJNR2JaZU5fSFRleDR6T1o3SE5hUFdMb294RnNQcDJuVzRtWmFHS0I0VzFMeFY0cnJfZTBsRjlPbDB3bnR3OFFvUGlfOHVwWEM5SXl1V1VJZU0tTzE2Z1ZxWWhqMlNlVDN6ZmpzUmIyRXEwUHc?oc=5",
-      "medio": "Quinta Fuerza",
-      "fecha": "2026-12-23T21:20+00:00",
+      "titulo": "Meloni y el Vaticano acuerdan formar en Roma a enfermeras religiosas de países africanos",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR1otUm1JNXE3V2JsQzZWaVUyOG1RQkZ6alFzc3VRQXFqbGlyekE4RmZPcWp6ZVEzVHpJbHY2VjViYmhRSDlScFRXQTZBVVZUSE5HaGNCVEt0WG55ZG9ybFNLVkMzckZ6dmFlb3pUQ2tiXzQtZm5xQVppV3hJLTBZWmFGQTZuTWgyS1FHS0pNYlVYaUltbVZSTVFrNHdqU1ZFaF9NVW10bGhFcThRTms0VGJUakpTRzlUazZnSnBpaUFpNU5QWF9CNldNRW4yem90bzdBSkExZEXSAfMBQVVfeXFMTkREYWVpVTFRNE4tUG44R2d4X2N4dC1WZjNUMlJtY291RGM3VGZxUk5IZkZBekIzeGF3N3ZjUUJXSkR4bml5aW1uUEc0ejlaaDNvTVRESDBLVHZHTnVYcUVDOU9qSmRnTENvNGpTTGRuNThOeVJkZHVlQ2dLM2JGenR5TEhyQldndENOSTl6UG1ZN2xPUXBrUzlDcE5ZQjZjclk1V0c4SVpNRVpVZEtyVEZzblpreTExcVczNXVQbHhNNDJmLS04eTVicnptd1dFeVJiS1lyNHZ2R2NRZUptdDF0RDRrSmpmbXdDQTJ6SHFCT1VV?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-23T13:02+00:00",
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Juan Manuel Fangio: la historia del mecánico de Balcarce que se convirtió en leyenda de la Fórmula 1",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ3lkOXZyUjhBU3ZELXdSZEh0VkhnakxQSS1JTEJwejhrMEwtM0x3XzRkYmRLNktoalEtZkZERm9rM3J4SjZwZ0hpNVVPVF96Mld5Z054aVpzZGU4X1c2NkZRekJiZlZ4Zm54cEpaM05ZXzQ5ZTlqOWNvYVZyWnI5SmpmRzV1ZlRmRlNoUnM3anNCUUlzUHYzcjFQQzdmUlZ3dE1Ra0ZvTHhENlhCYkwtSllUX2RKZm1PaWxrZm44ZE5xbWcwZ2drT0tsOFIxaXNZWXBpaC0tQlA5MGdD0gHiAUFVX3lxTFByVk5fWHBValQwZHlBeGhHY0xmNHMwQXRreFpYUXhWbWxPdGd1dEphb2hqMHV0RmlNLXlyNFlPQmF4MVRlbEZPWmlmV0Faa3JHQXNHS0JRMjNtQ1k5OXM3SEtuTl9LRE05dS1fZ1htV1F0YkhSRkh3azRjQzQ4RWVjWjEzVzVGcXdTTDhNck54WXlIUlFkVmFrcTVJeXpJX3NMR1RYUFVnV2V0YnpFZVpmS0Y4ZjE1aFNESU1XRTBsYlE4ZjB1b1BlcHQxT181QVhLOVZlTkJRbi0wRnlpMFY3SUE?oc=5",
-      "medio": "Sitio Andino",
-      "fecha": "2026-12-23T20:52+00:00",
+      "titulo": "Ni el olor ni el sabor: por qué el pan dulce argentino terminó con frutas abrillantadas y quién lo defendía en cada mesa",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcnlBWnl0M0IwZnFOUEluM1VrWWs4MEp5dnZLZU9fT0ZBMlcxRFpVTTJLY1IyME0tdXlGLVJuazZ3QVJjeDJQSmdTU0c5Z0ZlYl8wN3lVX1JZWGlyYTk4WVROTHBVT2dhZDlvYS1weVlJb0dpUVhwb1JsbUY3QUVDbENpWGF6b3h0cGlEelpIUXpMc3J5U1FzNDZ2NzRvTTBSRHV0M1M1UGlnVHpkUzloYVo3T294RVNPNkZTc19zdzJXQU44QzJaT09lT25jVGFFTkJDa25xUTBsSjMzVHFXM05BUko4cDJZWmtvRDllcXpRRGFIZjE2WFlYMA?oc=5",
+      "medio": "Radio Mitre",
+      "fecha": "2026-12-24T18:52+00:00",
       "tema": "Comunidad"
     }
   ]
