@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-27T01:35+00:00",
+  "actualizado": "2026-12-27T16:58+00:00",
   "items": [
     {
       "titulo": "Niza acoge la exposición gratuita 'Ciao Italia!' sobre la inmigración italiana",
@@ -20,7 +20,7 @@ window.NOTICIAS = {
       "titulo": "Alfio Franciosa, la voz del alma: tango, música italiana y un homenaje a las raíces inmigrantes",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTRxYzhfbVIyMFJSdC15VUhLMEVwTU1xUl81Qmg0RkdSNk42eUVMZGQtem1lR3BicDVoUnppYTZQTTBhWk5DZDdXbjg0X3ozSzlqVVRzMUVHMk5CdFdKTjVNRXJQUE5WdW5vUmFvUWx3cHdRZy1ZWWJpdWdaZ1lJZFBNaDJ6YkczWmlLaDJKODNiQ1ZURE9pbDU5aGNyZW4xM21lQ3pONUdwWGwzT3F1ZktiSkRmQXFvQkw2eWNXcmhsZw?oc=5",
       "medio": "Radio Buenos Aires AM 1350",
-      "fecha": "2026-12-24T08:00+00:00",
+      "fecha": "2026-12-27T10:19+00:00",
       "tema": "Cultura"
     },
     {
