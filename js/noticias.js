@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-26T16:28+00:00",
+  "actualizado": "2026-12-27T01:35+00:00",
   "items": [
     {
       "titulo": "Niza acoge la exposición gratuita 'Ciao Italia!' sobre la inmigración italiana",
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Arrogante Madrid: italiano para cenas de empresa con espectáculo",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iU0lsZ0xZbkFodnN4VTZJNFJ0dTNMRHFCSUJWRF9CaTNnWkFCM1VBdkU0Rmpwb25QTjA4YUZSTEhQZkhSMm1ITVBPQ2J0MjllWlNKWGJOYVFuc3ZNemxlNVhmcnpMMU1UTUk0OVNCSHB4bldOV09tLTVUcHIxQQ?oc=5",
-      "medio": "Guía del Ocio",
-      "fecha": "2026-12-26T05:41+00:00",
+      "titulo": "Alfio Franciosa, la voz del alma: tango, música italiana y un homenaje a las raíces inmigrantes",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTRxYzhfbVIyMFJSdC15VUhLMEVwTU1xUl81Qmg0RkdSNk42eUVMZGQtem1lR3BicDVoUnppYTZQTTBhWk5DZDdXbjg0X3ozSzlqVVRzMUVHMk5CdFdKTjVNRXJQUE5WdW5vUmFvUWx3cHdRZy1ZWWJpdWdaZ1lJZFBNaDJ6YkczWmlLaDJKODNiQ1ZURE9pbDU5aGNyZW4xM21lQ3pONUdwWGwzT3F1ZktiSkRmQXFvQkw2eWNXcmhsZw?oc=5",
+      "medio": "Radio Buenos Aires AM 1350",
+      "fecha": "2026-12-24T08:00+00:00",
       "tema": "Cultura"
     },
     {
