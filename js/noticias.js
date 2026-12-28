@@ -1,26 +1,26 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-28T02:11+00:00",
+  "actualizado": "2026-12-28T20:50+00:00",
   "items": [
     {
-      "titulo": "Pippo, El Preferido de Palermo y La Cabrera: la guía 2026 de los bodegones porteños, con precios y platos",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWZiOFUzXzdfZHNBWUJhamtOUXFobWhxNTNFNkpMSGZvbFk4UWoyLXVHSFdjdVR6Q2FaXzFGbFlhdjBmd0ljVkIxelpleWxfdEFJeG1TRnBpTlNjX2VKUk9FRGR1R3pySWlMTkFFMkpsTXUwQTAzbFRqRkEwRTkzTXUyVFIxQQ?oc=5",
-      "medio": "Pipol.News",
-      "fecha": "2026-12-25T03:17+00:00",
+      "titulo": "La desconocida huella de los inmigrantes italianos en el Norte Grande de Chile",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNW9rRWhUb3ZGZTJyeExEVFd1TVVWdDZhZGRtZHJEVHpTMURIc1JGanZWbDR1MkpPV0JtN21pRTZMT20zX1BxR0JHak1JQjRBVUFJb2ZTZTRTWE9ZcHFNWVBVXzdwbHB2ZTdwdXlpVE9VVHlTSWRqbXh0YjROcGJLd2FmejJGa3ZrUFVodElveFR0bm1VVzVOZmtpNDNrMU8zQ2dmV3EwS2RqVi1URzhZckRodXllaFVmblNlRlZhZmIwZmpuRXdLM1NBZ1pPWExyWUhR?oc=5",
+      "medio": "Cooperativa Ciencia",
+      "fecha": "2026-12-28T16:18+00:00",
       "tema": "Comunidad"
     },
     {
       "titulo": "Exministra del Midis ocupará cargo en consulado de Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDhLbkNWRnpzNDlRaGZxS1VzY01Zd3VaSkQ4U3hXaWJ6dW9wdHp4S2FESlhBUC0zbDdfTWN5WHRVN0ItQy1NOGRIbE9ZVmVaZHZNQ2hJZmI0MXozNTg2QkVZX3dWTkVkLUFFOTk2Z1VTbTJDTEhmSnZHMWpaWFY4RGFBOUNFd3dxYWx5Z1pGNXFucHhJSlBhb3J3?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbTFxdEJMemduT1ZFN1g2RVdyREh0bGk1Ni11d2J3Z2lSR0ZxQWI4VllpOTk2OEpYVndyU28wbF9UZ25mSGVzb1lWd3ZGeG9Gc2FDZ19OSGdaQ05DdEpuNXM4WWJmdkdFa0tBTWJLNktPMkwzVGVWYnl2cTJJZE1xb0gzNnduTFFOdUtJZVJwRjdPWEgxYWFWSGpvc2F2Y1U?oc=5",
       "medio": "DIARIO VIRAL",
-      "fecha": "2026-12-27T18:09+00:00",
+      "fecha": "2026-12-27T20:47+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "Alfio Franciosa, la voz del alma: tango, música italiana y un homenaje a las raíces inmigrantes",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTRxYzhfbVIyMFJSdC15VUhLMEVwTU1xUl81Qmg0RkdSNk42eUVMZGQtem1lR3BicDVoUnppYTZQTTBhWk5DZDdXbjg0X3ozSzlqVVRzMUVHMk5CdFdKTjVNRXJQUE5WdW5vUmFvUWx3cHdRZy1ZWWJpdWdaZ1lJZFBNaDJ6YkczWmlLaDJKODNiQ1ZURE9pbDU5aGNyZW4xM21lQ3pONUdwWGwzT3F1ZktiSkRmQXFvQkw2eWNXcmhsZw?oc=5",
-      "medio": "Radio Buenos Aires AM 1350",
-      "fecha": "2026-12-27T10:19+00:00",
+      "titulo": "Un hombre y tres niños hospitalizados tras inhalar monóxido de carbono en Jumilla (Murcia)",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRGs1MWdXSW1LSmhpREY5WkQ5LVhaOHdWUzZNT0JfeUNrZ29PbTltQ20wMm92Mzc2a3lQWXQ2bDVLVWpsa0R0eDVRODMxVVlpMC04Q29vQmZtMVlHTU5BYzh3bndMNnJ0aGtxVGVHZFhKWmJIOFY0b0R5TDBoUl8wSTdNSnNFM19OZ2tfN0pXdmc5R2doWnRjNGZCaFVtazZud1dQYk5fdzNtOWJsV3EzX2NrQmZaNUNfeXI1U0RGdk9oWEtwMjB6SzZvbHJ1YXNWRldtUzA2RdIB8gFBVV95cUxQTkRRZENfUXJKSFZxZE1TRy1CUnhFX2dNYjFjTVp0VVNTdjZ5UEY5djc5dUpSeWt1WTh2ODg5cTQ0N2NhblU1WXBPUXh0YWpFaThkbHZGU1EzaWNla01JOGdSNzNzRF9lQlg1bjNRVWtmaE5FcWZXZ0h4MWtZOTcxQVJudlhDTDZtQ3BNYVUtTEZPd0NubWNRQ043cXYtZVktY1VJMmtCSzg0MXJJWnFuTmNkTk04V1hOaFRwTVByTEJlT3AzVnUtMGZwOFlIOFZja19NQkdtdmhxUnRJVFFsVlpTSW1kXzk2YUZNc1pQUDc4dw?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-28T18:48+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "De 14 inmigrantes italianos a una fábrica con 16.000 modelos: la increíble historia de la ciudad de Santa Fe que se convirtió en la Capital Nacional del Cristal Artesanal",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZlFoekFHZnlaU29zanQxbFhOc0g3bGxEWW5WdUU3ZTFXRWJrOTIydkVUSm9tdkFoX19YVmYzRE51NHNZQVpTS2JIbVRLSjVMT09Hc1J2U2FodlQxbjE2ZWFpVzhjNFFFaTZwZTBENFcwZlJtUjVSYnBPVEd1RVY5M2dvOTF2LW9kTHo2anZINlB5Y2VfSmhJaEUtTEFkUksxci1Ed08xVzd5MkJSVm5BZzZxSWFwdzh4SDFCQVFZdVJkSjloUWtqdXFvMEQ2SWtfWFkzVEd3TkVwaTRLaGtDazhpdy05OUd2eDQxM2kyZ3BwTEJKQkRxdjRuU1I5dlFqdzlEamNPUWQ4LWlGcXl3WUIzaHozM1ZoenhhWkI1R09NdnlJSmU3T3RqYkdrRHhKZ2VxcktYZXg?oc=5",
-      "medio": "Canal26",
-      "fecha": "2026-12-25T00:08+00:00",
+      "titulo": "Pippo, El Preferido de Palermo y La Cabrera: la guía 2026 de los bodegones porteños, con precios y platos",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWZiOFUzXzdfZHNBWUJhamtOUXFobWhxNTNFNkpMSGZvbFk4UWoyLXVHSFdjdVR6Q2FaXzFGbFlhdjBmd0ljVkIxelpleWxfdEFJeG1TRnBpTlNjX2VKUk9FRGR1R3pySWlMTkFFMkpsTXUwQTAzbFRqRkEwRTkzTXUyVFIxQQ?oc=5",
+      "medio": "Pipol.News",
+      "fecha": "2026-12-25T03:17+00:00",
       "tema": "Comunidad"
     }
   ]
