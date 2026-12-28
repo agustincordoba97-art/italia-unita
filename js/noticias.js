@@ -1,19 +1,19 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-27T16:58+00:00",
+  "actualizado": "2026-12-28T02:11+00:00",
   "items": [
     {
-      "titulo": "Niza acoge la exposición gratuita 'Ciao Italia!' sobre la inmigración italiana",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOURmZjNReFhwcy11Q2NoQ2h1SXpKcElIckQtYW9lXzRXbkRZSUtOTzlzSTk1Zm9MZ0dxbEhubUlNRnRiemlGMnBLM0hJTGYxeWVyeG5Fd1BqZXdqMmxNQVNyOTBwUDNIMDhVTXZpT05sYkVBOGtJY05ubVRlYjR6WG1xSG9kUExDYjVzZlpNdWhCVkIwaGJ3aG55dzdOcFpmNkFlNjNEUUVoWk40cEE?oc=5",
-      "medio": "Foro3D",
-      "fecha": "2026-12-26T08:14+00:00",
+      "titulo": "Pippo, El Preferido de Palermo y La Cabrera: la guía 2026 de los bodegones porteños, con precios y platos",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWZiOFUzXzdfZHNBWUJhamtOUXFobWhxNTNFNkpMSGZvbFk4UWoyLXVHSFdjdVR6Q2FaXzFGbFlhdjBmd0ljVkIxelpleWxfdEFJeG1TRnBpTlNjX2VKUk9FRGR1R3pySWlMTkFFMkpsTXUwQTAzbFRqRkEwRTkzTXUyVFIxQQ?oc=5",
+      "medio": "Pipol.News",
+      "fecha": "2026-12-25T03:17+00:00",
       "tema": "Comunidad"
     },
     {
-      "titulo": "Ciudadanía italiana: la suspensión de un abogado dispuesta por la OAB tiene efecto en todo Brasil",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2dETk9jZGFsMEoyT2RidW9LUFVRREdJdUpvQ3kzUnJZbWd0bUF1MzQwWUNRYlZjMFlWOEh3UmVOaEI0TkRISW80QXdsZGtHZFViY2VrRDIydU04TUNRNHZveGFlQlRxY2xQWWFtcHNDcTJQWWhka3NFTHhJNFphbEI2VDNOVnJ5?oc=5",
-      "medio": "Insieme",
-      "fecha": "2026-12-18T16:03+00:00",
+      "titulo": "Exministra del Midis ocupará cargo en consulado de Italia",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDhLbkNWRnpzNDlRaGZxS1VzY01Zd3VaSkQ4U3hXaWJ6dW9wdHp4S2FESlhBUC0zbDdfTWN5WHRVN0ItQy1NOGRIbE9ZVmVaZHZNQ2hJZmI0MXozNTg2QkVZX3dWTkVkLUFFOTk2Z1VTbTJDTEhmSnZHMWpaWFY4RGFBOUNFd3dxYWx5Z1pGNXFucHhJSlBhb3J3?oc=5",
+      "medio": "DIARIO VIRAL",
+      "fecha": "2026-12-27T18:09+00:00",
       "tema": "Consulado"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Pippo, El Preferido de Palermo y La Cabrera: la guía 2026 de los bodegones porteños, con precios y platos",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWZiOFUzXzdfZHNBWUJhamtOUXFobWhxNTNFNkpMSGZvbFk4UWoyLXVHSFdjdVR6Q2FaXzFGbFlhdjBmd0ljVkIxelpleWxfdEFJeG1TRnBpTlNjX2VKUk9FRGR1R3pySWlMTkFFMkpsTXUwQTAzbFRqRkEwRTkzTXUyVFIxQQ?oc=5",
-      "medio": "Pipol.News",
-      "fecha": "2026-12-25T03:17+00:00",
+      "titulo": "De 14 inmigrantes italianos a una fábrica con 16.000 modelos: la increíble historia de la ciudad de Santa Fe que se convirtió en la Capital Nacional del Cristal Artesanal",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZlFoekFHZnlaU29zanQxbFhOc0g3bGxEWW5WdUU3ZTFXRWJrOTIydkVUSm9tdkFoX19YVmYzRE51NHNZQVpTS2JIbVRLSjVMT09Hc1J2U2FodlQxbjE2ZWFpVzhjNFFFaTZwZTBENFcwZlJtUjVSYnBPVEd1RVY5M2dvOTF2LW9kTHo2anZINlB5Y2VfSmhJaEUtTEFkUksxci1Ed08xVzd5MkJSVm5BZzZxSWFwdzh4SDFCQVFZdVJkSjloUWtqdXFvMEQ2SWtfWFkzVEd3TkVwaTRLaGtDazhpdy05OUd2eDQxM2kyZ3BwTEJKQkRxdjRuU1I5dlFqdzlEamNPUWQ4LWlGcXl3WUIzaHozM1ZoenhhWkI1R09NdnlJSmU3T3RqYkdrRHhKZ2VxcktYZXg?oc=5",
+      "medio": "Canal26",
+      "fecha": "2026-12-25T00:08+00:00",
       "tema": "Comunidad"
     }
   ]
