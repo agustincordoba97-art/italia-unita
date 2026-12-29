@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-28T20:50+00:00",
+  "actualizado": "2026-12-29T04:14+00:00",
   "items": [
     {
-      "titulo": "La desconocida huella de los inmigrantes italianos en el Norte Grande de Chile",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNW9rRWhUb3ZGZTJyeExEVFd1TVVWdDZhZGRtZHJEVHpTMURIc1JGanZWbDR1MkpPV0JtN21pRTZMT20zX1BxR0JHak1JQjRBVUFJb2ZTZTRTWE9ZcHFNWVBVXzdwbHB2ZTdwdXlpVE9VVHlTSWRqbXh0YjROcGJLd2FmejJGa3ZrUFVodElveFR0bm1VVzVOZmtpNDNrMU8zQ2dmV3EwS2RqVi1URzhZckRodXllaFVmblNlRlZhZmIwZmpuRXdLM1NBZ1pPWExyWUhR?oc=5",
-      "medio": "Cooperativa Ciencia",
-      "fecha": "2026-12-28T16:18+00:00",
+      "titulo": "La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para compartir",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUUk0cTVRcmV0SmtEWTB3SlAzZU1GaTdMZTE1bVpIa25MNGhkNW13dnBMNlJXMU5idm5KUV94VGlmRlNPVThaV01NdHh0dlhVTlg0LVFDQjdxU2xEVURHY2VKVERsQ01vRU9ZRkFEMTJhTm5Qa0g4TG9sclV5OEhjeW12SGk1cHZZWEk2VGVYRTRwNzVxWncyZks0NFZmVXpackt1Qjd6TlJ6NzhYWGxVakNySU5rSlF5M3huQTVUWk9PRTdCN29uam1IOVM1NWRvcndwRGNxYXlYNnJQd3AtWlBZandFRndSV19udg?oc=5",
+      "medio": "La Nación",
+      "fecha": "2026-12-29T03:15+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Un hombre y tres niños hospitalizados tras inhalar monóxido de carbono en Jumilla (Murcia)",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRGs1MWdXSW1LSmhpREY5WkQ5LVhaOHdWUzZNT0JfeUNrZ29PbTltQ20wMm92Mzc2a3lQWXQ2bDVLVWpsa0R0eDVRODMxVVlpMC04Q29vQmZtMVlHTU5BYzh3bndMNnJ0aGtxVGVHZFhKWmJIOFY0b0R5TDBoUl8wSTdNSnNFM19OZ2tfN0pXdmc5R2doWnRjNGZCaFVtazZud1dQYk5fdzNtOWJsV3EzX2NrQmZaNUNfeXI1U0RGdk9oWEtwMjB6SzZvbHJ1YXNWRldtUzA2RdIB8gFBVV95cUxQTkRRZENfUXJKSFZxZE1TRy1CUnhFX2dNYjFjTVp0VVNTdjZ5UEY5djc5dUpSeWt1WTh2ODg5cTQ0N2NhblU1WXBPUXh0YWpFaThkbHZGU1EzaWNla01JOGdSNzNzRF9lQlg1bjNRVWtmaE5FcWZXZ0h4MWtZOTcxQVJudlhDTDZtQ3BNYVUtTEZPd0NubWNRQ043cXYtZVktY1VJMmtCSzg0MXJJWnFuTmNkTk04V1hOaFRwTVByTEJlT3AzVnUtMGZwOFlIOFZja19NQkdtdmhxUnRJVFFsVlpTSW1kXzk2YUZNc1pQUDc4dw?oc=5",
+      "titulo": "Corredera y Manu Rodríguez regresan al grupo en la vuelta al trabajo del Sporting",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmZSOGVNWGtRVHRreC12dlNBcVlDVHd3dVV4S2l3eGhsczM5REFGSFBsOXp5N1AwRTRkZ2ZTMHFXeHdscmVOVTZnc0RXdW5YbEZaamRrcjJpWDVOTFlWZm1XSlJpbzVfcWRvTnl0ZzVCc2RfTjNublVPejBaN2tBRjlNbF9ZMy1SOEd1XzMyeGhJZjUxc2Y1aDUyTTJyRFh3VUlPRXRwM3R4dWFwRldvY094djRzUHFURDkyLXhpZjQ4WVNSeE53UVpKTnpfZ9IB6AFBVV95cUxNS3VFYXNuN25GMjJucjRocGFFZkpUYUtFZU9xaWI0c0pJc2JEc0FaZk5NRDNkT1hHQllFZ2lIU0JWZVdyQXVIV2NrOWkxZmRoUXFEMUtJLXM5V0toeFRlRVU1SEJfRE5VRnZVbmp2ZmNMTHFIQ2d4Skh5RlMzNWtlZWZ5aTVuM0VrSHBtZXd2dHJlWUlBeF9nRkVPcHJkQ1J0aXlIbGNhTmhVNWhUMW9TREpqU1F3QjNVempMVWF0alBEcHdCNmtUUVpjV2VYNy1kT0RWdWxWSmhHS09mdzJxbUlacl9jZkl0?oc=5",
       "medio": "Infobae",
-      "fecha": "2026-12-28T18:48+00:00",
+      "fecha": "2026-12-28T19:30+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Pippo, El Preferido de Palermo y La Cabrera: la guía 2026 de los bodegones porteños, con precios y platos",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWZiOFUzXzdfZHNBWUJhamtOUXFobWhxNTNFNkpMSGZvbFk4UWoyLXVHSFdjdVR6Q2FaXzFGbFlhdjBmd0ljVkIxelpleWxfdEFJeG1TRnBpTlNjX2VKUk9FRGR1R3pySWlMTkFFMkpsTXUwQTAzbFRqRkEwRTkzTXUyVFIxQQ?oc=5",
-      "medio": "Pipol.News",
-      "fecha": "2026-12-25T03:17+00:00",
+      "titulo": "La desconocida huella de los inmigrantes italianos en el Norte Grande de Chile",
+      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNW9rRWhUb3ZGZTJyeExEVFd1TVVWdDZhZGRtZHJEVHpTMURIc1JGanZWbDR1MkpPV0JtN21pRTZMT20zX1BxR0JHak1JQjRBVUFJb2ZTZTRTWE9ZcHFNWVBVXzdwbHB2ZTdwdXlpVE9VVHlTSWRqbXh0YjROcGJLd2FmejJGa3ZrUFVodElveFR0bm1VVzVOZmtpNDNrMU8zQ2dmV3EwS2RqVi1URzhZckRodXllaFVmblNlRlZhZmIwZmpuRXdLM1NBZ1pPWExyWUhR?oc=5",
+      "medio": "Cooperativa Ciencia",
+      "fecha": "2026-12-28T16:18+00:00",
       "tema": "Comunidad"
     }
   ]
