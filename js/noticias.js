@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-29T04:14+00:00",
+  "actualizado": "2026-12-29T18:05+00:00",
   "items": [
     {
-      "titulo": "La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para compartir",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUUk0cTVRcmV0SmtEWTB3SlAzZU1GaTdMZTE1bVpIa25MNGhkNW13dnBMNlJXMU5idm5KUV94VGlmRlNPVThaV01NdHh0dlhVTlg0LVFDQjdxU2xEVURHY2VKVERsQ01vRU9ZRkFEMTJhTm5Qa0g4TG9sclV5OEhjeW12SGk1cHZZWEk2VGVYRTRwNzVxWncyZks0NFZmVXpackt1Qjd6TlJ6NzhYWGxVakNySU5rSlF5M3huQTVUWk9PRTdCN29uam1IOVM1NWRvcndwRGNxYXlYNnJQd3AtWlBZandFRndSV19udg?oc=5",
-      "medio": "La Nación",
-      "fecha": "2026-12-29T03:15+00:00",
+      "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakRRNVJ5S2k4M2h5V0lZdzZzTVdlWHRkU0N2Z2NYZXd3RTlubG96ZkZGOHViU3ZHcEM5NTB6SU14ZXRhWThPRWNqZDJQZERhTDBSM05EZXhSZW1hU1VDcVN1MUdTMFYtbGh3bUtDUnlRTmtZMHhFZHc2YXh0b3FiYTRBak54S2Nsck1OQ0g2YXV5WXdYTmc?oc=5",
+      "medio": "Insieme",
+      "fecha": "2026-12-29T15:01+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "Corredera y Manu Rodríguez regresan al grupo en la vuelta al trabajo del Sporting",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmZSOGVNWGtRVHRreC12dlNBcVlDVHd3dVV4S2l3eGhsczM5REFGSFBsOXp5N1AwRTRkZ2ZTMHFXeHdscmVOVTZnc0RXdW5YbEZaamRrcjJpWDVOTFlWZm1XSlJpbzVfcWRvTnl0ZzVCc2RfTjNublVPejBaN2tBRjlNbF9ZMy1SOEd1XzMyeGhJZjUxc2Y1aDUyTTJyRFh3VUlPRXRwM3R4dWFwRldvY094djRzUHFURDkyLXhpZjQ4WVNSeE53UVpKTnpfZ9IB6AFBVV95cUxNS3VFYXNuN25GMjJucjRocGFFZkpUYUtFZU9xaWI0c0pJc2JEc0FaZk5NRDNkT1hHQllFZ2lIU0JWZVdyQXVIV2NrOWkxZmRoUXFEMUtJLXM5V0toeFRlRVU1SEJfRE5VRnZVbmp2ZmNMTHFIQ2d4Skh5RlMzNWtlZWZ5aTVuM0VrSHBtZXd2dHJlWUlBeF9nRkVPcHJkQ1J0aXlIbGNhTmhVNWhUMW9TREpqU1F3QjNVempMVWF0alBEcHdCNmtUUVpjV2VYNy1kT0RWdWxWSmhHS09mdzJxbUlacl9jZkl0?oc=5",
+      "titulo": "Colau advierte al Rey que Vox es una \"amenaza real\" para la democracia y el monarca confía en el sistema institucional",
+      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdjBBX0lZUTZxTGJFRXFwdTd4eDVMamZSZFAyZmxUa3dha3RTMUJ5RVc1NklpQ3JpcjZrcV9yNDJEZ0swcE9IX25zS3Izc0lpOFFCMVRualJQV2FxZFFfLWNyYUhWSnZwQk96NFRnRzZBcUhfRE56UzFNOEEwY2RtYzgwRFZBd3JNNVBGazdObUNnSkNtVnRKZWtXTURvUUIyTFRMc2lZOUZKaGpRQm5VNkdrVERseTZZcm1hSE5mVEdrbVhnS1ZSQmpzZFBQM3c2RnpCQXd1T2FYZHJJSlZnSUhZVHRfdXRzM09pUElUNTh4V1dSM2RrYVFYY2rSAZcCQVVfeXFMTUdsSjhWVVk1aTcydG1EN05TcDhGRkI0RWdrWUdWTlZxNFRtUWpISWZNbTdiWGdlQTZOVmQ3enRBZGN4N0UzYWkwOEE4RGhOMV94c0NXcVJRcjVtVklnS0FnTFR4NzVQMGJGdC1SYjRMM1dMTDdjZkJmMmhTNVRRMnJOU1BWQnJMUV9KNEN6bUhqSkVrd1Q4YUFUU3VXUVVpYTBKWExQZ2NfM2JrMkRySDFlenlQdmJ2bG93Nlk0WUo5VVlKQjdXc1poRHZMNVoyRk9feDNLMU80QUZ1LU04YTFDay12eVFTbVQ2OEJ3cmdBd0hWQjZIU3h4Vmh6ZWtIVmpWZVBMM0dkVllmVGE4bW9qVVVLXzhr?oc=5",
       "medio": "Infobae",
-      "fecha": "2026-12-28T19:30+00:00",
+      "fecha": "2026-12-28T20:02+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "La desconocida huella de los inmigrantes italianos en el Norte Grande de Chile",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNW9rRWhUb3ZGZTJyeExEVFd1TVVWdDZhZGRtZHJEVHpTMURIc1JGanZWbDR1MkpPV0JtN21pRTZMT20zX1BxR0JHak1JQjRBVUFJb2ZTZTRTWE9ZcHFNWVBVXzdwbHB2ZTdwdXlpVE9VVHlTSWRqbXh0YjROcGJLd2FmejJGa3ZrUFVodElveFR0bm1VVzVOZmtpNDNrMU8zQ2dmV3EwS2RqVi1URzhZckRodXllaFVmblNlRlZhZmIwZmpuRXdLM1NBZ1pPWExyWUhR?oc=5",
-      "medio": "Cooperativa Ciencia",
-      "fecha": "2026-12-28T16:18+00:00",
+      "titulo": "Por qué cada 29 de mes se comen ñoquis: la historia detrás de una tradición",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWh0RmlRTFZGVGJXZVBLb2ZpQ0VFbEJNREdQTTdBMFJIRE1hM25QSnJLTThldVRlQTk5SzhEMmxMXzNDU1JFaWJSOUZ5elkybXRZNW1TdmdvbDNqcDduNnByUlUwYnN1WUNHT2tVYTVCSW9TcVRxWk01QkpqY1VxcV9qcDd4SndhNGxPWEZteDktWHBRLVVOLWNXRElzdkJuTmdIWGFqaEVZeGJQaU5n?oc=5",
+      "medio": "Semanario Actualidad",
+      "fecha": "2026-12-29T14:58+00:00",
       "tema": "Comunidad"
     }
   ]
