@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-29T18:05+00:00",
+  "actualizado": "2026-12-30T02:44+00:00",
   "items": [
     {
       "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
@@ -11,16 +11,16 @@ window.NOTICIAS = {
     },
     {
       "titulo": "Exministra del Midis ocupará cargo en consulado de Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbTFxdEJMemduT1ZFN1g2RVdyREh0bGk1Ni11d2J3Z2lSR0ZxQWI4VllpOTk2OEpYVndyU28wbF9UZ25mSGVzb1lWd3ZGeG9Gc2FDZ19OSGdaQ05DdEpuNXM4WWJmdkdFa0tBTWJLNktPMkwzVGVWYnl2cTJJZE1xb0gzNnduTFFOdUtJZVJwRjdPWEgxYWFWSGpvc2F2Y1U?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDhLbkNWRnpzNDlRaGZxS1VzY01Zd3VaSkQ4U3hXaWJ6dW9wdHp4S2FESlhBUC0zbDdfTWN5WHRVN0ItQy1NOGRIbE9ZVmVaZHZNQ2hJZmI0MXozNTg2QkVZX3dWTkVkLUFFOTk2Z1VTbTJDTEhmSnZHMWpaWFY4RGFBOUNFd3dxYWx5Z1pGNXFucHhJSlBhb3J3?oc=5",
       "medio": "DIARIO VIRAL",
-      "fecha": "2026-12-27T20:47+00:00",
+      "fecha": "2026-12-27T18:09+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "Colau advierte al Rey que Vox es una \"amenaza real\" para la democracia y el monarca confía en el sistema institucional",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdjBBX0lZUTZxTGJFRXFwdTd4eDVMamZSZFAyZmxUa3dha3RTMUJ5RVc1NklpQ3JpcjZrcV9yNDJEZ0swcE9IX25zS3Izc0lpOFFCMVRualJQV2FxZFFfLWNyYUhWSnZwQk96NFRnRzZBcUhfRE56UzFNOEEwY2RtYzgwRFZBd3JNNVBGazdObUNnSkNtVnRKZWtXTURvUUIyTFRMc2lZOUZKaGpRQm5VNkdrVERseTZZcm1hSE5mVEdrbVhnS1ZSQmpzZFBQM3c2RnpCQXd1T2FYZHJJSlZnSUhZVHRfdXRzM09pUElUNTh4V1dSM2RrYVFYY2rSAZcCQVVfeXFMTUdsSjhWVVk1aTcydG1EN05TcDhGRkI0RWdrWUdWTlZxNFRtUWpISWZNbTdiWGdlQTZOVmQ3enRBZGN4N0UzYWkwOEE4RGhOMV94c0NXcVJRcjVtVklnS0FnTFR4NzVQMGJGdC1SYjRMM1dMTDdjZkJmMmhTNVRRMnJOU1BWQnJMUV9KNEN6bUhqSkVrd1Q4YUFUU3VXUVVpYTBKWExQZ2NfM2JrMkRySDFlenlQdmJ2bG93Nlk0WUo5VVlKQjdXc1poRHZMNVoyRk9feDNLMU80QUZ1LU04YTFDay12eVFTbVQ2OEJ3cmdBd0hWQjZIU3h4Vmh6ZWtIVmpWZVBMM0dkVllmVGE4bW9qVVVLXzhr?oc=5",
+      "titulo": "Feijóo traslada a la presidenta del Congreso su voluntad de someterse a la investidura la semana del 11 de enero",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdHA1aklpZHNqaXhteDFQOHpPWDM2ZzBrbDIwOUs2aWhCNVI0RXRTdXphYVJOSS1NZVotM3BWZGIxOTBueEhfcUtwNGxoSFdLME5YbWJrYVdkdDJUVVhZRUIyVGFHcmNieEI2TWRLeGI1NTAxMWwwY3NpMjZTTkV4X1JycXhNS2JERFp1cG1tSWVHQTFjZ2kwWWlFTEN3NWs4MkpTeW40S3h2SUg5Slh1cmplX3RCOHNseXBiWHpNMlNOTERxUkVaS3VYamRFZURoNkFJOTNZT1dCd0MybkNoWGxqWWdmRFB1Q05aNlJSOFBYSTcyRFFJ0gGSAkFVX3lxTFB5NmZzWFBEREtzamVTV0VnckRWdmtUUFAyUGlmdWdJZTlYVHA5Mkp2MjlkYjhXV2ViUDZCQS1JLWR0aGtXc2J6eEdoLWxZZ0pvMmN3QVdtQ1g2NjRxdnNyQ09USDNhaHROR3lBS0ZLM19BbHpRQURKcGJ5djVxNFQzd1VnQWhKMnplX0Y2bWdYZFdoZXkwOTdSUmFHWXgtRkQ0N2dSUlhOd25GQWhXQ2FuUW0tWENaNnJ3Q0Z1SXh4dlhrSThFd21uSlhiZ2pSb2FocGFxNWtqN2Y1NkJYRFU0WVFrNGJvWHJGT1VCQXNQd0tzVDJRd09NdHh5MXpGZ1N1bW9yc2RfN2IxOWI5RmhJOXc?oc=5",
       "medio": "Infobae",
-      "fecha": "2026-12-28T20:02+00:00",
+      "fecha": "2026-12-29T14:46+00:00",
       "tema": "Cultura"
     },
     {
