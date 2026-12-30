@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-30T02:44+00:00",
+  "actualizado": "2026-12-30T17:41+00:00",
   "items": [
     {
       "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
@@ -10,17 +10,17 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Exministra del Midis ocupará cargo en consulado de Italia",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDhLbkNWRnpzNDlRaGZxS1VzY01Zd3VaSkQ4U3hXaWJ6dW9wdHp4S2FESlhBUC0zbDdfTWN5WHRVN0ItQy1NOGRIbE9ZVmVaZHZNQ2hJZmI0MXozNTg2QkVZX3dWTkVkLUFFOTk2Z1VTbTJDTEhmSnZHMWpaWFY4RGFBOUNFd3dxYWx5Z1pGNXFucHhJSlBhb3J3?oc=5",
-      "medio": "DIARIO VIRAL",
-      "fecha": "2026-12-27T18:09+00:00",
+      "titulo": "Represor argentino será juzgado en Italia por crímenes de lesa humanidad",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE8zWVVzVGt0ZlFKUWI2ZnRLaVlhNFlvbXhtVGx5enlYdG9tbzFpTmJoTGZ4ZklWTUpvREdsa0dobjk4Rm9Qek1hZ3c0dlV2QnU1TVg1bXVQVk9MNDIzQVpWa2JVX3hsRThWZHZ1V2pnTzhPa3hkenZTRjFjcjdNRXFRSlVVa1Z1LW5tblFZa2FPS1h6RzE3blhXcUpUbUNSWVBOQk1naTNkTkdRYm1BVGlfd1ljYUZIN25zQkdTdExVSjlE?oc=5",
+      "medio": "Diario Jornada",
+      "fecha": "2026-12-30T16:18+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "Feijóo traslada a la presidenta del Congreso su voluntad de someterse a la investidura la semana del 11 de enero",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdHA1aklpZHNqaXhteDFQOHpPWDM2ZzBrbDIwOUs2aWhCNVI0RXRTdXphYVJOSS1NZVotM3BWZGIxOTBueEhfcUtwNGxoSFdLME5YbWJrYVdkdDJUVVhZRUIyVGFHcmNieEI2TWRLeGI1NTAxMWwwY3NpMjZTTkV4X1JycXhNS2JERFp1cG1tSWVHQTFjZ2kwWWlFTEN3NWs4MkpTeW40S3h2SUg5Slh1cmplX3RCOHNseXBiWHpNMlNOTERxUkVaS3VYamRFZURoNkFJOTNZT1dCd0MybkNoWGxqWWdmRFB1Q05aNlJSOFBYSTcyRFFJ0gGSAkFVX3lxTFB5NmZzWFBEREtzamVTV0VnckRWdmtUUFAyUGlmdWdJZTlYVHA5Mkp2MjlkYjhXV2ViUDZCQS1JLWR0aGtXc2J6eEdoLWxZZ0pvMmN3QVdtQ1g2NjRxdnNyQ09USDNhaHROR3lBS0ZLM19BbHpRQURKcGJ5djVxNFQzd1VnQWhKMnplX0Y2bWdYZFdoZXkwOTdSUmFHWXgtRkQ0N2dSUlhOd25GQWhXQ2FuUW0tWENaNnJ3Q0Z1SXh4dlhrSThFd21uSlhiZ2pSb2FocGFxNWtqN2Y1NkJYRFU0WVFrNGJvWHJGT1VCQXNQd0tzVDJRd09NdHh5MXpGZ1N1bW9yc2RfN2IxOWI5RmhJOXc?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-29T14:46+00:00",
+      "titulo": "Lacco Ameno dedica dos conciertos a la música italiana en su calendario navideño",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0d1STVKbENIUFNZRllLdm9vYWs1ZXgtV2JHT2ZrNUdzV0gxQTVmTmZ0Vld6M18td1JJMnJMOFpwbkFZaXBVVmNlUHZneUI1SzBvYzJCVW54ZV8tR0RuRTNtUzVKd3c0VHVRTGtld2hoOEpCOS1JTUNmcF9PeVZRLW9GdW1KdTA4d3dFbGdCZ1lROHFXcVM5QkZTdGdfY3lpYncxRmV2ckg3UzVzSFM3YkE0dEtoR2dDVjZV?oc=5",
+      "medio": "Foro3D",
+      "fecha": "2026-12-30T10:00+00:00",
       "tema": "Cultura"
     },
     {
@@ -31,10 +31,10 @@ window.NOTICIAS = {
       "tema": "Patrimonio"
     },
     {
-      "titulo": "Italia vs Argentina | Fase de grupos | Copa Mundial de la FIFA México 1986™ | Partido completo",
-      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tY3dSQllKa2pQendiVUE1b09NcUJEeVVzNWMtNjF4QTFOc0RXbFphZ3dUd1ZGQ21Jd25qVFhSWVMxekxBOTNpTmh5NnE1cC1leUlNeDZUUnp4NnhJd0dmSFlxN05DRU5XVjA0Y1QzTDJxWVBuUlE?oc=5",
-      "medio": "FIFA",
-      "fecha": "2026-12-26T13:49+00:00",
+      "titulo": "Embajada de Italia y Museo de Historia Natural realizarán conferencia sobre sismos",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXlIbF9mZEY2Q21RV0EwcDNFV2tvUmdQVlUxTURsaTRSb2ZWZXllTHpBaDEyeTg2WFVOaENMbVBjNEFTQTRuMV83bUkxTjdURHpkOU9oMkF3RUZlOE5CcC1Vc1BfT2t4b29WVGRZa3V2WUxPWnVQWFc4N2VsR1c4dklMdjRDN0hnU3VOclRqWmp6bEE0T3MxVkJsQnZWNWhw0gGoAUFVX3lxTFBGb3d0YlpGTDlVbWFoZ3gxdWJFLWdZZmdWYlV0eWp4Y094TnV5VUYwRFJfekF4c042RVZKUnp5bndMQXZwMGRTMEIyRjA1Ql9BRnh0UTZWYy1zUUVHNXZKVTZjcUZIdUJydjZtWUpkRkd1REk2Vm42TVFNRFFUQlpNcnpkR1NkNEtvNHctM1VfVm9Yd3hfM2dFNkFNSkRJUnFJTks0VndLZA?oc=5",
+      "medio": "CDN",
+      "fecha": "2026-12-30T11:12+00:00",
       "tema": "Italia y Argentina"
     },
     {
