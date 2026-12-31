@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-30T17:41+00:00",
+  "actualizado": "2026-12-31T02:47+00:00",
   "items": [
     {
       "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
@@ -10,17 +10,17 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Represor argentino será juzgado en Italia por crímenes de lesa humanidad",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSE8zWVVzVGt0ZlFKUWI2ZnRLaVlhNFlvbXhtVGx5enlYdG9tbzFpTmJoTGZ4ZklWTUpvREdsa0dobjk4Rm9Qek1hZ3c0dlV2QnU1TVg1bXVQVk9MNDIzQVpWa2JVX3hsRThWZHZ1V2pnTzhPa3hkenZTRjFjcjdNRXFRSlVVa1Z1LW5tblFZa2FPS1h6RzE3blhXcUpUbUNSWVBOQk1naTNkTkdRYm1BVGlfd1ljYUZIN25zQkdTdExVSjlE?oc=5",
-      "medio": "Diario Jornada",
-      "fecha": "2026-12-30T16:18+00:00",
+      "titulo": "Italia juzgará a un exmilitar argentino acusado de crímenes de lesa humanidad durante la última dictadura",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbEFNUU9JTk5oTkJkYVhFZmI0RWc0Mk5vaFBEdEJ3YWZXZXhESndvV1BldGVyYmdjY1kxbDlpSHk5dGtuekI0VDhqbVRVaU1jdFJ3MjVqcDdUdUs4TUR1ei1QVFpJS0ZtdFp2c3lPUWRXT0pOeFU4eGwzN01MQkgyVVJvTmFzUXlzTUEweGNJbHp3LWQxbXdMUVdUdWJrbmpwT3FfOUJWZG91ME1fRmVfRFhDZFNRd0NQeGhEM04tZkFhZjRpWVZHUTJhTjVfd9IBzgFBVV95cUxQbEFNUU9JTk5oTkJkYVhFZmI0RWc0Mk5vaFBEdEJ3YWZXZXhESndvV1BldGVyYmdjY1kxbDlpSHk5dGtuekI0VDhqbVRVaU1jdFJ3MjVqcDdUdUs4TUR1ei1QVFpJS0ZtdFp2c3lPUWRXT0pOeFU4eGwzN01MQkgyVVJvTmFzUXlzTUEweGNJbHp3LWQxbXdMUVdUdWJrbmpwT3FfOUJWZG91ME1fRmVfRFhDZFNRd0NQeGhEM04tZkFhZjRpWVZHUTJhTjVfdw?oc=5",
+      "medio": "Minutouno",
+      "fecha": "2026-12-30T19:56+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "Lacco Ameno dedica dos conciertos a la música italiana en su calendario navideño",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0d1STVKbENIUFNZRllLdm9vYWs1ZXgtV2JHT2ZrNUdzV0gxQTVmTmZ0Vld6M18td1JJMnJMOFpwbkFZaXBVVmNlUHZneUI1SzBvYzJCVW54ZV8tR0RuRTNtUzVKd3c0VHVRTGtld2hoOEpCOS1JTUNmcF9PeVZRLW9GdW1KdTA4d3dFbGdCZ1lROHFXcVM5QkZTdGdfY3lpYncxRmV2ckg3UzVzSFM3YkE0dEtoR2dDVjZV?oc=5",
-      "medio": "Foro3D",
-      "fecha": "2026-12-30T10:00+00:00",
+      "titulo": "La taquilla italiana alcanza su mejor resultado en diez años",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDY4UlJXNWFKbXlwVzl5SU8tdTNMdzYtTTFwejVWVWZEYXFfWXBIN0ZnWWJSZ083d3A1WGpLVzJYanhRR0JScjhac1RKOG1PNVoyUWdTN2xhNFY5Qk55U2c5alFBTzFwc015MW8wSF9uLU5NbVVZanlBa1N6MlBfel95clNZeDhzeGtfSXZWbThLY3Q0NkhUSVUyVlo5d1FBamk4bDMtcnh3amMzSHhuZ01CbkszdlZ0bmg5UERaRHJxc2c?oc=5",
+      "medio": "KarloBag.eu",
+      "fecha": "2026-12-30T20:08+00:00",
       "tema": "Cultura"
     },
     {
