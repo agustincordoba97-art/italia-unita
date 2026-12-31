@@ -1,6 +1,6 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2026-12-31T02:47+00:00",
+  "actualizado": "2026-12-31T17:55+00:00",
   "items": [
     {
       "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
@@ -10,17 +10,17 @@ window.NOTICIAS = {
       "tema": "Comunidad"
     },
     {
-      "titulo": "Italia juzgará a un exmilitar argentino acusado de crímenes de lesa humanidad durante la última dictadura",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbEFNUU9JTk5oTkJkYVhFZmI0RWc0Mk5vaFBEdEJ3YWZXZXhESndvV1BldGVyYmdjY1kxbDlpSHk5dGtuekI0VDhqbVRVaU1jdFJ3MjVqcDdUdUs4TUR1ei1QVFpJS0ZtdFp2c3lPUWRXT0pOeFU4eGwzN01MQkgyVVJvTmFzUXlzTUEweGNJbHp3LWQxbXdMUVdUdWJrbmpwT3FfOUJWZG91ME1fRmVfRFhDZFNRd0NQeGhEM04tZkFhZjRpWVZHUTJhTjVfd9IBzgFBVV95cUxQbEFNUU9JTk5oTkJkYVhFZmI0RWc0Mk5vaFBEdEJ3YWZXZXhESndvV1BldGVyYmdjY1kxbDlpSHk5dGtuekI0VDhqbVRVaU1jdFJ3MjVqcDdUdUs4TUR1ei1QVFpJS0ZtdFp2c3lPUWRXT0pOeFU4eGwzN01MQkgyVVJvTmFzUXlzTUEweGNJbHp3LWQxbXdMUVdUdWJrbmpwT3FfOUJWZG91ME1fRmVfRFhDZFNRd0NQeGhEM04tZkFhZjRpWVZHUTJhTjVfdw?oc=5",
-      "medio": "Minutouno",
-      "fecha": "2026-12-30T19:56+00:00",
+      "titulo": "El consulado italiano en Córdoba registra 133.512 ciudadanos, más que todo Chile",
+      "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92Tlc0X2dsZVRleDVvNkp3MXJ5bmZaeGpQWEYyanlRZjdoWXFnZzRIWUprcjViVDhFU2hQNDRzUHMtQ0dwVFlmc2MyWUtZazJ1TFF2X2ZQb0ZnR3BVRFE?oc=5",
+      "medio": "www.examedia.com.ar",
+      "fecha": "2026-12-31T15:56+00:00",
       "tema": "Consulado"
     },
     {
-      "titulo": "La taquilla italiana alcanza su mejor resultado en diez años",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDY4UlJXNWFKbXlwVzl5SU8tdTNMdzYtTTFwejVWVWZEYXFfWXBIN0ZnWWJSZ083d3A1WGpLVzJYanhRR0JScjhac1RKOG1PNVoyUWdTN2xhNFY5Qk55U2c5alFBTzFwc015MW8wSF9uLU5NbVVZanlBa1N6MlBfel95clNZeDhzeGtfSXZWbThLY3Q0NkhUSVUyVlo5d1FBamk4bDMtcnh3amMzSHhuZ01CbkszdlZ0bmg5UERaRHJxc2c?oc=5",
-      "medio": "KarloBag.eu",
-      "fecha": "2026-12-30T20:08+00:00",
+      "titulo": "Alfio Franciosa, la voz del alma: tango, música italiana y un homenaje a las raíces inmigrantes",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTRxYzhfbVIyMFJSdC15VUhLMEVwTU1xUl81Qmg0RkdSNk42eUVMZGQtem1lR3BicDVoUnppYTZQTTBhWk5DZDdXbjg0X3ozSzlqVVRzMUVHMk5CdFdKTjVNRXJQUE5WdW5vUmFvUWx3cHdRZy1ZWWJpdWdaZ1lJZFBNaDJ6YkczWmlLaDJKODNiQ1ZURE9pbDU5aGNyZW4xM21lQ3pONUdwWGwzT3F1ZktiSkRmQXFvQkw2eWNXcmhsZw?oc=5",
+      "medio": "Radio Buenos Aires AM 1350",
+      "fecha": "2026-12-31T08:56+00:00",
       "tema": "Cultura"
     },
     {
