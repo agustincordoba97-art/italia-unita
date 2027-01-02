@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2027-01-01T18:16+00:00",
+  "actualizado": "2027-01-02T02:43+00:00",
   "items": [
     {
-      "titulo": "La Cámara Empresaria firmó un convenio con la Sociedad Italiana de Socorros Mutuos",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW0tRFFhamhiY2ZtWHpfTHFBTGlpZ3NtWXVwb1RabHR1RzFHOEVqT2JTdnhjamtMa2VReHpSaGtlT1VlUy1ZRkcwSnNpNWNiWmpGR2o4Qm1WQUNleVNjSkVIWWtscjV3QkFWMTNvamo0QmNURHZYUjRqLXBJQWlTeHE4TUp3R1RTdmtjWHVkWnl3Rmk0R1J5UlcxVkJ1NHJsckw0d2RHRS1ad1Z4c3BQVk9FRXZyUGpDWWw4V2Z0NmFUeU5l?oc=5",
-      "medio": "El diario de Tandil",
-      "fecha": "2027-01-01T04:14+00:00",
+      "titulo": "En 1949, una pareja de inmigrantes italianos abrió una tienda de comestibles con horno de leña en São Paulo; hoy en día, el Jardim de Napoli vende 500 polpettones al día y guarda la receta bajo llave",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORm56WkZzQkxhNjk3djg2NEgzbnZ5U296SUZSSXduQmE1dmVqOXVhQ2FfWGhhTUlVcEo0ZWhZTmFka2pROHJhWUNOdl9Sa0NORERDN0dGTnZoU0EwSThWZDNqb3BBb0YwbHN5RXRSajJIMTNTQzd6aGhWbUVCLTRZYmNDZmFkWVR1REY5Ui1KYU13elRNNk9oUw?oc=5",
+      "medio": "São Paulo Secreto",
+      "fecha": "2027-01-01T21:53+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,10 +17,10 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "La taquilla italiana alcanza su mejor resultado en diez años",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDY4UlJXNWFKbXlwVzl5SU8tdTNMdzYtTTFwejVWVWZEYXFfWXBIN0ZnWWJSZ083d3A1WGpLVzJYanhRR0JScjhac1RKOG1PNVoyUWdTN2xhNFY5Qk55U2c5alFBTzFwc015MW8wSF9uLU5NbVVZanlBa1N6MlBfel95clNZeDhzeGtfSXZWbThLY3Q0NkhUSVUyVlo5d1FBamk4bDMtcnh3amMzSHhuZ01CbkszdlZ0bmg5UERaRHJxc2c?oc=5",
-      "medio": "KarloBag.eu",
-      "fecha": "2026-12-30T20:08+00:00",
+      "titulo": "“La vida es así” de Riccardo Milani- Crítica",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83OTVabkQtV2V5d3ZqRHVuUC1oOWUyaTA1Y1BBaG0tVlJ0MFhSYnF5VjVWRzJXSmZvRUdFQkVoV09QQjQyZ25jdTUwUGUybE1SR0tndDQ0QWxmVERCaDZjRExaM2dOMDQ5N1dsNWtGVkFWWnN2cmZveTh5X1BrQUk?oc=5",
+      "medio": "Cine y Teatro Argentino",
+      "fecha": "2027-01-01T04:31+00:00",
       "tema": "Cultura"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "Julio Posenato reúne 56 años de investigaciones en un libro sobre la arquitectura de la inmigración italiana",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakRRNVJ5S2k4M2h5V0lZdzZzTVdlWHRkU0N2Z2NYZXd3RTlubG96ZkZGOHViU3ZHcEM5NTB6SU14ZXRhWThPRWNqZDJQZERhTDBSM05EZXhSZW1hU1VDcVN1MUdTMFYtbGh3bUtDUnlRTmtZMHhFZHc2YXh0b3FiYTRBak54S2Nsck1OQ0g2YXV5WXdYTmc?oc=5",
-      "medio": "Insieme",
-      "fecha": "2026-12-29T15:01+00:00",
+      "titulo": "La Cámara Empresaria firmó un convenio con la Sociedad Italiana de Socorros Mutuos",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW0tRFFhamhiY2ZtWHpfTHFBTGlpZ3NtWXVwb1RabHR1RzFHOEVqT2JTdnhjamtMa2VReHpSaGtlT1VlUy1ZRkcwSnNpNWNiWmpGR2o4Qm1WQUNleVNjSkVIWWtscjV3QkFWMTNvamo0QmNURHZYUjRqLXBJQWlTeHE4TUp3R1RTdmtjWHVkWnl3Rmk0R1J5UlcxVkJ1NHJsckw0d2RHRS1ad1Z4c3BQVk9FRXZyUGpDWWw4V2Z0NmFUeU5l?oc=5",
+      "medio": "El diario de Tandil",
+      "fecha": "2027-01-01T04:14+00:00",
       "tema": "Comunidad"
     }
   ]
