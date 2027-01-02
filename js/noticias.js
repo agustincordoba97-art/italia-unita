@@ -1,12 +1,12 @@
 /* Archivo generado automáticamente por .github/workflows/noticias.yml (scripts/actualizar_noticias.py). No editar a mano. */
 window.NOTICIAS = {
-  "actualizado": "2027-01-02T02:43+00:00",
+  "actualizado": "2027-01-02T16:56+00:00",
   "items": [
     {
-      "titulo": "En 1949, una pareja de inmigrantes italianos abrió una tienda de comestibles con horno de leña en São Paulo; hoy en día, el Jardim de Napoli vende 500 polpettones al día y guarda la receta bajo llave",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORm56WkZzQkxhNjk3djg2NEgzbnZ5U296SUZSSXduQmE1dmVqOXVhQ2FfWGhhTUlVcEo0ZWhZTmFka2pROHJhWUNOdl9Sa0NORERDN0dGTnZoU0EwSThWZDNqb3BBb0YwbHN5RXRSajJIMTNTQzd6aGhWbUVCLTRZYmNDZmFkWVR1REY5Ui1KYU13elRNNk9oUw?oc=5",
-      "medio": "São Paulo Secreto",
-      "fecha": "2027-01-01T21:53+00:00",
+      "titulo": "De un café a ser sinónimo de básquet en Misiones: Tokio está de aniversario",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1JIa0dweTNxaGNFVVQxRjBZbU5LMjUxcnp5YnRPWUVHaUVoaTJQYmk4dlNValh6aXVKcW9WMFl6NlpLb3NVb0FkMUYwclZiZ3pORHY3NXRyTXdMQmw0ejBXMFpSRzBKWFJpdnVZQldZNXdIX1dTUXJhMXg2MU5SR29iZFpQY1d1SXpubjlZa1ZqSjFYTHF6MTg3ejlkaEJhY1NZT2J4blNldXAzUVdWQ1JqdU84TlJQbElrcm9BR1F2enBYeEgxaks2VDNCUdIB0wFBVV95cUxQSTJRNEFLand0Q2hsMG16WGJCZm50Z1JpbnRfRHFaWGJyOVRUZmt0bDlKQVZwV3NpdG5Ba1REaWdUUUh3aFAtbWVJemRtVnFNYWM2cVFyalpaODduQmd0QmxzeXlsODJ2YWxwMFVtVENQdzY1MjV1cWd6UEpTVEpIX0RtZEllU3hwNzB1dUE2RzlPRmRvS1VPNUJzYzV2TXJHcU5DUTF5T3hjeUszcHlCNkFRNXhDR2RTNlg1a2tHM0NTc2pEYldOdmtQS25uREJaR0Jz?oc=5",
+      "medio": "El Territorio",
+      "fecha": "2027-01-02T15:20+00:00",
       "tema": "Comunidad"
     },
     {
@@ -17,17 +17,17 @@ window.NOTICIAS = {
       "tema": "Consulado"
     },
     {
-      "titulo": "“La vida es así” de Riccardo Milani- Crítica",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83OTVabkQtV2V5d3ZqRHVuUC1oOWUyaTA1Y1BBaG0tVlJ0MFhSYnF5VjVWRzJXSmZvRUdFQkVoV09QQjQyZ25jdTUwUGUybE1SR0tndDQ0QWxmVERCaDZjRExaM2dOMDQ5N1dsNWtGVkFWWnN2cmZveTh5X1BrQUk?oc=5",
-      "medio": "Cine y Teatro Argentino",
-      "fecha": "2027-01-01T04:31+00:00",
+      "titulo": "La élite de la cocina italiana toma el Paral·lel",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFJSTmJ2OGltUkZnQUdWbjFFMGEyV3FjVDNhVzMybmlaQkdzWFcySFZYZGs1UERicVYzM25vdHpZWW5qa2FoUU41NW9JcGZlUWlJRElNajFvWUNRaE00bEt0dEdOcmsxbjl0RU94a2JmLW9LdDBVTVhnTjY4MnM0U2NVN2R4YmpXRlRCTEtjMHlkSVMxWmxOcVVmWUdsanFTTVFiNEJkOW55b0dsWWfSAbsBQVVfeXFMUDJBN3hvUHJ3MWJ2VFRBc0J6RkFtRkg1cDJxOEk5bEtjc2FhdWdYeXA0cFNZVFFGaUd3RWVsUVRPZjJuRXJNVFRDS0RCaVZqTjU1QUFqeThPem9heUFRaFRPa1JxVC0tLVlCLVpSYjhxTEI4RGhzYWtQY21CY1VqYi1pQmdtYVdHVU5DbGkzQXZpc0dQRjdUVkppU3VmdExHd2dndjJRNTN2U1M5YzVMWUlCOE5CZVdxSXNVZw?oc=5",
+      "medio": "Mundo Deportivo",
+      "fecha": "2027-01-02T09:00+00:00",
       "tema": "Cultura"
     },
     {
-      "titulo": "Tocó Teatro cerró su primera edición con un balance positivo y proyecta ampliar la propuesta en 2027",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXo4c0xpTmhGUDFtT2gxRm05NHIzSlFqU0hnbllHazdGWTFjUDhDOVFVZTV1bXNRNFhPS0xGQkZ4NEtka2o0bGpLVUtvZ0JWZGFpT2FTaThnWVRGVERSUS1fRmlQeDFmNXRCc1U2OFdfV3FWQ1YwYzlRa0ZZV256OHhVT25wRV9MRHBOMkpsUlB1d01Tc2FiT0wwRkc3YWl2ZllwNl9zXzBSYTRrVVVQQS01U1NrY09Qcm5pNGx3cmUyazFjTDVQS2QyRVZmQlpLVmxZYm04cTRXM3BOLVdSNl9R0gHyAUFVX3lxTE1iVGxtR3Nac3IxV2F1emtobFdMMGs1X1pTQVhaM0d3c2FwX2ZKc0RlcXBjOU03WktGRnREWkhnaHd6N0YxN0FzaXJTSUMxRVhiZC1zWnUyNFdVaVhyZlZzeXJvWUpvUGVncmhqS1F0VWRRbzdERE9HUExPbWhyNlh1VjEwOWF0OEdNRUZ6VmdSOVVGd08xYVVDSWVNaFR6YnprODVJLW1HU2hJcG5Ta3dQVjRLM1dfMHJXcXZ3QURfb2hOUlZwaGlmZG9BUEF2aWxrT2RGLWdpSm9ObUZjc1ZBMFMwVlNxMDdwUU5XTVhPZm5B?oc=5",
-      "medio": "la diaria",
-      "fecha": "2026-12-24T17:39+00:00",
+      "titulo": "ARROYITO FORTALECE SUS LAZOS CON ITALIA A TRAVÉS DEL ARTE Y LA CULTURA",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWZkTjdJSkRRbnBjN05NR1RNVjB4YXhTSnl6THZuYlJac3NNU2dtRXNPai15RG9WSjhJZ2NMczZXOThCTGVYLXRvckhlY0FlTi11TFNLdHlFU1FSSlJ1WGw3c1lqUmVBUVJ5VXloOEk2YmszNVhsRy1ST1g0YjZIWEdsU0Y3UGFRbHBJS1VWT2RMdzMxbEZLQ29FSm9ja1Q3UFVVMXNxRkJHSUhDbWJRaG5Vb3pubUJpTTVV?oc=5",
+      "medio": "Municipalidad de Arroyito",
+      "fecha": "2026-12-29T13:13+00:00",
       "tema": "Patrimonio"
     },
     {
@@ -38,10 +38,10 @@ window.NOTICIAS = {
       "tema": "Italia y Argentina"
     },
     {
-      "titulo": "La Cámara Empresaria firmó un convenio con la Sociedad Italiana de Socorros Mutuos",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW0tRFFhamhiY2ZtWHpfTHFBTGlpZ3NtWXVwb1RabHR1RzFHOEVqT2JTdnhjamtMa2VReHpSaGtlT1VlUy1ZRkcwSnNpNWNiWmpGR2o4Qm1WQUNleVNjSkVIWWtscjV3QkFWMTNvamo0QmNURHZYUjRqLXBJQWlTeHE4TUp3R1RTdmtjWHVkWnl3Rmk0R1J5UlcxVkJ1NHJsckw0d2RHRS1ad1Z4c3BQVk9FRXZyUGpDWWw4V2Z0NmFUeU5l?oc=5",
-      "medio": "El diario de Tandil",
-      "fecha": "2027-01-01T04:14+00:00",
+      "titulo": "En 1949, una pareja de inmigrantes italianos abrió una tienda de comestibles con horno de leña en São Paulo; hoy en día, el Jardim de Napoli vende 500 polpettones al día y guarda la receta bajo llave",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORm56WkZzQkxhNjk3djg2NEgzbnZ5U296SUZSSXduQmE1dmVqOXVhQ2FfWGhhTUlVcEo0ZWhZTmFka2pROHJhWUNOdl9Sa0NORERDN0dGTnZoU0EwSThWZDNqb3BBb0YwbHN5RXRSajJIMTNTQzd6aGhWbUVCLTRZYmNDZmFkWVR1REY5Ui1KYU13elRNNk9oUw?oc=5",
+      "medio": "São Paulo Secreto",
+      "fecha": "2027-01-01T21:53+00:00",
       "tema": "Comunidad"
     }
   ]
